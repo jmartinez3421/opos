@@ -6,6 +6,8 @@
   "description": "Pipeline de contenido de la app Opos (P0-P9 del docs/PLAN.md).",
   "scripts": {
     "audit": "tsx 01-split/audit.ts",
+    "temari": "tsx 01-split/temari.ts",
+    "chunk": "tsx 01-split/chunk.ts",
     "content:validate": "tsx 04-verify/validate.ts",
     "content:build": "tsx 05-build/build.ts"
   },

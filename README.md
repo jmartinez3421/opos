@@ -41,6 +41,10 @@ Desde `pipeline/`:
 ```
 npm install
 npm run audit           # P0: audita el Markdown -> reports/00-audit.md + versión limpia
+npm run temari          # P0: epígrafes oficiales -> content/official-topics.json
+npm run chunk -- g3 e4  # P1: fragmenta los temas indicados -> cache/chunks/
+npm run content:validate# P6: valida esquema + mecánica -> reports/validate.md
+npm run content:build   # P9: empaqueta -> content/manifest.json + app/assets/content/
 ```
 
 Scripts previstos (P1–P9): `content:validate`, `content:build` (ver `docs/PLAN.md` §5).

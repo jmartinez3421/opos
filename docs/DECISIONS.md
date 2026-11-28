@@ -43,3 +43,27 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   flux complet.
 - **Instal·lació al mòbil pendent**: el Samsung no està connectat per USB; es compila
   l'APK debug però cal connectar el telèfon per instal·lar-lo.
+
+## Fase 2 · Contingut pilot (temes G3 i E4) (28/11/2026)
+
+- **Pilots escollits**: G3 (El procediment administratiu, 8 lliçons) i E4 (El Reglament
+  d'armes, 10 lliçons), segons `docs/PLAN.md` §5 (un de mitjà i un de llarg).
+- **P1 fragmentació** (`pipeline/01-split/chunk.ts`): G3 → 14 chunks, E4 → 17 chunks
+  (~300–700 paraules, per apartats `#####`, sense tallar taules ni llistes). Sortida a
+  `pipeline/cache/chunks/`.
+- **P2 normativa** (`pipeline/04-verify/report.ts` → `reports/normas.csv`): 5 normes
+  citades, totes `verified:false` pendents de contrastar (P7). Es marquen als `normFlags`
+  de cada lliçó i la app les mostrarà amb icona de «contrastar».
+- **P3 pla i cobertura** (`reports/lesson-plan.md`): G3 cobreix els 7 epígrafs (3.1–3.7);
+  E4 cobreix els 2 epígrafs oficials. Matriu lliçó × epígrafs × fonts.
+- **P4/P5 redacció**: 18 lliçons i 77 preguntes (4 opcions, 1 correcta, dificultat
+  repartida, posició de la correcta variada, explicació del distractor). Tot en català i
+  amb `sources` (chunkId + apartat). Fitxers `content/units/g3.json` i `e4.json`.
+- **P6 validació** (`pipeline/04-verify/validate.ts`): 0 errors d'esquema i mecànics.
+  Els `status` queden `draft` pendents de la revisió independent (P6) i humana (P8).
+- **P9 empaquetat** (`pipeline/05-build/build.ts`): `content/manifest.json` + còpia a
+  `app/assets/content/` (2 unitats, 18 lliçons, 77 preguntes). `pubspec.yaml` declara
+  `assets/content/`.
+- **Prompts versionats** a `pipeline/prompts/` (P4, P5, P6).
+- **Pendiente (P7/P8)**: contrast de normativa amb BOE/DOGC i revisió humana per mostreig.
+  Es presenta al usuari per al vistiplau abans de passar a la fase 3.

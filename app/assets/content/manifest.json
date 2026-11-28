@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-28T15:39:15.319Z",
+  "units": [
+    {
+      "id": "e4",
+      "title": "El Reglament d'armes",
+      "block": "especific",
+      "lessons": 10,
+      "questions": 40,
+      "sha256": "e3f0af6650e9d986"
+    },
+    {
+      "id": "g3",
+      "title": "El procediment administratiu",
+      "block": "general",
+      "lessons": 8,
+      "questions": 37,
+      "sha256": "6fcb0a0bd5977128"
+    }
+  ],
+  "totals": {
+    "units": 2,
+    "lessons": 18,
+    "questions": 77
+  }
+}
