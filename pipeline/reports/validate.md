@@ -9,6 +9,5 @@ Fitxers: e4.json, g3.json
 ## Errors (0)
 Cap.
 
-## Avisos (2)
-- g3.json: g3-l08-q2 encara draft
-- g3.json: g3-l08-q3 encara draft
+## Avisos (0)
+Cap.

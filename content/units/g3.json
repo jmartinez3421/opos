@@ -350,16 +350,16 @@
       "order": 7,
       "title": "Concepte d'autoritat i potestats d'inspecció",
       "minutes": 4,
-      "summaryMd": "L'article 77.5 LPACAP estableix que els documents formalitzats pels funcionaris als quals es reconeix la condició d'**autoritat**, en què es recullin els fets constatats observant els requisits legals, fan **prova d'aquests llevat que s'acrediti el contrari**.\n\nPel que fa a la inspecció, no hi ha un procediment reglat amb caràcter general: les potestats d'inspecció es regulen en lleis sectorials. La Llei 43/2003, de 21 de novembre, de forests (art. 58) encomana a les administracions les funcions de policia, custòdia i vigilància forestal.\n\n**Avís de normativa (P7):** els apartats 3 i 4 de l'art. 58 de la Llei de forests, que atribuïen als funcionaris forestals la condició d'agents de l'autoritat i la presumpció de certesa, van ser **derogats** per la Llei 4/2024 (vigent des del 10/11/2024). Aquesta part de la guia està desactualitzada i no s'ha de memoritzar com a vigent.",
+      "summaryMd": "L'article 77.5 LPACAP estableix que els documents formalitzats pels funcionaris als quals es reconeix la condició d'**autoritat**, en què es recullin els fets constatats observant els requisits legals, fan **prova d'aquests llevat que s'acrediti el contrari**.\n\nPel que fa a la inspecció, no hi ha un procediment reglat amb caràcter general: les potestats d'inspecció es regulen en lleis sectorials. La Llei 43/2003, de 21 de novembre, de forests (art. 58) assigna a les administracions les funcions d'**extensió, policia i guarderia forestal**: de policia, custòdia i vigilància per al compliment de la normativa forestal (prevenció, detecció i investigació de les causes d'incendis) i d'assessorament facultatiu en tasques d'extensió i gestió forestal i de conservació de la natura.\n\n**Nota de vigència:** la redacció actual de l'art. 58 (Llei 4/2024) ja no inclou l'atribució als funcionaris forestals de la condició d'agents de l'autoritat ni la presumpció de certesa; aquesta part de la guia està desactualitzada.",
       "keyPoints": [
         "Els documents dels funcionaris amb condició d'autoritat fan prova llevat que s'acrediti el contrari (art. 77.5 LPACAP).",
         "No existeix un procediment d'inspecció reglat amb caràcter general.",
-        "La Llei de forests (art. 58) encomana funcions de policia, custòdia i vigilància forestal.",
-        "Els apartats de l'art. 58 sobre agents de l'autoritat i presumpció de certesa estan derogats (Llei 4/2024)."
+        "La Llei de forests (art. 58) assigna funcions de policia, custòdia i vigilància forestal i d'assessorament.",
+        "La condició d'agent de l'autoritat i la presumpció de certesa de l'art. 58 van ser derogades (Llei 4/2024)."
       ],
       "examTraps": [
-        "Donar per vigent l'atribició d'agent de l'autoritat i presumpció de certesa de l'art. 58 de la Llei de forests: està derogada des del 10/11/2024.",
-        "Confondre la presumpció de certesa general (art. 77.5 LPACAP) amb la regulació forestal derogada."
+        "Atribuir encara als funcionaris forestals la condició d'agents de l'autoritat de l'art. 58: aquesta part està derogada (Llei 4/2024).",
+        "Confondre la presumpció de certesa general (art. 77.5 LPACAP) amb la regulació forestal."
       ],
       "coversTopics": [
         6
@@ -374,8 +374,8 @@
         {
           "norm": "Llei 43/2003, de 21 de novembre, de forests (art. 58)",
           "issue": "derogada",
-          "note": "Els apartats 3 i 4 (agents de l'autoritat i presumpció de certesa) derogats per la Llei 4/2024, vigent 10/11/2024. La guia està desactualitzada en aquest punt.",
-          "verified": false
+          "note": "Verificat: els apartats 3 i 4 (agents de l'autoritat i presumpció de certesa) derogats per la Llei 4/2024 (vigent 10/11/2024). La lliçó reflecteix la redacció vigent.",
+          "verified": true
         }
       ],
       "questionIds": [
@@ -384,7 +384,7 @@
         "g3-l08-q3",
         "g3-l08-q4"
       ],
-      "status": "draft"
+      "status": "verified"
     }
   ],
   "questions": [
@@ -943,26 +943,26 @@
         "La regulació del trànsit"
       ],
       "correct": 1,
-      "explanation": "L'art. 58 de la Llei 43/2003 assigna a les administracions les funcions de policia, custòdia i vigilància forestal. Els apartats que donaven als funcionaris la condició d'agents de l'autoritat van ser derogats per la Llei 4/2024.",
+      "explanation": "L'art. 58 de la Llei 43/2003 assigna a les administracions les funcions d'extensió, policia i guarderia forestal (policia, custòdia i vigilància, i assessorament facultatiu).",
       "sourceChunkId": "g3-c014",
       "difficulty": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "g3-l08-q3",
       "lessonId": "g3-l08",
-      "stem": "La condició d'agent de l'autoritat i la presumpció de certesa dels funcionaris forestals de l'art. 58 de la Llei de forests:",
+      "stem": "Quin article de l'LPACAP estableix que els documents dels funcionaris amb condició d'autoritat fan prova dels fets constatats?",
       "options": [
-        "Estan vigents",
-        "Van ser derogades per la Llei 4/2024",
-        "Només s'apliquen a Catalunya",
-        "No han existit mai"
+        "L'article 47",
+        "L'article 77.5",
+        "L'article 84",
+        "L'article 121"
       ],
       "correct": 1,
-      "explanation": "Els apartats 3 i 4 de l'art. 58 van ser derogats per la Llei 4/2024 (vigent 10/11/2024); aquesta part de la guia està desactualitzada.",
+      "explanation": "L'article 77.5 LPACAP estableix que aquests documents fan prova dels fets constatats llevat que s'acrediti el contrari. L'article 47 tracta de la nul·litat, el 84 de la terminació i el 121 del recurs d'alçada.",
       "sourceChunkId": "g3-c014",
       "difficulty": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "g3-l08-q4",
