@@ -1,76 +1,170 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../data/test_lesson.dart';
+import '../../core/app_state.dart';
+import '../../core/models.dart';
 import '../lesson/lesson_screen.dart';
+import '../review/review_screen.dart';
 
-/// Camí de lliçons (fase 1: un sol tema amb una lliçó de prova).
+/// Camí d'aprenentatge: temes (unitats) amb les seves lliçons.
 class PathScreen extends StatelessWidget {
-  const PathScreen({super.key});
+  const PathScreen({super.key, required this.appState});
+  final AppState appState;
 
   @override
   Widget build(BuildContext context) {
+    final units = appState.units;
     return Scaffold(
       appBar: AppBar(
         title: const Text('El teu camí'),
+        actions: [
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            child: Center(
+              child: Chip(
+                avatar: const Icon(Icons.bolt, size: 18),
+                label: Text('${appState.progress.xp} XP'),
+                visualDensity: VisualDensity.compact,
+              ),
+            ),
+          ),
+        ],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          const _SectionHeader(text: 'BLOC GENERAL'),
-          const SizedBox(height: 8),
-          _LessonNode(
-            lesson: testLesson,
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => const LessonScreen(),
-              ),
-            ),
-          ),
+          for (var i = 0; i < units.length; i++) ...[
+            if (i == 0 || units[i].block != units[i - 1].block)
+              _BlockHeader(block: units[i].block),
+            _UnitCard(appState: appState, unitIndex: i, unit: units[i]),
+            const SizedBox(height: 8),
+          ],
         ],
       ),
     );
   }
 }
 
-class _SectionHeader extends StatelessWidget {
-  const _SectionHeader({required this.text});
-
-  final String text;
+class _BlockHeader extends StatelessWidget {
+  const _BlockHeader({required this.block});
+  final String block;
 
   @override
   Widget build(BuildContext context) {
-    return Text(
-      text,
-      style: Theme.of(context).textTheme.titleSmall?.copyWith(
-            color: Theme.of(context).colorScheme.primary,
-            fontWeight: FontWeight.bold,
-            letterSpacing: 1.2,
-          ),
+    final text = block == 'general' ? 'BLOC GENERAL' : 'BLOC ESPECÍFIC';
+    return Padding(
+      padding: const EdgeInsets.only(top: 8, bottom: 4),
+      child: Text(
+        text,
+        style: Theme.of(context).textTheme.titleSmall?.copyWith(
+              color: Theme.of(context).colorScheme.primary,
+              fontWeight: FontWeight.bold,
+              letterSpacing: 1.2,
+            ),
+      ),
     );
   }
 }
 
-/// Node del camí: la lliçó, amb estat inicial (desbloquejada, pendent).
-class _LessonNode extends StatelessWidget {
-  const _LessonNode({required this.lesson, required this.onTap});
-
-  final Lesson lesson;
-  final VoidCallback onTap;
+class _UnitCard extends StatelessWidget {
+  const _UnitCard({required this.appState, required this.unitIndex, required this.unit});
+  final AppState appState;
+  final int unitIndex;
+  final Unit unit;
 
   @override
   Widget build(BuildContext context) {
+    final unlocked = appState.unitUnlocked(unitIndex);
+    final allLessonsPassed = unit.lessons.every((l) => appState.lessonPassed(l.id));
     return Card(
       margin: const EdgeInsets.symmetric(vertical: 6),
-      child: ListTile(
-        leading: CircleAvatar(
-          backgroundColor: Theme.of(context).colorScheme.primary,
-          child: const Icon(Icons.play_arrow, color: Colors.white),
+      color: unlocked ? null : Theme.of(context).colorScheme.surfaceContainerHighest,
+      child: Padding(
+        padding: const EdgeInsets.all(12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Icon(unlocked ? Icons.folder : Icons.lock, size: 20),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(unit.title,
+                      style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold)),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            for (var li = 0; li < unit.lessons.length; li++)
+              _LessonTile(
+                appState: appState,
+                unit: unit,
+                lesson: unit.lessons[li],
+                index: li,
+                unlocked: unlocked && appState.lessonUnlocked(unit, li),
+              ),
+            if (unlocked) ...[
+              const Divider(height: 20),
+              FilledButton.tonalIcon(
+                onPressed: allLessonsPassed
+                    ? () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => ReviewScreen(appState: appState, unit: unit),
+                          ),
+                        )
+                    : null,
+                icon: const Icon(Icons.rate_review),
+                label: Text(allLessonsPassed ? 'Repàs de fi del tema' : 'Repàs (completa totes les lliçons)'),
+              ),
+            ],
+          ],
         ),
-        title: Text(lesson.title),
-        subtitle: Text('${lesson.questions.length} preguntes · ${lesson.id}'),
-        trailing: const Icon(Icons.chevron_right),
-        onTap: onTap,
       ),
+    );
+  }
+}
+
+class _LessonTile extends StatelessWidget {
+  const _LessonTile({
+    required this.appState,
+    required this.unit,
+    required this.lesson,
+    required this.index,
+    required this.unlocked,
+  });
+  final AppState appState;
+  final Unit unit;
+  final Lesson lesson;
+  final int index;
+  final bool unlocked;
+
+  @override
+  Widget build(BuildContext context) {
+    final stars = appState.stars(lesson.id);
+    return ListTile(
+      contentPadding: const EdgeInsets.symmetric(horizontal: 4, vertical: 0),
+      leading: CircleAvatar(
+        radius: 14,
+        backgroundColor: unlocked ? Theme.of(context).colorScheme.primary : Colors.grey,
+        child: unlocked
+            ? Text('${index + 1}', style: const TextStyle(color: Colors.white, fontSize: 12))
+            : const Icon(Icons.lock, size: 14, color: Colors.white),
+      ),
+      title: Text(lesson.title),
+      subtitle: Row(
+        children: [
+          for (var s = 0; s < 3; s++)
+            Icon(Icons.star, size: 14, color: s < stars ? Colors.amber : Colors.grey.shade400),
+          const SizedBox(width: 6),
+          Text('${lesson.minutes} min'),
+        ],
+      ),
+      onTap: unlocked
+          ? () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => LessonScreen(appState: appState, unit: unit, lesson: lesson),
+                ),
+              )
+          : null,
     );
   }
 }

@@ -84,3 +84,23 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
 - **Estat**: e4 10L/40Q `verified`; g3 7L/35Q `verified` + `g3-l08` draft.
 - Script `pipeline/04-verify/apply-fixes.mjs` (reproduïble) i informe
   `pipeline/reports/07-verification.md`.
+
+## Fase 3 · Motor de lliçons (28/11/2026)
+
+- **Capa de contingut**: `ContentRepository` carrega `assets/content/manifest.json` i
+  cada unitat (g3, e4) a `Unit`/`Lesson`/`Question` (models a `lib/core/models.dart`).
+- **Progrés**: `Progress` + `ProgressStore` (shared_preferences, un JSON amb
+  `schemaVersion`). Drift/SQLite pendent per a fases posteriors.
+- **Política pura** (`lib/core/progress_policy.dart`): aprovar ≥80%, estrelles
+  (3 sense fallos, 2 amb un, 1 si aprova), desbloqueig de lliçó (seqüencial) i de
+  tema (repàs de fi superat). **19 tests unitaris** a `test/progress_policy_test.dart`.
+- **Estat** `AppState` (ChangeNotifier): connecta contingut + progrés, registra
+  resultats, XP i desbloqueig, i persisteix després de cada canvi.
+- **UI**: Camí (temes per blocs, lliçons amb bloqueig i estrelles, botó de repàs),
+  Lliçó (resum, idees clau, trampes, fonts, avís de normativa), Minitest (feedback +
+  animació d'encert/fallada), Resultat (estrelles animades) i Repàs de fi de tema.
+- **Verificació al dispositiu**: APK debug instal·lat i arrencat a l'emulador Pixel_10
+  (`topResumedActivity`, sense excepcions de Flutter). `flutter analyze` net i
+  `flutter test` (19) en verd.
+- **Pendents**: Riverpod/go_router (ara ChangeNotifier + Navigator), Drift, i la resta
+  de pantalles (stats, settings, notificacions) a fases 4+.

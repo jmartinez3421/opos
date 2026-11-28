@@ -35,6 +35,9 @@ dependencies:
   # Animacions (resposta correcta, estels, desbloqueig). Veure docs/PLAN.md §6.
   flutter_animate: 4.5.2
 
+  # Persistència local del progrés (fase 3; Drift a fases posteriors).
+  shared_preferences: ^2.3.0
+
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8

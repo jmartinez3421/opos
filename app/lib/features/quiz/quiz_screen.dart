@@ -1,26 +1,36 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+import 'package:material_ui/material_ui.dart';
 
-import '../../data/test_lesson.dart';
+import '../../core/models.dart';
 
-/// Minitest: una pregunta per pantalla, resposta immediata amb explicació.
-/// En encertar, l'opció s'il·lumina en verd amb un petit rebot i una vibració.
+typedef FinishCallback = Future<({int stars, bool passed})> Function(int correct, int total);
+
+/// Minitest genèric: una pregunta per pantalla, resposta immediata amb explicació.
 class QuizScreen extends StatefulWidget {
-  const QuizScreen({super.key});
+  const QuizScreen({
+    super.key,
+    required this.title,
+    required this.questions,
+    required this.onFinish,
+    this.isReview = false,
+  });
+  final String title;
+  final List<Question> questions;
+  final FinishCallback onFinish;
+  final bool isReview;
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
 }
 
 class _QuizScreenState extends State<QuizScreen> {
-  final _questions = testLesson.questions;
   int _index = 0;
   int? _selected;
   bool _answered = false;
-  int _score = 0;
+  int _correct = 0;
 
-  Question get _q => _questions[_index];
+  Question get _q => widget.questions[_index];
 
   void _select(int i) {
     if (_answered) return;
@@ -28,7 +38,7 @@ class _QuizScreenState extends State<QuizScreen> {
       _selected = i;
       _answered = true;
       if (i == _q.correct) {
-        _score++;
+        _correct++;
         HapticFeedback.mediumImpact();
       } else {
         HapticFeedback.lightImpact();
@@ -36,9 +46,21 @@ class _QuizScreenState extends State<QuizScreen> {
     });
   }
 
-  void _next() {
-    if (_index + 1 >= _questions.length) {
-      _showResult();
+  Future<void> _next() async {
+    if (_index + 1 >= widget.questions.length) {
+      final res = await widget.onFinish(_correct, widget.questions.length);
+      if (!mounted) return;
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute<void>(
+          builder: (_) => ResultScreen(
+            correct: _correct,
+            total: widget.questions.length,
+            stars: res.stars,
+            passed: res.passed,
+            isReview: widget.isReview,
+          ),
+        ),
+      );
       return;
     }
     setState(() {
@@ -48,45 +70,28 @@ class _QuizScreenState extends State<QuizScreen> {
     });
   }
 
-  void _showResult() {
-    Navigator.of(context).pushReplacement(
-      MaterialPageRoute<void>(
-        builder: (_) => ResultScreen(score: _score, total: _questions.length),
-      ),
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Minitest · ${_index + 1}/${_questions.length}'),
-      ),
+      appBar: AppBar(title: Text('${widget.title} · ${_index + 1}/${widget.questions.length}')),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            LinearProgressIndicator(
-              value: (_index + (_answered ? 1 : 0)) / _questions.length,
-            ),
+            LinearProgressIndicator(value: (_index + (_answered ? 1 : 0)) / widget.questions.length),
             const SizedBox(height: 24),
-            Text(_q.stem,
-                style: Theme.of(context)
-                    .textTheme
-                    .titleLarge
-                    ?.copyWith(fontWeight: FontWeight.bold)),
+            Text(_q.stem, style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold)),
             const SizedBox(height: 20),
-            ...List.generate(_q.options.length, (i) => _option(context, i)),
+            for (var i = 0; i < _q.options.length; i++) _option(context, i),
             const SizedBox(height: 20),
             if (_answered) ...[
               _Explanation(text: _q.explanation),
               const SizedBox(height: 12),
               FilledButton(
                 onPressed: _next,
-                child: Text(
-                    _index + 1 >= _questions.length ? 'Veure el resultat' : 'Següent'),
+                child: Text(_index + 1 >= widget.questions.length ? 'Veure el resultat' : 'Següent'),
               ),
             ],
           ],
@@ -122,20 +127,12 @@ class _QuizScreenState extends State<QuizScreen> {
       ),
       child: Row(
         children: [
-          Expanded(
-            child: Text(_q.options[i],
-                style: Theme.of(context)
-                    .textTheme
-                    .bodyLarge
-                    ?.copyWith(color: fg)),
-          ),
-          if (_answered && isCorrect)
-            Icon(Icons.check_circle, color: fg),
+          Expanded(child: Text(_q.options[i], style: Theme.of(context).textTheme.bodyLarge?.copyWith(color: fg))),
+          if (_answered && isCorrect) Icon(Icons.check_circle, color: fg),
         ],
       ),
     );
 
-    // Animació de resposta: rebot elèstic en encertar, sacsejada en fallar.
     if (_answered && isCorrect) {
       tile = tile.animate().scale(
             begin: const Offset(0.95, 0.95),
@@ -160,7 +157,6 @@ class _QuizScreenState extends State<QuizScreen> {
 
 class _Explanation extends StatelessWidget {
   const _Explanation({required this.text});
-
   final String text;
 
   @override
@@ -176,29 +172,51 @@ class _Explanation extends StatelessWidget {
   }
 }
 
-/// Resultat del minitest (fase 1: senzill; les estrelles i el confeti arriben a la fase 4).
+/// Resultat del minitest o del repàs de fi de tema.
 class ResultScreen extends StatelessWidget {
-  const ResultScreen({super.key, required this.score, required this.total});
-
-  final int score;
+  const ResultScreen({
+    super.key,
+    required this.correct,
+    required this.total,
+    required this.stars,
+    required this.passed,
+    required this.isReview,
+  });
+  final int correct;
   final int total;
+  final int stars;
+  final bool passed;
+  final bool isReview;
 
   @override
   Widget build(BuildContext context) {
-    final passed = score * 2 >= total; // aprova amb el 50%+ (prova; 80% a la fase 3)
+    final scheme = Theme.of(context).colorScheme;
     return Scaffold(
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(passed ? Icons.emoji_events : Icons.sentiment_satisfied,
-                size: 72, color: Theme.of(context).colorScheme.primary),
+            Icon(isReview ? (passed ? Icons.verified : Icons.rate_review) : (passed ? Icons.emoji_events : Icons.sentiment_satisfied),
+                size: 72, color: scheme.primary)
+                .animate()
+                .scale(begin: const Offset(0.6, 0.6), end: const Offset(1, 1), duration: 500.ms, curve: Curves.elasticOut),
             const SizedBox(height: 16),
-            Text('$score / $total',
-                style: Theme.of(context).textTheme.displaySmall),
+            if (!isReview)
+              Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                for (var s = 0; s < 3; s++)
+                  Icon(Icons.star, size: 32, color: s < stars ? Colors.amber : Colors.grey.shade400)
+                      .animate(delay: (s * 150).ms)
+                      .scale(begin: const Offset(0.5, 0.5), end: const Offset(1, 1), duration: 300.ms, curve: Curves.elasticOut),
+              ]),
             const SizedBox(height: 8),
-            Text(passed ? 'Minitest superat!' : 'Ara a provar-ho un altre cop',
-                style: Theme.of(context).textTheme.titleMedium),
+            Text('$correct / $total', style: Theme.of(context).textTheme.displaySmall),
+            const SizedBox(height: 8),
+            Text(
+              isReview
+                  ? (passed ? 'Repàs superat! Tema següent desbloquejat.' : 'Repàs no superat (cal 80%).')
+                  : (passed ? 'Minitest superat!' : 'Ara a provar-ho un altre cop'),
+              style: Theme.of(context).textTheme.titleMedium,
+            ),
             const SizedBox(height: 32),
             FilledButton(
               onPressed: () => Navigator.of(context).popUntil((r) => r.isFirst),

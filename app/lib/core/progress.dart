@@ -1,0 +1,131 @@
+// Progrés local (docs/PLAN.md §4). Fase 3: persistència amb shared_preferences
+// (un únic JSON). Drift/SQLite s'incorporarà a fases posteriors.
+
+import 'dart:convert';
+import 'package:shared_preferences/shared_preferences.dart';
+
+const int progressSchemaVersion = 1;
+
+class LessonProgress {
+  int bestCorrect;
+  int bestTotal;
+  int stars;
+  int attempts;
+  String? completedAt;
+
+  LessonProgress({
+    this.bestCorrect = 0,
+    this.bestTotal = 0,
+    this.stars = 0,
+    this.attempts = 0,
+    this.completedAt,
+  });
+
+  bool get passed => bestTotal > 0 && bestCorrect / bestTotal >= 0.8;
+
+  factory LessonProgress.fromJson(Map<String, dynamic> j) => LessonProgress(
+        bestCorrect: j['bestCorrect'] as int? ?? 0,
+        bestTotal: j['bestTotal'] as int? ?? 0,
+        stars: j['stars'] as int? ?? 0,
+        attempts: j['attempts'] as int? ?? 0,
+        completedAt: j['completedAt'] as String?,
+      );
+
+  Map<String, dynamic> toJson() => {
+        'bestCorrect': bestCorrect,
+        'bestTotal': bestTotal,
+        'stars': stars,
+        'attempts': attempts,
+        'completedAt': completedAt,
+      };
+}
+
+class UnitProgress {
+  bool reviewPassed;
+  int reviewBest;
+  UnitProgress({this.reviewPassed = false, this.reviewBest = 0});
+
+  factory UnitProgress.fromJson(Map<String, dynamic> j) => UnitProgress(
+        reviewPassed: j['reviewPassed'] as bool? ?? false,
+        reviewBest: j['reviewBest'] as int? ?? 0,
+      );
+  Map<String, dynamic> toJson() => {'reviewPassed': reviewPassed, 'reviewBest': reviewBest};
+}
+
+class Progress {
+  int schemaVersion;
+  Map<String, LessonProgress> lessons;
+  Map<String, UnitProgress> units;
+  int xp;
+  int streakCurrent;
+  int streakBest;
+  String? streakLastDay;
+  int dailyGoalLessons;
+
+  Progress({
+    this.schemaVersion = progressSchemaVersion,
+    Map<String, LessonProgress>? lessons,
+    Map<String, UnitProgress>? units,
+    this.xp = 0,
+    this.streakCurrent = 0,
+    this.streakBest = 0,
+    this.streakLastDay,
+    this.dailyGoalLessons = 2,
+  })  : lessons = lessons ?? {},
+        units = units ?? {};
+
+  factory Progress.fromJson(Map<String, dynamic> j) {
+    final lessons = (j['lessons'] as Map?) ?? {};
+    final units = (j['units'] as Map?) ?? {};
+    return Progress(
+      schemaVersion: j['schemaVersion'] as int? ?? progressSchemaVersion,
+      lessons: lessons.map((k, v) => MapEntry(k as String, LessonProgress.fromJson(v as Map<String, dynamic>))),
+      units: units.map((k, v) => MapEntry(k as String, UnitProgress.fromJson(v as Map<String, dynamic>))),
+      xp: j['xp'] as int? ?? 0,
+      streakCurrent: j['streakCurrent'] as int? ?? 0,
+      streakBest: j['streakBest'] as int? ?? 0,
+      streakLastDay: j['streakLastDay'] as String?,
+      dailyGoalLessons: j['dailyGoalLessons'] as int? ?? 2,
+    );
+  }
+
+  Map<String, dynamic> toJson() => {
+        'schemaVersion': schemaVersion,
+        'lessons': lessons.map((k, v) => MapEntry(k, v.toJson())),
+        'units': units.map((k, v) => MapEntry(k, v.toJson())),
+        'xp': xp,
+        'streakCurrent': streakCurrent,
+        'streakBest': streakBest,
+        'streakLastDay': streakLastDay,
+        'dailyGoalLessons': dailyGoalLessons,
+      };
+
+  LessonProgress lesson(String id) => lessons.putIfAbsent(id, () => LessonProgress());
+  UnitProgress unit(String id) => units.putIfAbsent(id, () => UnitProgress());
+}
+
+/// Càrrega i desament del progrés amb shared_preferences.
+class ProgressStore {
+  static const _key = 'opos_progress_v1';
+  final SharedPreferences _prefs;
+  ProgressStore(this._prefs);
+
+  static Future<ProgressStore> open() async {
+    final prefs = await SharedPreferences.getInstance();
+    return ProgressStore(prefs);
+  }
+
+  Progress load() {
+    final raw = _prefs.getString(_key);
+    if (raw == null || raw.isEmpty) return Progress();
+    try {
+      return Progress.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    } catch (_) {
+      return Progress(); // dades corruptes: es comença de zero
+    }
+  }
+
+  Future<void> save(Progress p) async {
+    await _prefs.setString(_key, jsonEncode(p.toJson()));
+  }
+}
