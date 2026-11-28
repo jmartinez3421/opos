@@ -24,3 +24,22 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   partido por un salto de página, y se filtran las cabeceras del DOGC.
 - **`.gitignore`**: se añaden `node_modules/`, artefactos de build y ficheros del SO
   (`.DS_Store`). Los originales PDF siguen ignorados.
+
+## Fase 1 · Esqueleto andante (28/11/2026)
+
+- **Proyecto Flutter** en `app/` (`flutter create`, org `com.opos`, solo Android).
+- **Flutter 3.50 mueve `material.dart` al paquete `material_ui`**: se usa
+  `package:material_ui/material_ui.dart` a tot arreu (import `material.dart` queda
+  deprecado). Es la convenció del template nou.
+- **Dependència d'animació fixada**: `flutter_animate 4.5.2` (estable a pub.dev,
+  llicència BSD-3). La resta d'estat/navegació (Riverpod, go_router) s'afegeix a la fase 3.
+- **Lliçó de prova** `g1-l01` a `app/lib/data/test_lesson.dart`: contingut real de la
+  guia (apartat 1.1.1 «La Constitució espanyola») amb cita d'origen `g1-c001` i 2 preguntes
+  de 4 opcions amb una sola correcta. No s'inventa cap dada legal.
+- **Flux**: Camí → Lliçó (resum + idees clau + font) → Minitest → Resultat. Animació
+  d'encert (verd + rebot elàstic + check + hàptics) i de fallada (vermell + sacsejada)
+  amb `flutter_animate`.
+- **Qualitat**: `flutter analyze` sense incidències; `flutter test` amb prova de fums del
+  flux complet.
+- **Instal·lació al mòbil pendent**: el Samsung no està connectat per USB; es compila
+  l'APK debug però cal connectar el telèfon per instal·lar-lo.
