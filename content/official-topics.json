@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "source": "source/Temari-acces-Agents.md",
+  "topics": [
+    {
+      "id": "g1",
+      "block": "general",
+      "n": 1,
+      "text": "La Constitució espanyola: estructura i contingut general. L'Estatut d'autonomia de Catalunya: estructura i contingut general. Organització territorial i competències de la Generalitat de Catalunya. La competència en matèria de medi ambient establerta a l'Estatut de Catalunya."
+    },
+    {
+      "id": "g2",
+      "block": "general",
+      "n": 2,
+      "text": "Organització de l'Administració catalana. Institucions i organismes de la Generalitat. La Generalitat de Catalunya: principis generals i òrgans. Els departaments: estructura i atribucions. Els municipis. Les províncies. Les comarques. Les vegueries."
+    },
+    {
+      "id": "g3",
+      "block": "general",
+      "n": 3,
+      "text": "El procediment administratiu. Els interessats. Els terminis. Els actes administratius. La revisió dels actes en via administrativa. Procediment administratiu sancionador. Concepte d'autoritat i potestats d'inspecció."
+    },
+    {
+      "id": "g4",
+      "block": "general",
+      "n": 4,
+      "text": "El personal al servei de les administracions públiques. Regulació de la funció pública de l'Administració de la Generalitat de Catalunya. Drets i deures del personal funcionari. Situacions administratives. Mobilitat i sistemes de provisió de llocs de treball. Incompatibilitats. Règim disciplinari. Mesures d'igualtat per raó de gènere."
+    },
+    {
+      "id": "e1",
+      "block": "especific",
+      "n": 1,
+      "text": "El Departament d'Interior: funcions i estructura. La Direcció General d'Agents Rurals. Normativa bàsica reguladora del Cos d'Agents Rurals."
+    },
+    {
+      "id": "e2",
+      "block": "especific",
+      "n": 2,
+      "text": "Els agents rurals com a policia judicial. Els delictes sobre l'ordenació del territori i l'urbanisme, sobre el patrimoni històric, contra els recursos naturals i del medi ambient, els relatius a la protecció de la flora, fauna i animals domèstics i dels incendis forestals."
+    },
+    {
+      "id": "e3",
+      "block": "especific",
+      "n": 3,
+      "text": "L'activitat cinegètica a Catalunya: normativa i regulació d'aplicació a Catalunya. Modalitats de caça. Classificació dels terrenys cinegètics. Espècies cinegètiques i períodes hàbils. Infraccions."
+    },
+    {
+      "id": "e4",
+      "block": "especific",
+      "n": 4,
+      "text": "El Reglament d'armes: tipus d'armes i llicències. Regulació de la tinença, la circulació i l'ús."
+    },
+    {
+      "id": "e5",
+      "block": "especific",
+      "n": 5,
+      "text": "L'activitat piscícola a Catalunya: normativa i regulació de la pesca esportiva a les aigües continentals a Catalunya. Classificació de les zones de pesca a Catalunya. Espècies piscícoles i períodes hàbils. Infraccions."
+    },
+    {
+      "id": "e6",
+      "block": "especific",
+      "n": 6,
+      "text": "Protecció d'animals: normes generals de protecció dels animals. Animals de companyia: normativa i regulació d'aplicació a Catalunya. Nuclis zoològics. Centres d'acollida d'animals de companyia. Infraccions."
+    },
+    {
+      "id": "e7",
+      "block": "especific",
+      "n": 7,
+      "text": "Protecció de la fauna salvatge: normativa i regulació d'aplicació a Catalunya. Catàleg espanyol d'espècies amenaçades. Prohibicions i autoritzacions relacionades amb la fauna protegida. Fauna salvatge autòctona i no autòctona."
+    },
+    {
+      "id": "e8",
+      "block": "especific",
+      "n": 8,
+      "text": "Espècies exòtiques invasores de flora i fauna: Catàleg espanyol d'espècies invasores. Prohibicions i autoritzacions relacionades amb espècies exòtiques invasores."
+    },
+    {
+      "id": "e9",
+      "block": "especific",
+      "n": 9,
+      "text": "Prevenció d'incendis forestals: normativa i regulació d'aplicació a Catalunya. Infraccions. El Pla especial d'emergències per a incendis forestals de Catalunya (INFOCAT). Les agrupacions de defensa forestal (ADF): regulació legal. El Pla Alfa."
+    },
+    {
+      "id": "e10",
+      "block": "especific",
+      "n": 10,
+      "text": "Regulació d'infraestructures relacionades amb la prevenció d'incendis forestals: urbanitzacions, carreteres, vies fèrries, línies elèctriques, aprofitaments forestals, abocadors i àrees recreatives. Regulació d'activitats amb risc d'incendis forestals: autoritzacions i comunicacions. Mesures preventives per a la lluita contra els incendis forestals relatives a l'activitat agrícola."
+    },
+    {
+      "id": "e11",
+      "block": "especific",
+      "n": 11,
+      "text": "Protecció i gestió de les forests: normativa i regulació d'aplicació a Catalunya. Infraccions. Forests: concepte i classificació. Condicions normatives dels aprofitaments forestals regulats: fusta, llenya, suro, pinya, tòfona, ús domèstic i desarrelament d'arbres. L'activitat apícola a Catalunya."
+    },
+    {
+      "id": "e12",
+      "block": "especific",
+      "n": 12,
+      "text": "Normativa bàsica de la flora protegida. Catàleg de flora amenaçada de Catalunya. Prohibicions i autoritzacions relacionades amb la flora amenaçada. Arbres monumentals i verd nadalenc."
+    },
+    {
+      "id": "e13",
+      "block": "especific",
+      "n": 13,
+      "text": "Legislació estatal i autonòmica en matèria de conservació del patrimoni natural i de la biodiversitat: catalogació i protecció dels hàbitats de patrimoni natural, espais de la Xarxa Natura 2000, conservació de la biodiversitat. Infraccions."
+    },
+    {
+      "id": "e14",
+      "block": "especific",
+      "n": 14,
+      "text": "Protecció dels espais naturals terrestres i marítims: normativa i regulació d'aplicació a Catalunya: Els espais naturals protegits: El Sistema d'Espais Naturals Protegits de Catalunya. Espais naturals de protecció especial (ENPE). Pla d'espais d'interès natural (PEIN). Xarxa Natura 2000. Llocs d'importància comunitària (LIC). Zones d'Especial Conservació (ZEC). Zones d'Especial Protecció per a les Aus (ZEPA)."
+    },
+    {
+      "id": "e15",
+      "block": "especific",
+      "n": 15,
+      "text": "Regulació de l'ús recreatiu dels espais naturals i dels terrenys forestals. Regulació de les activitats fotogràfiques, científiques i esportives. Regulació sobre l'accés motoritzat al medi natural."
+    },
+    {
+      "id": "e16",
+      "block": "especific",
+      "n": 16,
+      "text": "Protecció del patrimoni cultural en el medi natural: normativa i regulació aplicable a Catalunya. Infraccions. Normativa bàsica d'urbanisme. Construccions en el sòl no urbanitzable: normativa i regulació aplicable a Catalunya. Infraccions."
+    },
+    {
+      "id": "e17",
+      "block": "especific",
+      "n": 17,
+      "text": "Legislació en matèria d'aigües a Catalunya. Zona de servitud i zona de policia de lleres. Usos comuns i usos comuns subjectes a autorització. Regulació del domini públic hidràulic."
+    },
+    {
+      "id": "e18",
+      "block": "especific",
+      "n": 18,
+      "text": "Residus: Residus municipals i residus industrials. Els vehicles fora d'ús. Pneumàtics fora d'ús. Runes, terres i altres residus de la construcció. Dejeccions ramaderes."
+    },
+    {
+      "id": "e19",
+      "block": "especific",
+      "n": 19,
+      "text": "Les activitats extractives: L'autorització i el programa de restauració a les activitats extractives. Protecció del medi ambient d'aplicació a les activitats extractives. Normes addicionals en els espais d'interès natural afectats per activitats extractives."
+    },
+    {
+      "id": "e20",
+      "block": "especific",
+      "n": 20,
+      "text": "Els plans de protecció civil a Catalunya: El Pla de protecció civil de Catalunya (PROCICAT). Els plans especials d'emergències a Catalunya. El Centre de Coordinació Operativa de Catalunya (CECAT). El Centre d'Atenció i Gestió de Trucades d'Urgència 112 Catalunya (CAT112)."
+    },
+    {
+      "id": "e21",
+      "block": "especific",
+      "n": 21,
+      "text": "Geografia física i política de Catalunya. Conceptes bàsics sobre geografia."
+    }
+  ]
+}

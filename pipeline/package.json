@@ -1,0 +1,20 @@
+{
+  "name": "opos-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline de contenido de la app Opos (P0-P9 del docs/PLAN.md).",
+  "scripts": {
+    "audit": "tsx 01-split/audit.ts",
+    "content:validate": "tsx 04-verify/validate.ts",
+    "content:build": "tsx 05-build/build.ts"
+  },
+  "dependencies": {
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "tsx": "4.19.2",
+    "typescript": "5.7.2"
+  }
+}

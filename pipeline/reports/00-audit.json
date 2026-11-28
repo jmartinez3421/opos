@@ -1,0 +1,255 @@
+{
+  "source": "source/GUIA_ESTUDI_AGENTRURAL.pdf.md",
+  "metrics": {
+    "totalLines": 14804,
+    "totalWords": 276913,
+    "totalChars": 1815692,
+    "tableRows": 638,
+    "imageCount": 0,
+    "footnoteCount": 0
+  },
+  "headings": {
+    "2": 1,
+    "3": 3,
+    "4": 58,
+    "5": 1175
+  },
+  "noise": {
+    "pageMarkers": 595,
+    "runningHeaders": 69,
+    "hyphenBreaks": 1,
+    "brokenBold": 8
+  },
+  "structure": {
+    "generalLine": 256,
+    "specificLine": 1957,
+    "temaH4Count": 50
+  },
+  "temas": [
+    {
+      "id": "g1",
+      "block": "general",
+      "n": 1,
+      "indexLine": 260,
+      "contentStart": 277,
+      "contentEnd": 628,
+      "words": 11693
+    },
+    {
+      "id": "g2",
+      "block": "general",
+      "n": 2,
+      "indexLine": 617,
+      "contentStart": 629,
+      "contentEnd": 1093,
+      "words": 7216
+    },
+    {
+      "id": "g3",
+      "block": "general",
+      "n": 3,
+      "indexLine": 1080,
+      "contentStart": 1094,
+      "contentEnd": 1422,
+      "words": 6896
+    },
+    {
+      "id": "g4",
+      "block": "general",
+      "n": 4,
+      "indexLine": 1408,
+      "contentStart": 1423,
+      "contentEnd": 1983,
+      "words": 13664
+    },
+    {
+      "id": "e1",
+      "block": "especific",
+      "n": 1,
+      "indexLine": 1961,
+      "contentStart": 1984,
+      "contentEnd": 3070,
+      "words": 16942
+    },
+    {
+      "id": "e2",
+      "block": "especific",
+      "n": 2,
+      "indexLine": 3052,
+      "contentStart": 3071,
+      "contentEnd": 3407,
+      "words": 6097
+    },
+    {
+      "id": "e3",
+      "block": "especific",
+      "n": 3,
+      "indexLine": 3368,
+      "contentStart": 3408,
+      "contentEnd": 4331,
+      "words": 23909
+    },
+    {
+      "id": "e4",
+      "block": "especific",
+      "n": 4,
+      "indexLine": 4307,
+      "contentStart": 4332,
+      "contentEnd": 4804,
+      "words": 9415
+    },
+    {
+      "id": "e5",
+      "block": "especific",
+      "n": 5,
+      "indexLine": 4770,
+      "contentStart": 4805,
+      "contentEnd": 5605,
+      "words": 14253
+    },
+    {
+      "id": "e6",
+      "block": "especific",
+      "n": 6,
+      "indexLine": 5581,
+      "contentStart": 5606,
+      "contentEnd": 6206,
+      "words": 10250
+    },
+    {
+      "id": "e7",
+      "block": "especific",
+      "n": 7,
+      "indexLine": 6179,
+      "contentStart": 6207,
+      "contentEnd": 7120,
+      "words": 16791
+    },
+    {
+      "id": "e8",
+      "block": "especific",
+      "n": 8,
+      "indexLine": 7098,
+      "contentStart": 7121,
+      "contentEnd": 7589,
+      "words": 5594
+    },
+    {
+      "id": "e9",
+      "block": "especific",
+      "n": 9,
+      "indexLine": 7545,
+      "contentStart": 7590,
+      "contentEnd": 8046,
+      "words": 8817
+    },
+    {
+      "id": "e10",
+      "block": "especific",
+      "n": 10,
+      "indexLine": 8021,
+      "contentStart": 8047,
+      "contentEnd": 8440,
+      "words": 6505
+    },
+    {
+      "id": "e11",
+      "block": "especific",
+      "n": 11,
+      "indexLine": 8366,
+      "contentStart": 8441,
+      "contentEnd": 9513,
+      "words": 16648
+    },
+    {
+      "id": "e12",
+      "block": "especific",
+      "n": 12,
+      "indexLine": 9470,
+      "contentStart": 9514,
+      "contentEnd": 9974,
+      "words": 8206
+    },
+    {
+      "id": "e13",
+      "block": "especific",
+      "n": 13,
+      "indexLine": 9954,
+      "contentStart": 9975,
+      "contentEnd": 10553,
+      "words": 10733
+    },
+    {
+      "id": "e14",
+      "block": "especific",
+      "n": 14,
+      "indexLine": 10540,
+      "contentStart": 10554,
+      "contentEnd": 10911,
+      "words": 4781
+    },
+    {
+      "id": "e15",
+      "block": "especific",
+      "n": 15,
+      "indexLine": 10888,
+      "contentStart": 10912,
+      "contentEnd": 11503,
+      "words": 11351
+    },
+    {
+      "id": "e16",
+      "block": "especific",
+      "n": 16,
+      "indexLine": 11482,
+      "contentStart": 11504,
+      "contentEnd": 12026,
+      "words": 9260
+    },
+    {
+      "id": "e17",
+      "block": "especific",
+      "n": 17,
+      "indexLine": 11996,
+      "contentStart": 12027,
+      "contentEnd": 12530,
+      "words": 10075
+    },
+    {
+      "id": "e18",
+      "block": "especific",
+      "n": 18,
+      "indexLine": 12452,
+      "contentStart": 12531,
+      "contentEnd": 13300,
+      "words": 15748
+    },
+    {
+      "id": "e19",
+      "block": "especific",
+      "n": 19,
+      "indexLine": 13278,
+      "contentStart": 13301,
+      "contentEnd": 13695,
+      "words": 8101
+    },
+    {
+      "id": "e20",
+      "block": "especific",
+      "n": 20,
+      "indexLine": 13655,
+      "contentStart": 13696,
+      "contentEnd": 14430,
+      "words": 14084
+    },
+    {
+      "id": "e21",
+      "block": "especific",
+      "n": 21,
+      "indexLine": 14409,
+      "contentStart": 14431,
+      "contentEnd": 14804,
+      "words": 8279
+    }
+  ]
+}

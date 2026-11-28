@@ -1,1 +1,22 @@
+# Dependencias
+node_modules/
+pipeline/node_modules/
+
+# Originales PDF (no versionar)
 exams/originals
+source/originals
+
+# Flutter / build
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/.gradle/
+app/android/local.properties
+app/ios/Pods/
+app/ios/.symlinks/
+
+# Sistema operativo / editor
+.DS_Store
+.idea/
+*.iml
