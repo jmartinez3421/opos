@@ -67,3 +67,20 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
 - **Prompts versionats** a `pipeline/prompts/` (P4, P5, P6).
 - **Pendiente (P7/P8)**: contrast de normativa amb BOE/DOGC i revisió humana per mostreig.
   Es presenta al usuari per al vistiplau abans de passar a la fase 3.
+
+## Fase 2 · Verificació de normativa (P7) (28/11/2026)
+
+- **Fonts contrastades** (text consolidat del BOE, 28/11/2026): LPACAP (Llei 39/2015),
+  Llei 43/2003 de forests, RD 137/1993 (Reglament d'armes) i LO 4/2015.
+- **G3**: tota la LPACAP verificada i correcta (arts. 4, 5, 7, 13, 14, 29, 30, 33, 34,
+  35, 47, 58, 63, 64, 76, 77, 79, 84, 86, 109, 112, 121–124). **Llei de forests art.
+  58**: apartats 3 i 4 (agents de l'autoritat / presumpció de certesa) **derogats** per
+  la Llei 4/2024 → `g3-l08` i `g3-l08-q2/q3` queden `draft` i marcats.
+- **E4**: Reglament d'armes verificat (definicions, categories, prohibides, guerra,
+  llicències D/E/C, menors, Targeta Europea, revistes, infraccions). Dues correccions:
+  (1) Targeta Europea = **5 anys** (art. 113 red. 2020), no «un any»; (2) ús d'armes
+  prohibides / curtes sense llicència = infracció **molt greu** (art. 155), no greu.
+  LO 4/2015 (art. 36.10 greu; 37.8 lleu) correcta.
+- **Estat**: e4 10L/40Q `verified`; g3 7L/35Q `verified` + `g3-l08` draft.
+- Script `pipeline/04-verify/apply-fixes.mjs` (reproduïble) i informe
+  `pipeline/reports/07-verification.md`.

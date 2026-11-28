@@ -6,8 +6,26 @@
     "officialTopics": [
       "El procediment administratiu. Els interessats. Els terminis. Els actes administratius. La revisió dels actes en via administrativa. Procediment administratiu sancionador. Concepte d'autoritat i potestats d'inspecció."
     ],
-    "lessonIds": ["g3-l01", "g3-l02", "g3-l03", "g3-l04", "g3-l05", "g3-l06", "g3-l07", "g3-l08"],
-    "reviewQuestionIds": ["g3-l01-q1", "g3-l02-q1", "g3-l03-q1", "g3-l04-q1", "g3-l05-q1", "g3-l06-q1", "g3-l07-q1", "g3-l08-q1"]
+    "lessonIds": [
+      "g3-l01",
+      "g3-l02",
+      "g3-l03",
+      "g3-l04",
+      "g3-l05",
+      "g3-l06",
+      "g3-l07",
+      "g3-l08"
+    ],
+    "reviewQuestionIds": [
+      "g3-l01-q1",
+      "g3-l02-q1",
+      "g3-l03-q1",
+      "g3-l04-q1",
+      "g3-l05-q1",
+      "g3-l06-q1",
+      "g3-l07-q1",
+      "g3-l08-q1"
+    ]
   },
   "lessons": [
     {
@@ -27,16 +45,35 @@
         "Creure que els procediments només s'inicien d'ofici: també poden iniciar-se a sol·licitud.",
         "Pensar que la resolució no necessita motivació: l'article 84 l'exigeix en tot cas."
       ],
-      "coversTopics": [0],
+      "coversTopics": [
+        0
+      ],
       "sources": [
-        { "chunkId": "g3-c001", "heading": "3.1. El procediment administratiu" },
-        { "chunkId": "g3-c002", "heading": "3.1. El procediment administratiu" }
+        {
+          "chunkId": "g3-c001",
+          "heading": "3.1. El procediment administratiu"
+        },
+        {
+          "chunkId": "g3-c002",
+          "heading": "3.1. El procediment administratiu"
+        }
       ],
       "normFlags": [
-        { "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)", "issue": "modificada", "note": "Norma modificada diverses vegades; cal contrastar la redacció vigent amb el BOE.", "verified": false }
+        {
+          "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)",
+          "issue": "modificada",
+          "note": "Norma modificada diverses vegades; cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
       ],
-      "questionIds": ["g3-l01-q1", "g3-l01-q2", "g3-l01-q3", "g3-l01-q4", "g3-l01-q5"],
-      "status": "draft"
+      "questionIds": [
+        "g3-l01-q1",
+        "g3-l01-q2",
+        "g3-l01-q3",
+        "g3-l01-q4",
+        "g3-l01-q5"
+      ],
+      "status": "verified"
     },
     {
       "id": "g3-l02",
@@ -55,16 +92,35 @@
         "Confondre qui pot ser interessat: també ho és qui es persona abans de la resolució definitiva encara que no hagi iniciat el procediment.",
         "Pensar que la representació s'ha d'acreditar sempre: per a actes de mer tràmit es presumeix."
       ],
-      "coversTopics": [1],
+      "coversTopics": [
+        1
+      ],
       "sources": [
-        { "chunkId": "g3-c003", "heading": "3.2. Els interessats" },
-        { "chunkId": "g3-c004", "heading": "3.2. Els interessats" }
+        {
+          "chunkId": "g3-c003",
+          "heading": "3.2. Els interessats"
+        },
+        {
+          "chunkId": "g3-c004",
+          "heading": "3.2. Els interessats"
+        }
       ],
       "normFlags": [
-        { "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+        {
+          "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
       ],
-      "questionIds": ["g3-l02-q1", "g3-l02-q2", "g3-l02-q3", "g3-l02-q4", "g3-l02-q5"],
-      "status": "draft"
+      "questionIds": [
+        "g3-l02-q1",
+        "g3-l02-q2",
+        "g3-l02-q3",
+        "g3-l02-q4",
+        "g3-l02-q5"
+      ],
+      "status": "verified"
     },
     {
       "id": "g3-l03",
@@ -83,16 +139,35 @@
         "Pensar que els dies són naturals per defecte: són hàbils tret que s'indiqui el contrari.",
         "Creure que l'urgència redueix també el termini de sol·licituds i recursos: se'n exclouen."
       ],
-      "coversTopics": [2],
+      "coversTopics": [
+        2
+      ],
       "sources": [
-        { "chunkId": "g3-c005", "heading": "3.3. Els terminis" },
-        { "chunkId": "g3-c006", "heading": "3.3. Els terminis" }
+        {
+          "chunkId": "g3-c005",
+          "heading": "3.3. Els terminis"
+        },
+        {
+          "chunkId": "g3-c006",
+          "heading": "3.3. Els terminis"
+        }
       ],
       "normFlags": [
-        { "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+        {
+          "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
       ],
-      "questionIds": ["g3-l03-q1", "g3-l03-q2", "g3-l03-q3", "g3-l03-q4", "g3-l03-q5"],
-      "status": "draft"
+      "questionIds": [
+        "g3-l03-q1",
+        "g3-l03-q2",
+        "g3-l03-q3",
+        "g3-l03-q4",
+        "g3-l03-q5"
+      ],
+      "status": "verified"
     },
     {
       "id": "g3-l04",
@@ -111,16 +186,35 @@
         "Definir l'acte com a manifestació de potestat reglamentària: la reglamentària queda exclosa.",
         "Pensar que tothom es pot relacionar només en paper: les persones jurídiques ho han de fer electrònicament."
       ],
-      "coversTopics": [3],
+      "coversTopics": [
+        3
+      ],
       "sources": [
-        { "chunkId": "g3-c007", "heading": "3.4. Els actes administratius" },
-        { "chunkId": "g3-c008", "heading": "3.4. Els actes administratius" }
+        {
+          "chunkId": "g3-c007",
+          "heading": "3.4. Els actes administratius"
+        },
+        {
+          "chunkId": "g3-c008",
+          "heading": "3.4. Els actes administratius"
+        }
       ],
       "normFlags": [
-        { "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+        {
+          "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
       ],
-      "questionIds": ["g3-l04-q1", "g3-l04-q2", "g3-l04-q3", "g3-l04-q4", "g3-l04-q5"],
-      "status": "draft"
+      "questionIds": [
+        "g3-l04-q1",
+        "g3-l04-q2",
+        "g3-l04-q3",
+        "g3-l04-q4",
+        "g3-l04-q5"
+      ],
+      "status": "verified"
     },
     {
       "id": "g3-l05",
@@ -139,16 +233,35 @@
         "Confondre l'òrgan davant el qual es presenta cada recurs: alçada al superior; reposició al mateix òrgan.",
         "Pensar que la reposició és obligatòria: és potestativa."
       ],
-      "coversTopics": [4],
+      "coversTopics": [
+        4
+      ],
       "sources": [
-        { "chunkId": "g3-c009", "heading": "3.5. La revisió dels actes en via administrativa" },
-        { "chunkId": "g3-c010", "heading": "3.5. La revisió dels actes en via administrativa" }
+        {
+          "chunkId": "g3-c009",
+          "heading": "3.5. La revisió dels actes en via administrativa"
+        },
+        {
+          "chunkId": "g3-c010",
+          "heading": "3.5. La revisió dels actes en via administrativa"
+        }
       ],
       "normFlags": [
-        { "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+        {
+          "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
       ],
-      "questionIds": ["g3-l05-q1", "g3-l05-q2", "g3-l05-q3", "g3-l05-q4", "g3-l05-q5"],
-      "status": "draft"
+      "questionIds": [
+        "g3-l05-q1",
+        "g3-l05-q2",
+        "g3-l05-q3",
+        "g3-l05-q4",
+        "g3-l05-q5"
+      ],
+      "status": "verified"
     },
     {
       "id": "g3-l06",
@@ -167,16 +280,34 @@
         "Creure que una sanció es pot imposar sense procediment: és impossible.",
         "Pensar que els informes vinculen sempre: són facultatius i no vinculants per defecte."
       ],
-      "coversTopics": [5],
+      "coversTopics": [
+        5
+      ],
       "sources": [
-        { "chunkId": "g3-c011", "heading": "3.6. Procediment administratiu sancionador" },
-        { "chunkId": "g3-c012", "heading": "3.6. Procediment administratiu sancionador" }
+        {
+          "chunkId": "g3-c011",
+          "heading": "3.6. Procediment administratiu sancionador"
+        },
+        {
+          "chunkId": "g3-c012",
+          "heading": "3.6. Procediment administratiu sancionador"
+        }
       ],
       "normFlags": [
-        { "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+        {
+          "norm": "Llei 39/2015, d'1 d'octubre (LPACAP)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
       ],
-      "questionIds": ["g3-l06-q1", "g3-l06-q2", "g3-l06-q3", "g3-l06-q4"],
-      "status": "draft"
+      "questionIds": [
+        "g3-l06-q1",
+        "g3-l06-q2",
+        "g3-l06-q3",
+        "g3-l06-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "g3-l07",
@@ -195,13 +326,23 @@
         "Pensar que qualsevol resolució és sempre executiva: només quan no cap recurs ordinari.",
         "Confondre el procediment complementari (danys) amb el procediment principal."
       ],
-      "coversTopics": [5],
+      "coversTopics": [
+        5
+      ],
       "sources": [
-        { "chunkId": "g3-c013", "heading": "3.6. Procediment administratiu sancionador" }
+        {
+          "chunkId": "g3-c013",
+          "heading": "3.6. Procediment administratiu sancionador"
+        }
       ],
       "normFlags": [],
-      "questionIds": ["g3-l07-q1", "g3-l07-q2", "g3-l07-q3", "g3-l07-q4"],
-      "status": "draft"
+      "questionIds": [
+        "g3-l07-q1",
+        "g3-l07-q2",
+        "g3-l07-q3",
+        "g3-l07-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "g3-l08",
@@ -209,72 +350,635 @@
       "order": 7,
       "title": "Concepte d'autoritat i potestats d'inspecció",
       "minutes": 4,
-      "summaryMd": "L'article 77.5 LPACAP estableix que els documents formalitzats pels funcionaris als quals es reconeix la condició d'**autoritat**, en què es recullin els fets constatats observant els requisits legals, fan **prova d'aquests llevat que s'acrediti el contrari**.\n\nNo hi ha un procediment d'inspecció reglat pròpiament, sinó que diverses lleis sectorials parlen de les potestats d'inspecció. Per exemple, la Llei 43/2003, de 21 de novembre, de forests (article 58) estableix que els funcionaris que exerceixen funcions de policia administrativa forestal tenen la condició d'**agents de l'autoritat**, i els fets constatats a les actes tenen **presumpció de certesa**.\n\nEn l'exercici d'aquestes funcions estan facultats per entrar lliurement i sense avisar als llocs subjectes a inspecció, amb respecte a la inviolabilitat del domicili, i per practicar qualsevol acte d'investigació, prendre mostres, obtenir fotografies o aixecar croquis.",
+      "summaryMd": "L'article 77.5 LPACAP estableix que els documents formalitzats pels funcionaris als quals es reconeix la condició d'**autoritat**, en què es recullin els fets constatats observant els requisits legals, fan **prova d'aquests llevat que s'acrediti el contrari**.\n\nPel que fa a la inspecció, no hi ha un procediment reglat amb caràcter general: les potestats d'inspecció es regulen en lleis sectorials. La Llei 43/2003, de 21 de novembre, de forests (art. 58) encomana a les administracions les funcions de policia, custòdia i vigilància forestal.\n\n**Avís de normativa (P7):** els apartats 3 i 4 de l'art. 58 de la Llei de forests, que atribuïen als funcionaris forestals la condició d'agents de l'autoritat i la presumpció de certesa, van ser **derogats** per la Llei 4/2024 (vigent des del 10/11/2024). Aquesta part de la guia està desactualitzada i no s'ha de memoritzar com a vigent.",
       "keyPoints": [
-        "Els documents dels funcionaris amb condició d'autoritat fan prova llevat que s'acrediti el contrari.",
-        "Els agents de l'autoritat gaudeixen de presumpció de certesa en els fets constatats.",
-        "Poden entrar als llocs d'inspecció respectant la inviolabilitat del domicili.",
-        "No existeix un procediment d'inspecció reglat amb caràcter general."
+        "Els documents dels funcionaris amb condició d'autoritat fan prova llevat que s'acrediti el contrari (art. 77.5 LPACAP).",
+        "No existeix un procediment d'inspecció reglat amb caràcter general.",
+        "La Llei de forests (art. 58) encomana funcions de policia, custòdia i vigilància forestal.",
+        "Els apartats de l'art. 58 sobre agents de l'autoritat i presumpció de certesa estan derogats (Llei 4/2024)."
       ],
       "examTraps": [
-        "Creure que la presumpció de certesa és absoluta: es desprèn llevat que s'acrediti el contrari.",
-        "Pensar que poden entrar al domicili sense límit: sempre amb respecte a la inviolabilitat."
+        "Donar per vigent l'atribició d'agent de l'autoritat i presumpció de certesa de l'art. 58 de la Llei de forests: està derogada des del 10/11/2024.",
+        "Confondre la presumpció de certesa general (art. 77.5 LPACAP) amb la regulació forestal derogada."
       ],
-      "coversTopics": [6],
+      "coversTopics": [
+        6
+      ],
       "sources": [
-        { "chunkId": "g3-c014", "heading": "3.7. Concepte d'autoritat i potestats d'inspecció" }
+        {
+          "chunkId": "g3-c014",
+          "heading": "3.7. Concepte d'autoritat i potestats d'inspecció"
+        }
       ],
       "normFlags": [
-        { "norm": "Llei 43/2003, de 21 de novembre, de forests", "issue": "modificada", "note": "Norma sectorial; cal contrastar-ne la vigència i la redacció actual.", "verified": false }
+        {
+          "norm": "Llei 43/2003, de 21 de novembre, de forests (art. 58)",
+          "issue": "derogada",
+          "note": "Els apartats 3 i 4 (agents de l'autoritat i presumpció de certesa) derogats per la Llei 4/2024, vigent 10/11/2024. La guia està desactualitzada en aquest punt.",
+          "verified": false
+        }
       ],
-      "questionIds": ["g3-l08-q1", "g3-l08-q2", "g3-l08-q3", "g3-l08-q4"],
+      "questionIds": [
+        "g3-l08-q1",
+        "g3-l08-q2",
+        "g3-l08-q3",
+        "g3-l08-q4"
+      ],
       "status": "draft"
     }
   ],
   "questions": [
-    { "id": "g3-l01-q1", "lessonId": "g3-l01", "stem": "Quina és la conseqüència que l'Administració dicti un acte prescindint totalment i absolutament del procediment establert?", "options": ["És nul·la de ple dret", "És anul·lable a instància de part", "És vàlida si no hi ha perjudici", "Queda en suspensió fins a la notificació"], "correct": 0, "explanation": "L'article 47 LPACAP declara nuls de ple dret els actes dictats prescindint totalment i absolutament del procediment. No és una nul·litat que calgui instar: opera de ple dret.", "sourceChunkId": "g3-c001", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l01-q2", "lessonId": "g3-l01", "stem": "Com es poden iniciar els procediments administratius?", "options": ["Només d'ofici", "Només a sol·licitud de l'interessat", "D'ofici o a sol·licitud de la persona interessada", "Únicament per ordre judicial"], "correct": 2, "explanation": "Els procediments s'inicien d'ofici per acord de l'òrgan competent o a sol·licitud de la persona interessada. Excloure una de les dues vies és incorrecte.", "sourceChunkId": "g3-c001", "difficulty": 1, "status": "draft" },
-    { "id": "g3-l01-q3", "lessonId": "g3-l01", "stem": "Quina d'aquestes NO és una forma de terminació del procediment?", "options": ["La resolució", "El desistiment", "La declaració de caducitat", "La notificació de l'inici"], "correct": 3, "explanation": "Posen fi al procediment la resolució, el desistiment, la renúncia, la caducitat i la impossibilitat material. La notificació de l'inici no el termina: el posa en marxa.", "sourceChunkId": "g3-c002", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l01-q4", "lessonId": "g3-l01", "stem": "La resolució que es dicti en un procediment ha de ser:", "options": ["Motivada en tot cas", "Motivada només si limita drets", "Resoluda sense motivació si és favorable", "Publicada al DOGC en tot cas"], "correct": 0, "explanation": "L'article 84 LPACAP exigeix que la resolució sigui motivada en tot cas, independentment del seu sentit.", "sourceChunkId": "g3-c002", "difficulty": 1, "status": "draft" },
-    { "id": "g3-l01-q5", "lessonId": "g3-l01", "stem": "Quin article de la LPACAP estableix la nul·litat de ple dret dels actes dictats prescindint del procediment?", "options": ["L'article 29", "L'article 47", "L'article 58", "L'article 84"], "correct": 1, "explanation": "És l'article 47 el que preveu la nul·litat de ple dret en aquests supòsits. L'article 84 tracta de la motivació i el 58 de l'inici d'ofici.", "sourceChunkId": "g3-c001", "difficulty": 3, "status": "draft" },
-
-    { "id": "g3-l02-q1", "lessonId": "g3-l02", "stem": "Qui es persona en un procediment sense haver-lo iniciat, abans que es dicti resolució definitiva, té la consideració d'interessat?", "options": ["No, només qui el va promoure", "Sí, si els seus interessos legítims poden quedar afectats", "Només si ho autoritza l'òrgan", "Només en procediments sancionadors"], "correct": 1, "explanation": "L'article 4 LPACAP considera interessats aquells els interessos legítims dels quals puguin ser afectats per la resolució i es personin abans que es dicti resolució definitiva.", "sourceChunkId": "g3-c003", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l02-q2", "lessonId": "g3-l02", "stem": "Pel que fa a la representació, per als actes i les gestions de mer tràmit:", "options": ["S'ha d'acreditar sempre", "Es presumeix", "Cal poder notarial", "No es permet el representant"], "correct": 1, "explanation": "Per als actes de mer tràmit la representació senzillament es presumeix; l'acreditació s'exigeix per a sol·licituds, recursos, desistiments i renúncies.", "sourceChunkId": "g3-c003", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l02-q3", "lessonId": "g3-l02", "stem": "Quin termini té l'interessat per reparar la manca o insuficiència d'acreditació de la representació?", "options": ["Cinc dies", "Deu dies", "Un mes", "Quinze dies"], "correct": 1, "explanation": "L'òrgan ha de concedir un termini de deu dies perquè s'aporti l'acreditació o es reparin el defecte, o un termini superior si les circumstàncies ho requereixen.", "sourceChunkId": "g3-c003", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l02-q4", "lessonId": "g3-l02", "stem": "Quan en una sol·licitud figuren diversos interessats i no n'han assenyalat cap representant, les actuacions es fan amb:", "options": ["Tots ells per separat", "El que figuri en primer terme", "L'òrgan que decideixi", "El darrer que signi"], "correct": 1, "explanation": "L'article 7 LPACAP estableix que, si no hi ha representant assenyalat, les actuacions es fan amb qui figuri en primer terme.", "sourceChunkId": "g3-c003", "difficulty": 1, "status": "draft" },
-    { "id": "g3-l02-q5", "lessonId": "g3-l02", "stem": "Quin és un dret dels interessats en el procediment?", "options": ["Presentar sempre documents originals", "No presentar dades o documents no exigits que ja estiguin en poder de l'Administració", "Aprovar directament la resolució", "Evitar qualsevol notificació"], "correct": 1, "explanation": "Els interessats tenen dret a no presentar dades i documents no exigits per les normes del procediment que ja estiguin en poder de les administracions o que hagin elaborat aquestes.", "sourceChunkId": "g3-c004", "difficulty": 2, "status": "draft" },
-
-    { "id": "g3-l03-q1", "lessonId": "g3-l03", "stem": "Quan un termini s'assenyala per dies i no s'indica que siguin naturals, què s'exclou del còmput?", "options": ["Els diumenges només", "Els dissabtes, els diumenges i els festius", "Tots els dies no laborables de l'Administració", "Només els festius nacionals"], "correct": 1, "explanation": "Els dies són hàbils per defecte i s'exclouen del còmput els dissabtes, els diumenges i els declarats festius (article 30 LPACAP).", "sourceChunkId": "g3-c005", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l03-q2", "lessonId": "g3-l03", "stem": "Quina és la durada màxima d'un termini expressat en hores?", "options": ["Dotze hores", "Vint-i-quatre hores", "Quaranta-vuit hores", "No hi ha límit"], "correct": 1, "explanation": "Els terminis per hores no poden tenir una durada superior a vint-i-quatre hores; en aquest cas s'han d'expressar en dies.", "sourceChunkId": "g3-c005", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l03-q3", "lessonId": "g3-l03", "stem": "Quin efecte té la tramitació d'urgència sobre els terminis del procediment ordinari?", "options": ["Els redueix a la meitat, tret de sol·licituds i recursos", "Els amplia un mes", "No afecta cap termini", "Els redueix a la meitat, inclosos els recursos"], "correct": 0, "explanation": "L'article 33 LPACAP redueix a la meitat els terminis del procediment ordinari, tret dels relatius a la presentació de sol·licituds i recursos.", "sourceChunkId": "g3-c006", "difficulty": 3, "status": "draft" },
-    { "id": "g3-l03-q4", "lessonId": "g3-l03", "stem": "Des de quan es computen els terminis fixats en mesos o anys?", "options": ["Des del dia de la notificació mateix", "Des de l'endemà de la notificació o publicació", "Des del primer dia del mes següent", "Des de la data de la resolució ferma"], "correct": 1, "explanation": "Els terminis en mesos o anys es computen a partir de l'endemà del dia en què té lloc la notificació o publicació (o del següent a l'estimació/desestimació per silenci).", "sourceChunkId": "g3-c005", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l03-q5", "lessonId": "g3-l03", "stem": "A qui obliguen els terminis establerts a les lleis?", "options": ["Només els interessats", "Només les autoritats", "Les autoritats, el personal i els interessats", "Només l'òrgan instructor"], "correct": 2, "explanation": "L'article 29 LPACAP estableix que els terminis obliguen les autoritats i el personal al servei de les administracions competents i també els interessats.", "sourceChunkId": "g3-c005", "difficulty": 1, "status": "draft" },
-
-    { "id": "g3-l04-q1", "lessonId": "g3-l04", "stem": "L'acte administratiu es defineix com la manifestació de l'Administració en l'exercici d'una potestat:", "options": ["Reglamentària", "Diferent de la reglamentària", "Judicial", "Legislativa"], "correct": 1, "explanation": "L'acte administratiu és la manifestació de voluntat, desig, judici o coneixement en l'exercici d'una potestat administrativa diferent de la reglamentària; la potestat reglamentària queda exclosa.", "sourceChunkId": "g3-c007", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l04-q2", "lessonId": "g3-l04", "stem": "Qui està obligat a relacionar-se amb les administracions per mitjans electrònics?", "options": ["Totes les persones físiques", "Les persones jurídiques", "Només els funcionaris", "Ningú, és voluntari per a tothom"], "correct": 1, "explanation": "L'article 14 LPACAP inclou entre els obligats a relacionar-se electrònicament les persones jurídiques, les entitats sense personalitat i els professionals amb col·legiació obligatòria, entre altres.", "sourceChunkId": "g3-c008", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l04-q3", "lessonId": "g3-l04", "stem": "Quin d'aquests actes ha de ser necessàriament motivat?", "options": ["Un acte de mer tràmit", "Un acte que limiti drets subjectius o interessos legítims", "Una comunicació ordinària", "Un registre d'entrada"], "correct": 1, "explanation": "L'article 35 LPACAP exigeix motivació, entre altres, als actes que limitin drets subjectius o interessos legítims.", "sourceChunkId": "g3-c007", "difficulty": 1, "status": "draft" },
-    { "id": "g3-l04-q4", "lessonId": "g3-l04", "stem": "Pel que fa a l'eficàcia, els actes de les administracions subjectes al dret administratiu:", "options": ["Només produeixen efectes després de la notificació en tot cas", "Es presumeixen vàlids i produeixen efectes des de la data en què es dicten, llevat disposició en contra", "No produeixen efectes fins que són ferms", "Requereixen sempre aprovació superior"], "correct": 1, "explanation": "Els actes es presumeixen vàlids i produeixen efectes des de la data en què es dicten, llevat que disposin una altra cosa; l'eficàcia pot quedar demorada si ho exigeix el contingut o la notificació/publicació/aprovació.", "sourceChunkId": "g3-c008", "difficulty": 3, "status": "draft" },
-    { "id": "g3-l04-q5", "lessonId": "g3-l04", "stem": "Mitjançant quin òrgan s'han de produir els actes administratius?", "options": ["Qualsevol funcionari", "L'òrgan competent, ajustant-se al procediment establert", "L'òrgan judicial", "El Consell de Ministres en tot cas"], "correct": 1, "explanation": "L'article 34 LPACAP estableix que els actes s'han de produir mitjançant l'òrgan competent i ajustar-se als requisits i al procediment establert.", "sourceChunkId": "g3-c007", "difficulty": 1, "status": "draft" },
-
-    { "id": "g3-l05-q1", "lessonId": "g3-l05", "stem": "Davant de quin òrgan s'interposa el recurs d'alçada?", "options": ["El mateix òrgan que va dictar l'acte", "L'òrgan superior jeràrquic del que va dictar l'acte", "El jutjat contenciós administratiu", "El Consell d'Estat en tot cas"], "correct": 1, "explanation": "El recurs d'alçada es resol per l'òrgan superior jeràrquic del que va dictar l'acte, que no posa fi a la via administrativa.", "sourceChunkId": "g3-c009", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l05-q2", "lessonId": "g3-l05", "stem": "El recurs potestatiu de reposició es presenta:", "options": ["Davant l'òrgan superior jeràrquic", "Davant el mateix òrgan que va dictar l'acte que posa fi a la via administrativa", "Davant el Tribunal Constitucional", "Només davant la Comissió Jurídica Assessora"], "correct": 1, "explanation": "El recurs de reposició és potestatiu i es presenta davant el mateix òrgan que va dictar l'acte que posa fi a la via administrativa; també es pot impugnar directament al contenciós.", "sourceChunkId": "g3-c009", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l05-q3", "lessonId": "g3-l05", "stem": "Quin és el termini per interposar el recurs d'alçada quan l'acte és exprés?", "options": ["Deu dies", "Un mes", "Dos mesos", "Tres mesos"], "correct": 1, "explanation": "El termini per interposar el recurs d'alçada és d'un mes si l'acte és exprés; el màxim per dictar i notificar la resolució és de tres mesos.", "sourceChunkId": "g3-c009", "difficulty": 3, "status": "draft" },
-    { "id": "g3-l05-q4", "lessonId": "g3-l05", "stem": "Quin informe cal per a la revisió d'ofici dels actes nuls que han posat fi a la via administrativa?", "options": ["Cap informe", "El dictamen favorable de la Comissió Jurídica Assessora (a Catalunya)", "L'informe vinculant del Ministeri Fiscal", "L'autorització del jutjat de guardia"], "correct": 1, "explanation": "La revisió d'ofici d'actes nuls exigeix el dictamen favorable previ del Consell d'Estat o de l'òrgan consultiu equivalent de la comunitat autònoma; a Catalunya, la Comissió Jurídica Assessora.", "sourceChunkId": "g3-c010", "difficulty": 3, "status": "draft" },
-    { "id": "g3-l05-q5", "lessonId": "g3-l05", "stem": "La rectificació d'errors materials, de fet o aritmètics dels actes administratius:", "options": ["Només es pot fer via recurs", "Es pot fer en qualsevol moment", "Està prohibida", "Requereix sentència judicial prèvia"], "correct": 1, "explanation": "L'article 109 LPACAP permet rectificar en qualsevol moment, a instància dels interessats, els errors materials, de fet o aritmètics existents en els actes.", "sourceChunkId": "g3-c010", "difficulty": 2, "status": "draft" },
-
-    { "id": "g3-l06-q1", "lessonId": "g3-l06", "stem": "Com s'inicien els procediments de naturalesa sancionadora?", "options": ["Sempre a sol·licitud de l'interessat", "Sempre d'ofici per acord de l'òrgan competent", "Per denúncia obligatòria", "Per ordre judicial en tot cas"], "correct": 1, "explanation": "Els procediments sancionadors s'inicien sempre d'ofici per acord de l'òrgan competent, amb separació entre la fase instructora i la sancionadora.", "sourceChunkId": "g3-c011", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l06-q2", "lessonId": "g3-l06", "stem": "Pel que fa a les fases del procediment sancionador:", "options": ["Les fa el mateix òrgan", "Hi ha separació entre la fase instructora i la sancionadora, encomanades a òrgans diferents", "No hi ha fase d'instrucció", "La fase sancionadora és sempre judicial"], "correct": 1, "explanation": "El procediment sancionador ha d'establir la separació deguda entre la fase instructora i la sancionadora, que s'encomanen a òrgans diferents.", "sourceChunkId": "g3-c011", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l06-q3", "lessonId": "g3-l06", "stem": "Quina és la naturalesa dels informes en el procediment, llevat disposició expressa en contra?", "options": ["Obligatoris i vinculants", "Facultatius i no vinculants", "Vinculants però no obligatoris", "Sempre decisoris"], "correct": 1, "explanation": "L'article 79 LPACAP estableix que, llevat disposició expressa en contra, els informes són facultatius i no vinculants.", "sourceChunkId": "g3-c012", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l06-q4", "lessonId": "g3-l06", "stem": "Quin d'aquests elements ha de contenir l'acord d'iniciació del procediment sancionador?", "options": ["La sanció ja imposada", "La identificació de les persones presumptament responsables", "La resolució ferma", "L'informe del Ministeri Fiscal"], "correct": 1, "explanation": "L'acord d'iniciació (article 64) ha de contenir, entre altres, la identificació dels presumptes responsables, els fets, l'instructor i l'òrgan competent.", "sourceChunkId": "g3-c011", "difficulty": 2, "status": "draft" },
-
-    { "id": "g3-l07-q1", "lessonId": "g3-l07", "stem": "Quan és executiva la resolució que posa fi al procediment sancionador?", "options": ["Sempre", "Quan no sigui possible interposar-hi cap recurs ordinari en via administrativa", "Només si és favorable a l'infractor", "Quan ho decideixi el jutge"], "correct": 1, "explanation": "La resolució és executiva quan no sigui possible interposar-hi cap recurs ordinari en via administrativa; en la resolució es poden adoptar disposicions cautelars.", "sourceChunkId": "g3-c013", "difficulty": 3, "status": "draft" },
-    { "id": "g3-l07-q2", "lessonId": "g3-l07", "stem": "Quan es pot suspendre cautelarment una resolució executiva?", "options": ["Mai", "Si l'interessat manifesta la intenció d'interposar un recurs contenciós administratiu", "Només si ho demana l'instructor", "En cap cas, perquè és executiva"], "correct": 1, "explanation": "La resolució executiva es pot suspendre cautelarment si l'interessat manifesta a l'Administració la seva intenció d'interposar un recurs contenciós administratiu contra la resolució ferma en via administrativa.", "sourceChunkId": "g3-c013", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l07-q3", "lessonId": "g3-l07", "stem": "Què passa si l'infractor reconeix la seva responsabilitat un cop iniciat el procediment?", "options": ["S'arxiva sense sanció", "Es pot resoldre amb la imposició de la sanció que escaigui", "S'inicia un nou procediment", "La resolució passa a l'òrgan judicial"], "correct": 1, "explanation": "Un cop iniciat el procediment, si l'infractor reconeix la seva responsabilitat, es pot resoldre amb la imposició de la sanció que escaigui.", "sourceChunkId": "g3-c013", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l07-q4", "lessonId": "g3-l07", "stem": "La resolució del procediment sancionador:", "options": ["No posa fi a la via administrativa", "Posa fi a la via administrativa", "Sempre és recurrible en alçada", "Queda pendent d'aprovació superior"], "correct": 1, "explanation": "La resolució del procediment posa fi a la via administrativa; contra ella ja no caben recursos ordinaris en via administrativa.", "sourceChunkId": "g3-c013", "difficulty": 2, "status": "draft" },
-
-    { "id": "g3-l08-q1", "lessonId": "g3-l08", "stem": "Quin valor probatori tenen els documents formalitzats pels funcionaris amb condició d'autoritat?", "options": ["Cap valor", "Fan prova dels fets constatats llevat que s'acrediti el contrari", "Són veritat absoluta i indiscutible", "Només valen si els ratifica un jutge"], "correct": 1, "explanation": "L'article 77.5 LPACAP estableix que aquests documents fan prova dels fets constatats llevat que s'acrediti el contrari; no és una veritat absoluta.", "sourceChunkId": "g3-c014", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l08-q2", "lessonId": "g3-l08", "stem": "Quina condició tenen els funcionaris que exerceixen funcions de policia administrativa forestal, segons la Llei de forests?", "options": ["Mer funcionaris sense cap condició especial", "Agents de l'autoritat", "Autoritat judicial", "Personal laboral"], "correct": 1, "explanation": "L'article 58 de la Llei 43/2003 estableix que aquests funcionaris tenen la condició d'agents de l'autoritat i els fets constatats tenen presumpció de certesa.", "sourceChunkId": "g3-c014", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l08-q3", "lessonId": "g3-l08", "stem": "Quina facultat tenen els agents de l'autoritat en l'exercici de la inspecció?", "options": ["Entrar al domicili sense cap límit", "Entrar lliurement als llocs subjectes a inspecció, amb respecte a la inviolabilitat del domicili", "Detindre persones sense ordre", "Imposar sancions immediates"], "correct": 1, "explanation": "Poden entrar lliurement i sense avisar als llocs subjectes a inspecció, sempre amb respecte a la inviolabilitat del domicili, i practicar actes d'investigació.", "sourceChunkId": "g3-c014", "difficulty": 2, "status": "draft" },
-    { "id": "g3-l08-q4", "lessonId": "g3-l08", "stem": "Existeix un procediment d'inspecció reglat amb caràcter general a l'LPACAP?", "options": ["Sí, un procediment únic i tancat", "No, les potestats d'inspecció es regulen en lleis sectorials", "Sí, regulat al Codi penal", "Només per a la inspecció tributària"], "correct": 1, "explanation": "No hi ha un procediment d'inspecció reglat pròpiament; en diverses lleis sectorials es parla de les potestats d'inspecció (per exemple, la Llei de forests).", "sourceChunkId": "g3-c014", "difficulty": 3, "status": "draft" }
+    {
+      "id": "g3-l01-q1",
+      "lessonId": "g3-l01",
+      "stem": "Quina és la conseqüència que l'Administració dicti un acte prescindint totalment i absolutament del procediment establert?",
+      "options": [
+        "És nul·la de ple dret",
+        "És anul·lable a instància de part",
+        "És vàlida si no hi ha perjudici",
+        "Queda en suspensió fins a la notificació"
+      ],
+      "correct": 0,
+      "explanation": "L'article 47 LPACAP declara nuls de ple dret els actes dictats prescindint totalment i absolutament del procediment. No és una nul·litat que calgui instar: opera de ple dret.",
+      "sourceChunkId": "g3-c001",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l01-q2",
+      "lessonId": "g3-l01",
+      "stem": "Com es poden iniciar els procediments administratius?",
+      "options": [
+        "Només d'ofici",
+        "Només a sol·licitud de l'interessat",
+        "D'ofici o a sol·licitud de la persona interessada",
+        "Únicament per ordre judicial"
+      ],
+      "correct": 2,
+      "explanation": "Els procediments s'inicien d'ofici per acord de l'òrgan competent o a sol·licitud de la persona interessada. Excloure una de les dues vies és incorrecte.",
+      "sourceChunkId": "g3-c001",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l01-q3",
+      "lessonId": "g3-l01",
+      "stem": "Quina d'aquestes NO és una forma de terminació del procediment?",
+      "options": [
+        "La resolució",
+        "El desistiment",
+        "La declaració de caducitat",
+        "La notificació de l'inici"
+      ],
+      "correct": 3,
+      "explanation": "Posen fi al procediment la resolució, el desistiment, la renúncia, la caducitat i la impossibilitat material. La notificació de l'inici no el termina: el posa en marxa.",
+      "sourceChunkId": "g3-c002",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l01-q4",
+      "lessonId": "g3-l01",
+      "stem": "La resolució que es dicti en un procediment ha de ser:",
+      "options": [
+        "Motivada en tot cas",
+        "Motivada només si limita drets",
+        "Resoluda sense motivació si és favorable",
+        "Publicada al DOGC en tot cas"
+      ],
+      "correct": 0,
+      "explanation": "L'article 84 LPACAP exigeix que la resolució sigui motivada en tot cas, independentment del seu sentit.",
+      "sourceChunkId": "g3-c002",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l01-q5",
+      "lessonId": "g3-l01",
+      "stem": "Quin article de la LPACAP estableix la nul·litat de ple dret dels actes dictats prescindint del procediment?",
+      "options": [
+        "L'article 29",
+        "L'article 47",
+        "L'article 58",
+        "L'article 84"
+      ],
+      "correct": 1,
+      "explanation": "És l'article 47 el que preveu la nul·litat de ple dret en aquests supòsits. L'article 84 tracta de la motivació i el 58 de l'inici d'ofici.",
+      "sourceChunkId": "g3-c001",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l02-q1",
+      "lessonId": "g3-l02",
+      "stem": "Qui es persona en un procediment sense haver-lo iniciat, abans que es dicti resolució definitiva, té la consideració d'interessat?",
+      "options": [
+        "No, només qui el va promoure",
+        "Sí, si els seus interessos legítims poden quedar afectats",
+        "Només si ho autoritza l'òrgan",
+        "Només en procediments sancionadors"
+      ],
+      "correct": 1,
+      "explanation": "L'article 4 LPACAP considera interessats aquells els interessos legítims dels quals puguin ser afectats per la resolució i es personin abans que es dicti resolució definitiva.",
+      "sourceChunkId": "g3-c003",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l02-q2",
+      "lessonId": "g3-l02",
+      "stem": "Pel que fa a la representació, per als actes i les gestions de mer tràmit:",
+      "options": [
+        "S'ha d'acreditar sempre",
+        "Es presumeix",
+        "Cal poder notarial",
+        "No es permet el representant"
+      ],
+      "correct": 1,
+      "explanation": "Per als actes de mer tràmit la representació senzillament es presumeix; l'acreditació s'exigeix per a sol·licituds, recursos, desistiments i renúncies.",
+      "sourceChunkId": "g3-c003",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l02-q3",
+      "lessonId": "g3-l02",
+      "stem": "Quin termini té l'interessat per reparar la manca o insuficiència d'acreditació de la representació?",
+      "options": [
+        "Cinc dies",
+        "Deu dies",
+        "Un mes",
+        "Quinze dies"
+      ],
+      "correct": 1,
+      "explanation": "L'òrgan ha de concedir un termini de deu dies perquè s'aporti l'acreditació o es reparin el defecte, o un termini superior si les circumstàncies ho requereixen.",
+      "sourceChunkId": "g3-c003",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l02-q4",
+      "lessonId": "g3-l02",
+      "stem": "Quan en una sol·licitud figuren diversos interessats i no n'han assenyalat cap representant, les actuacions es fan amb:",
+      "options": [
+        "Tots ells per separat",
+        "El que figuri en primer terme",
+        "L'òrgan que decideixi",
+        "El darrer que signi"
+      ],
+      "correct": 1,
+      "explanation": "L'article 7 LPACAP estableix que, si no hi ha representant assenyalat, les actuacions es fan amb qui figuri en primer terme.",
+      "sourceChunkId": "g3-c003",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l02-q5",
+      "lessonId": "g3-l02",
+      "stem": "Quin és un dret dels interessats en el procediment?",
+      "options": [
+        "Presentar sempre documents originals",
+        "No presentar dades o documents no exigits que ja estiguin en poder de l'Administració",
+        "Aprovar directament la resolució",
+        "Evitar qualsevol notificació"
+      ],
+      "correct": 1,
+      "explanation": "Els interessats tenen dret a no presentar dades i documents no exigits per les normes del procediment que ja estiguin en poder de les administracions o que hagin elaborat aquestes.",
+      "sourceChunkId": "g3-c004",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l03-q1",
+      "lessonId": "g3-l03",
+      "stem": "Quan un termini s'assenyala per dies i no s'indica que siguin naturals, què s'exclou del còmput?",
+      "options": [
+        "Els diumenges només",
+        "Els dissabtes, els diumenges i els festius",
+        "Tots els dies no laborables de l'Administració",
+        "Només els festius nacionals"
+      ],
+      "correct": 1,
+      "explanation": "Els dies són hàbils per defecte i s'exclouen del còmput els dissabtes, els diumenges i els declarats festius (article 30 LPACAP).",
+      "sourceChunkId": "g3-c005",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l03-q2",
+      "lessonId": "g3-l03",
+      "stem": "Quina és la durada màxima d'un termini expressat en hores?",
+      "options": [
+        "Dotze hores",
+        "Vint-i-quatre hores",
+        "Quaranta-vuit hores",
+        "No hi ha límit"
+      ],
+      "correct": 1,
+      "explanation": "Els terminis per hores no poden tenir una durada superior a vint-i-quatre hores; en aquest cas s'han d'expressar en dies.",
+      "sourceChunkId": "g3-c005",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l03-q3",
+      "lessonId": "g3-l03",
+      "stem": "Quin efecte té la tramitació d'urgència sobre els terminis del procediment ordinari?",
+      "options": [
+        "Els redueix a la meitat, tret de sol·licituds i recursos",
+        "Els amplia un mes",
+        "No afecta cap termini",
+        "Els redueix a la meitat, inclosos els recursos"
+      ],
+      "correct": 0,
+      "explanation": "L'article 33 LPACAP redueix a la meitat els terminis del procediment ordinari, tret dels relatius a la presentació de sol·licituds i recursos.",
+      "sourceChunkId": "g3-c006",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l03-q4",
+      "lessonId": "g3-l03",
+      "stem": "Des de quan es computen els terminis fixats en mesos o anys?",
+      "options": [
+        "Des del dia de la notificació mateix",
+        "Des de l'endemà de la notificació o publicació",
+        "Des del primer dia del mes següent",
+        "Des de la data de la resolució ferma"
+      ],
+      "correct": 1,
+      "explanation": "Els terminis en mesos o anys es computen a partir de l'endemà del dia en què té lloc la notificació o publicació (o del següent a l'estimació/desestimació per silenci).",
+      "sourceChunkId": "g3-c005",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l03-q5",
+      "lessonId": "g3-l03",
+      "stem": "A qui obliguen els terminis establerts a les lleis?",
+      "options": [
+        "Només els interessats",
+        "Només les autoritats",
+        "Les autoritats, el personal i els interessats",
+        "Només l'òrgan instructor"
+      ],
+      "correct": 2,
+      "explanation": "L'article 29 LPACAP estableix que els terminis obliguen les autoritats i el personal al servei de les administracions competents i també els interessats.",
+      "sourceChunkId": "g3-c005",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l04-q1",
+      "lessonId": "g3-l04",
+      "stem": "L'acte administratiu es defineix com la manifestació de l'Administració en l'exercici d'una potestat:",
+      "options": [
+        "Reglamentària",
+        "Diferent de la reglamentària",
+        "Judicial",
+        "Legislativa"
+      ],
+      "correct": 1,
+      "explanation": "L'acte administratiu és la manifestació de voluntat, desig, judici o coneixement en l'exercici d'una potestat administrativa diferent de la reglamentària; la potestat reglamentària queda exclosa.",
+      "sourceChunkId": "g3-c007",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l04-q2",
+      "lessonId": "g3-l04",
+      "stem": "Qui està obligat a relacionar-se amb les administracions per mitjans electrònics?",
+      "options": [
+        "Totes les persones físiques",
+        "Les persones jurídiques",
+        "Només els funcionaris",
+        "Ningú, és voluntari per a tothom"
+      ],
+      "correct": 1,
+      "explanation": "L'article 14 LPACAP inclou entre els obligats a relacionar-se electrònicament les persones jurídiques, les entitats sense personalitat i els professionals amb col·legiació obligatòria, entre altres.",
+      "sourceChunkId": "g3-c008",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l04-q3",
+      "lessonId": "g3-l04",
+      "stem": "Quin d'aquests actes ha de ser necessàriament motivat?",
+      "options": [
+        "Un acte de mer tràmit",
+        "Un acte que limiti drets subjectius o interessos legítims",
+        "Una comunicació ordinària",
+        "Un registre d'entrada"
+      ],
+      "correct": 1,
+      "explanation": "L'article 35 LPACAP exigeix motivació, entre altres, als actes que limitin drets subjectius o interessos legítims.",
+      "sourceChunkId": "g3-c007",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l04-q4",
+      "lessonId": "g3-l04",
+      "stem": "Pel que fa a l'eficàcia, els actes de les administracions subjectes al dret administratiu:",
+      "options": [
+        "Només produeixen efectes després de la notificació en tot cas",
+        "Es presumeixen vàlids i produeixen efectes des de la data en què es dicten, llevat disposició en contra",
+        "No produeixen efectes fins que són ferms",
+        "Requereixen sempre aprovació superior"
+      ],
+      "correct": 1,
+      "explanation": "Els actes es presumeixen vàlids i produeixen efectes des de la data en què es dicten, llevat que disposin una altra cosa; l'eficàcia pot quedar demorada si ho exigeix el contingut o la notificació/publicació/aprovació.",
+      "sourceChunkId": "g3-c008",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l04-q5",
+      "lessonId": "g3-l04",
+      "stem": "Mitjançant quin òrgan s'han de produir els actes administratius?",
+      "options": [
+        "Qualsevol funcionari",
+        "L'òrgan competent, ajustant-se al procediment establert",
+        "L'òrgan judicial",
+        "El Consell de Ministres en tot cas"
+      ],
+      "correct": 1,
+      "explanation": "L'article 34 LPACAP estableix que els actes s'han de produir mitjançant l'òrgan competent i ajustar-se als requisits i al procediment establert.",
+      "sourceChunkId": "g3-c007",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l05-q1",
+      "lessonId": "g3-l05",
+      "stem": "Davant de quin òrgan s'interposa el recurs d'alçada?",
+      "options": [
+        "El mateix òrgan que va dictar l'acte",
+        "L'òrgan superior jeràrquic del que va dictar l'acte",
+        "El jutjat contenciós administratiu",
+        "El Consell d'Estat en tot cas"
+      ],
+      "correct": 1,
+      "explanation": "El recurs d'alçada es resol per l'òrgan superior jeràrquic del que va dictar l'acte, que no posa fi a la via administrativa.",
+      "sourceChunkId": "g3-c009",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l05-q2",
+      "lessonId": "g3-l05",
+      "stem": "El recurs potestatiu de reposició es presenta:",
+      "options": [
+        "Davant l'òrgan superior jeràrquic",
+        "Davant el mateix òrgan que va dictar l'acte que posa fi a la via administrativa",
+        "Davant el Tribunal Constitucional",
+        "Només davant la Comissió Jurídica Assessora"
+      ],
+      "correct": 1,
+      "explanation": "El recurs de reposició és potestatiu i es presenta davant el mateix òrgan que va dictar l'acte que posa fi a la via administrativa; també es pot impugnar directament al contenciós.",
+      "sourceChunkId": "g3-c009",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l05-q3",
+      "lessonId": "g3-l05",
+      "stem": "Quin és el termini per interposar el recurs d'alçada quan l'acte és exprés?",
+      "options": [
+        "Deu dies",
+        "Un mes",
+        "Dos mesos",
+        "Tres mesos"
+      ],
+      "correct": 1,
+      "explanation": "El termini per interposar el recurs d'alçada és d'un mes si l'acte és exprés; el màxim per dictar i notificar la resolució és de tres mesos.",
+      "sourceChunkId": "g3-c009",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l05-q4",
+      "lessonId": "g3-l05",
+      "stem": "Quin informe cal per a la revisió d'ofici dels actes nuls que han posat fi a la via administrativa?",
+      "options": [
+        "Cap informe",
+        "El dictamen favorable de la Comissió Jurídica Assessora (a Catalunya)",
+        "L'informe vinculant del Ministeri Fiscal",
+        "L'autorització del jutjat de guardia"
+      ],
+      "correct": 1,
+      "explanation": "La revisió d'ofici d'actes nuls exigeix el dictamen favorable previ del Consell d'Estat o de l'òrgan consultiu equivalent de la comunitat autònoma; a Catalunya, la Comissió Jurídica Assessora.",
+      "sourceChunkId": "g3-c010",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l05-q5",
+      "lessonId": "g3-l05",
+      "stem": "La rectificació d'errors materials, de fet o aritmètics dels actes administratius:",
+      "options": [
+        "Només es pot fer via recurs",
+        "Es pot fer en qualsevol moment",
+        "Està prohibida",
+        "Requereix sentència judicial prèvia"
+      ],
+      "correct": 1,
+      "explanation": "L'article 109 LPACAP permet rectificar en qualsevol moment, a instància dels interessats, els errors materials, de fet o aritmètics existents en els actes.",
+      "sourceChunkId": "g3-c010",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l06-q1",
+      "lessonId": "g3-l06",
+      "stem": "Com s'inicien els procediments de naturalesa sancionadora?",
+      "options": [
+        "Sempre a sol·licitud de l'interessat",
+        "Sempre d'ofici per acord de l'òrgan competent",
+        "Per denúncia obligatòria",
+        "Per ordre judicial en tot cas"
+      ],
+      "correct": 1,
+      "explanation": "Els procediments sancionadors s'inicien sempre d'ofici per acord de l'òrgan competent, amb separació entre la fase instructora i la sancionadora.",
+      "sourceChunkId": "g3-c011",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l06-q2",
+      "lessonId": "g3-l06",
+      "stem": "Pel que fa a les fases del procediment sancionador:",
+      "options": [
+        "Les fa el mateix òrgan",
+        "Hi ha separació entre la fase instructora i la sancionadora, encomanades a òrgans diferents",
+        "No hi ha fase d'instrucció",
+        "La fase sancionadora és sempre judicial"
+      ],
+      "correct": 1,
+      "explanation": "El procediment sancionador ha d'establir la separació deguda entre la fase instructora i la sancionadora, que s'encomanen a òrgans diferents.",
+      "sourceChunkId": "g3-c011",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l06-q3",
+      "lessonId": "g3-l06",
+      "stem": "Quina és la naturalesa dels informes en el procediment, llevat disposició expressa en contra?",
+      "options": [
+        "Obligatoris i vinculants",
+        "Facultatius i no vinculants",
+        "Vinculants però no obligatoris",
+        "Sempre decisoris"
+      ],
+      "correct": 1,
+      "explanation": "L'article 79 LPACAP estableix que, llevat disposició expressa en contra, els informes són facultatius i no vinculants.",
+      "sourceChunkId": "g3-c012",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l06-q4",
+      "lessonId": "g3-l06",
+      "stem": "Quin d'aquests elements ha de contenir l'acord d'iniciació del procediment sancionador?",
+      "options": [
+        "La sanció ja imposada",
+        "La identificació de les persones presumptament responsables",
+        "La resolució ferma",
+        "L'informe del Ministeri Fiscal"
+      ],
+      "correct": 1,
+      "explanation": "L'acord d'iniciació (article 64) ha de contenir, entre altres, la identificació dels presumptes responsables, els fets, l'instructor i l'òrgan competent.",
+      "sourceChunkId": "g3-c011",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l07-q1",
+      "lessonId": "g3-l07",
+      "stem": "Quan és executiva la resolució que posa fi al procediment sancionador?",
+      "options": [
+        "Sempre",
+        "Quan no sigui possible interposar-hi cap recurs ordinari en via administrativa",
+        "Només si és favorable a l'infractor",
+        "Quan ho decideixi el jutge"
+      ],
+      "correct": 1,
+      "explanation": "La resolució és executiva quan no sigui possible interposar-hi cap recurs ordinari en via administrativa; en la resolució es poden adoptar disposicions cautelars.",
+      "sourceChunkId": "g3-c013",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l07-q2",
+      "lessonId": "g3-l07",
+      "stem": "Quan es pot suspendre cautelarment una resolució executiva?",
+      "options": [
+        "Mai",
+        "Si l'interessat manifesta la intenció d'interposar un recurs contenciós administratiu",
+        "Només si ho demana l'instructor",
+        "En cap cas, perquè és executiva"
+      ],
+      "correct": 1,
+      "explanation": "La resolució executiva es pot suspendre cautelarment si l'interessat manifesta a l'Administració la seva intenció d'interposar un recurs contenciós administratiu contra la resolució ferma en via administrativa.",
+      "sourceChunkId": "g3-c013",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l07-q3",
+      "lessonId": "g3-l07",
+      "stem": "Què passa si l'infractor reconeix la seva responsabilitat un cop iniciat el procediment?",
+      "options": [
+        "S'arxiva sense sanció",
+        "Es pot resoldre amb la imposició de la sanció que escaigui",
+        "S'inicia un nou procediment",
+        "La resolució passa a l'òrgan judicial"
+      ],
+      "correct": 1,
+      "explanation": "Un cop iniciat el procediment, si l'infractor reconeix la seva responsabilitat, es pot resoldre amb la imposició de la sanció que escaigui.",
+      "sourceChunkId": "g3-c013",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l07-q4",
+      "lessonId": "g3-l07",
+      "stem": "La resolució del procediment sancionador:",
+      "options": [
+        "No posa fi a la via administrativa",
+        "Posa fi a la via administrativa",
+        "Sempre és recurrible en alçada",
+        "Queda pendent d'aprovació superior"
+      ],
+      "correct": 1,
+      "explanation": "La resolució del procediment posa fi a la via administrativa; contra ella ja no caben recursos ordinaris en via administrativa.",
+      "sourceChunkId": "g3-c013",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l08-q1",
+      "lessonId": "g3-l08",
+      "stem": "Quin valor probatori tenen els documents formalitzats pels funcionaris amb condició d'autoritat?",
+      "options": [
+        "Cap valor",
+        "Fan prova dels fets constatats llevat que s'acrediti el contrari",
+        "Són veritat absoluta i indiscutible",
+        "Només valen si els ratifica un jutge"
+      ],
+      "correct": 1,
+      "explanation": "L'article 77.5 LPACAP estableix que aquests documents fan prova dels fets constatats llevat que s'acrediti el contrari; no és una veritat absoluta.",
+      "sourceChunkId": "g3-c014",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "g3-l08-q2",
+      "lessonId": "g3-l08",
+      "stem": "Quina és una funció que la Llei de forests (art. 58) assigna a les administracions en matèria forestal?",
+      "options": [
+        "La recaptació d'impostos forestals",
+        "Les funcions de policia, custòdia i vigilància forestal",
+        "La concessió de llicències d'armes",
+        "La regulació del trànsit"
+      ],
+      "correct": 1,
+      "explanation": "L'art. 58 de la Llei 43/2003 assigna a les administracions les funcions de policia, custòdia i vigilància forestal. Els apartats que donaven als funcionaris la condició d'agents de l'autoritat van ser derogats per la Llei 4/2024.",
+      "sourceChunkId": "g3-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g3-l08-q3",
+      "lessonId": "g3-l08",
+      "stem": "La condició d'agent de l'autoritat i la presumpció de certesa dels funcionaris forestals de l'art. 58 de la Llei de forests:",
+      "options": [
+        "Estan vigents",
+        "Van ser derogades per la Llei 4/2024",
+        "Només s'apliquen a Catalunya",
+        "No han existit mai"
+      ],
+      "correct": 1,
+      "explanation": "Els apartats 3 i 4 de l'art. 58 van ser derogats per la Llei 4/2024 (vigent 10/11/2024); aquesta part de la guia està desactualitzada.",
+      "sourceChunkId": "g3-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g3-l08-q4",
+      "lessonId": "g3-l08",
+      "stem": "Existeix un procediment d'inspecció reglat amb caràcter general a l'LPACAP?",
+      "options": [
+        "Sí, un procediment únic i tancat",
+        "No, les potestats d'inspecció es regulen en lleis sectorials",
+        "Sí, regulat al Codi penal",
+        "Només per a la inspecció tributària"
+      ],
+      "correct": 1,
+      "explanation": "No hi ha un procediment d'inspecció reglat pròpiament; en diverses lleis sectorials es parla de les potestats d'inspecció (per exemple, la Llei de forests).",
+      "sourceChunkId": "g3-c014",
+      "difficulty": 3,
+      "status": "verified"
+    }
   ]
 }

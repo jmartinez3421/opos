@@ -6,8 +6,30 @@
     "officialTopics": [
       "El Reglament d'armes: tipus d'armes i llicències. Regulació de la tinença, la circulació i l'ús."
     ],
-    "lessonIds": ["e4-l01", "e4-l02", "e4-l03", "e4-l04", "e4-l05", "e4-l06", "e4-l07", "e4-l08", "e4-l09", "e4-l10"],
-    "reviewQuestionIds": ["e4-l01-q1", "e4-l02-q1", "e4-l03-q1", "e4-l04-q1", "e4-l05-q1", "e4-l06-q1", "e4-l07-q1", "e4-l08-q1", "e4-l09-q1", "e4-l10-q1"]
+    "lessonIds": [
+      "e4-l01",
+      "e4-l02",
+      "e4-l03",
+      "e4-l04",
+      "e4-l05",
+      "e4-l06",
+      "e4-l07",
+      "e4-l08",
+      "e4-l09",
+      "e4-l10"
+    ],
+    "reviewQuestionIds": [
+      "e4-l01-q1",
+      "e4-l02-q1",
+      "e4-l03-q1",
+      "e4-l04-q1",
+      "e4-l05-q1",
+      "e4-l06-q1",
+      "e4-l07-q1",
+      "e4-l08-q1",
+      "e4-l09-q1",
+      "e4-l10-q1"
+    ]
   },
   "lessons": [
     {
@@ -27,14 +49,36 @@
         "Atribuir la competència a la Generalitat: és exclusiva de l'Estat.",
         "Confondre el Reglament (RD 137/1993) amb la Llei (LO 4/2015)."
       ],
-      "coversTopics": [0],
-      "sources": [{ "chunkId": "e4-c001", "heading": "4.1. El Reglament d'armes: tipus d'armes i llicències" }],
-      "normFlags": [
-        { "norm": "Reial decret 137/1993, de 29 de gener (Reglament d'armes)", "issue": "modificada", "note": "Modificat el 2020; cal contrastar la redacció vigent amb el BOE.", "verified": false },
-        { "norm": "Llei orgànica 4/2015, de 30 de març (seguretat ciutadana)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+      "coversTopics": [
+        0
       ],
-      "questionIds": ["e4-l01-q1", "e4-l01-q2", "e4-l01-q3", "e4-l01-q4"],
-      "status": "draft"
+      "sources": [
+        {
+          "chunkId": "e4-c001",
+          "heading": "4.1. El Reglament d'armes: tipus d'armes i llicències"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Reial decret 137/1993, de 29 de gener (Reglament d'armes)",
+          "issue": "modificada",
+          "note": "Modificat el 2020; cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        },
+        {
+          "norm": "Llei orgànica 4/2015, de 30 de març (seguretat ciutadana)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
+      ],
+      "questionIds": [
+        "e4-l01-q1",
+        "e4-l01-q2",
+        "e4-l01-q3",
+        "e4-l01-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l02",
@@ -53,15 +97,31 @@
         "Confondre la data de l'arma antiga (1890) amb altres dates.",
         "Creure que l'arma Flobert és una arma d'aire: és una arma de foc de percussió anular."
       ],
-      "coversTopics": [0],
+      "coversTopics": [
+        0
+      ],
       "sources": [
-        { "chunkId": "e4-c002", "heading": "4.1.2. Definicions" },
-        { "chunkId": "e4-c003", "heading": "4.1.2. Definicions" },
-        { "chunkId": "e4-c004", "heading": "4.1.2. Definicions" }
+        {
+          "chunkId": "e4-c002",
+          "heading": "4.1.2. Definicions"
+        },
+        {
+          "chunkId": "e4-c003",
+          "heading": "4.1.2. Definicions"
+        },
+        {
+          "chunkId": "e4-c004",
+          "heading": "4.1.2. Definicions"
+        }
       ],
       "normFlags": [],
-      "questionIds": ["e4-l02-q1", "e4-l02-q2", "e4-l02-q3", "e4-l02-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l02-q1",
+        "e4-l02-q2",
+        "e4-l02-q3",
+        "e4-l02-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l03",
@@ -80,11 +140,23 @@
         "Posar les pistoles a la 2a categoria: són 1a categoria.",
         "Confondre el llindar de 24,2 joules (aire/gas) amb els 100 joules de l'arma Flobert."
       ],
-      "coversTopics": [0],
-      "sources": [{ "chunkId": "e4-c005", "heading": "4.1.3. Classificació de les armes reglamentades" }],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e4-c005",
+          "heading": "4.1.3. Classificació de les armes reglamentades"
+        }
+      ],
       "normFlags": [],
-      "questionIds": ["e4-l03-q1", "e4-l03-q2", "e4-l03-q3", "e4-l03-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l03-q1",
+        "e4-l03-q2",
+        "e4-l03-q3",
+        "e4-l03-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l04",
@@ -103,14 +175,27 @@
         "Confondre el llindar de cartutxos: 21 per a armes curtes i 11 per a llargues.",
         "Creure que tots els col·leccionistes queden exclosos de la tinença: poden tenir-ne amb requisits."
       ],
-      "coversTopics": [0],
+      "coversTopics": [
+        0
+      ],
       "sources": [
-        { "chunkId": "e4-c006", "heading": "4.1.4. Armes prohibides" },
-        { "chunkId": "e4-c007", "heading": "4.1.4. Armes prohibides" }
+        {
+          "chunkId": "e4-c006",
+          "heading": "4.1.4. Armes prohibides"
+        },
+        {
+          "chunkId": "e4-c007",
+          "heading": "4.1.4. Armes prohibides"
+        }
       ],
       "normFlags": [],
-      "questionIds": ["e4-l04-q1", "e4-l04-q2", "e4-l04-q3", "e4-l04-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l04-q1",
+        "e4-l04-q2",
+        "e4-l04-q3",
+        "e4-l04-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l05",
@@ -129,11 +214,23 @@
         "Confondre armes prohibides amb armes de guerra: són categories diferents.",
         "Pensar que un particular pot tenir una arma automàtica: és arma de guerra."
       ],
-      "coversTopics": [0],
-      "sources": [{ "chunkId": "e4-c008", "heading": "4.1.5. Armes de guerra" }],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e4-c008",
+          "heading": "4.1.5. Armes de guerra"
+        }
+      ],
       "normFlags": [],
-      "questionIds": ["e4-l05-q1", "e4-l05-q2", "e4-l05-q3", "e4-l05-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l05-q1",
+        "e4-l05-q2",
+        "e4-l05-q3",
+        "e4-l05-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l06",
@@ -152,18 +249,42 @@
         "Confondre la validesa de la llicència D (cinc anys) amb altres durades.",
         "Creure que la llicència C és vàlida fora de servei: no ho és."
       ],
-      "coversTopics": [0],
+      "coversTopics": [
+        0
+      ],
       "sources": [
-        { "chunkId": "e4-c008", "heading": "4.1.6. Llicències, autoritzacions especials i targetes d'armes" },
-        { "chunkId": "e4-c009", "heading": "4.1.6.1. Obtenció de la llicència" },
-        { "chunkId": "e4-c010", "heading": "4.1.6.2. Expedició de llicències D a particulars" },
-        { "chunkId": "e4-c013", "heading": "4.1.6.9. Llicències per a l'exercici de funcions de custòdia i vigilància" }
+        {
+          "chunkId": "e4-c008",
+          "heading": "4.1.6. Llicències, autoritzacions especials i targetes d'armes"
+        },
+        {
+          "chunkId": "e4-c009",
+          "heading": "4.1.6.1. Obtenció de la llicència"
+        },
+        {
+          "chunkId": "e4-c010",
+          "heading": "4.1.6.2. Expedició de llicències D a particulars"
+        },
+        {
+          "chunkId": "e4-c013",
+          "heading": "4.1.6.9. Llicències per a l'exercici de funcions de custòdia i vigilància"
+        }
       ],
       "normFlags": [
-        { "norm": "Reial decret 137/1993 (Reglament d'armes)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+        {
+          "norm": "Reial decret 137/1993 (Reglament d'armes)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
       ],
-      "questionIds": ["e4-l06-q1", "e4-l06-q2", "e4-l06-q3", "e4-l06-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l06-q1",
+        "e4-l06-q2",
+        "e4-l06-q3",
+        "e4-l06-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l07",
@@ -176,20 +297,33 @@
         "Els menors de setze anys poden utilitzar armes de caça major acompanyats d'un adult amb llicència.",
         "Les autoritzacions per a menors duren fins a la majoria d'edat.",
         "Els estrangers no residents a la CEE poden obtenir autorització per a un màxim de tres armes.",
-        "Per viatjar per la CEE cal la Targeta Europea d'Armes de Foc."
+        "La Targeta Europea d'Armes de Foc és vàlida com a màxim cinc anys, prorrogable."
       ],
       "examTraps": [
         "Confondre l'edat mínima (setze anys per a caça major; catorze per a la categoria 3a 2).",
         "Pensar que la Targeta Europea d'Armes de Foc no és necessària per viatjar dins la CEE."
       ],
-      "coversTopics": [0],
+      "coversTopics": [
+        0
+      ],
       "sources": [
-        { "chunkId": "e4-c011", "heading": "4.1.6.5. Autoritzacions especials d'ús d'armes per a menors" },
-        { "chunkId": "e4-c012", "heading": "4.1.6.7. Autorització d'armes per a viatges a través dels estats membres de la CEE" }
+        {
+          "chunkId": "e4-c011",
+          "heading": "4.1.6.5. Autoritzacions especials d'ús d'armes per a menors"
+        },
+        {
+          "chunkId": "e4-c012",
+          "heading": "4.1.6.7. Autorització d'armes per a viatges a través dels estats membres de la CEE"
+        }
       ],
       "normFlags": [],
-      "questionIds": ["e4-l07-q1", "e4-l07-q2", "e4-l07-q3", "e4-l07-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l07-q1",
+        "e4-l07-q2",
+        "e4-l07-q3",
+        "e4-l07-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l08",
@@ -208,11 +342,23 @@
         "Creure que la revista es pot passar sense presentar l'arma: és inexcusable.",
         "Confondre els mesos de revista (abril per a forces i cossos; maig per a llicència C)."
       ],
-      "coversTopics": [1],
-      "sources": [{ "chunkId": "e4-c014", "heading": "Les revistes les han de passar" }],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e4-c014",
+          "heading": "Les revistes les han de passar"
+        }
+      ],
       "normFlags": [],
-      "questionIds": ["e4-l08-q1", "e4-l08-q2", "e4-l08-q3", "e4-l08-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l08-q1",
+        "e4-l08-q2",
+        "e4-l08-q3",
+        "e4-l08-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l09",
@@ -231,14 +377,27 @@
         "Pensar que es poden portar armes carregades per la via pública: han d'anar desmuntades o enfundades.",
         "oblidar l'obligació de declarar immediatament la pèrdua o sostracció."
       ],
-      "coversTopics": [1],
+      "coversTopics": [
+        1
+      ],
       "sources": [
-        { "chunkId": "e4-c015", "heading": "4.2.5. Disposicions comunes sobre tinença i ús d'armes" },
-        { "chunkId": "e4-c016", "heading": "4.2.5. Disposicions comunes sobre tinença i ús d'armes" }
+        {
+          "chunkId": "e4-c015",
+          "heading": "4.2.5. Disposicions comunes sobre tinença i ús d'armes"
+        },
+        {
+          "chunkId": "e4-c016",
+          "heading": "4.2.5. Disposicions comunes sobre tinença i ús d'armes"
+        }
       ],
       "normFlags": [],
-      "questionIds": ["e4-l09-q1", "e4-l09-q2", "e4-l09-q3", "e4-l09-q4"],
-      "status": "draft"
+      "questionIds": [
+        "e4-l09-q1",
+        "e4-l09-q2",
+        "e4-l09-q3",
+        "e4-l09-q4"
+      ],
+      "status": "verified"
     },
     {
       "id": "e4-l10",
@@ -246,75 +405,683 @@
       "order": 9,
       "title": "Infraccions en matèria d'armes",
       "minutes": 4,
-      "summaryMd": "Les infraccions en matèria d'armes es classifiquen en **molt greus, greus i lleus** (si no constitueixen delicte). Alguns exemples:\n\n- **Infraccions greus:** l'ús d'armes de foc prohibides, amb confiscació de les armes i municions; l'ús d'armes de foc curtes sense llicència, autorització especial o guia de pertinença; l'omissió o insuficiència de les mesures de seguretat obligatòries; portar armes en establiments públics i llocs de reunió, llevat dels llocs habilitats.\n- **Infraccions lleus:** l'omissió de les revistes, dels dipòsits o de l'exhibició de les armes als agents; l'omissió o insuficiència de mesures per garantir la conservació de la documentació.\n\nLa Llei orgànica 4/2015 de seguretat ciutadana és la que tipifica les infraccions en matèria d'armes.",
+      "summaryMd": "Les infraccions en matèria d'armes es classifiquen en **molt greus, greus i lleus** (si no constitueixen delicte), segons els articles 155 a 158 del Reglament d'armes. Alguns exemples:\n\n- **Molt greus (art. 155):** l'ús d'armes de foc prohibides, amb incautació de les armes i municions; l'ús d'armes de foc curtes sense llicència, autorització especial o guia de pertinença; la fabricació o el comerç d'armes prohibides o de guerra sense habilitació.\n- **Greus (art. 156):** portar armes en establiments públics i llocs de reunió, llevat dels llocs habilitats; l'ús d'armes reglamentàries sense les mesures de seguretat obligatòries; l'adquisició o tinença d'armes per particulars sense autoritzacions o llicències.\n- **Lleus (art. 157):** l'omissió de les revistes, dels dipòsits o de l'exhibició de les armes als agents; no donar compte a la Guàrdia Civil de la pèrdua, destrucció, robatori o sostracció de les armes o de la documentació.\n\nLa Llei orgànica 4/2015 de seguretat ciutadana també tipifica infraccions en matèria d'armes (arts. 36 i 37).",
       "keyPoints": [
         "Les infraccions es classifiquen en molt greus, greus i lleus.",
-        "L'ús d'armes prohibides o de curtes sense llicència és infracció greu.",
-        "L'omissió de les revistes és infracció lleu.",
-        "La LO 4/2015 tipifica les infraccions en matèria d'armes."
+        "L'ús d'armes de foc prohibides o de curtes sense llicència és infracció molt greu (art. 155).",
+        "Portar armes en establiments públics o incomplir les mesures de seguretat és infracció greu (art. 156).",
+        "L'omissió de les revistes o no declarar la pèrdua és infracció lleu (art. 157)."
       ],
       "examTraps": [
-        "Confondre la gravetat: l'ús d'armes prohibides és greu, l'omissió de revistes és lleu.",
+        "Confondre la gravetat: l'ús d'armes prohibides és molt greu; l'omissió de revistes és lleu.",
         "Pensar que les infraccions sempre són penals: només ho són si constitueixen delicte."
       ],
-      "coversTopics": [1],
-      "sources": [{ "chunkId": "e4-c017", "heading": "4.2.6. Infraccions" }],
-      "normFlags": [
-        { "norm": "Llei orgànica 4/2015, de 30 de març (seguretat ciutadana)", "issue": "modificada", "note": "Cal contrastar la redacció vigent amb el BOE.", "verified": false }
+      "coversTopics": [
+        1
       ],
-      "questionIds": ["e4-l10-q1", "e4-l10-q2", "e4-l10-q3", "e4-l10-q4"],
-      "status": "draft"
+      "sources": [
+        {
+          "chunkId": "e4-c017",
+          "heading": "4.2.6. Infraccions"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei orgànica 4/2015, de 30 de març (seguretat ciutadana)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": true
+        }
+      ],
+      "questionIds": [
+        "e4-l10-q1",
+        "e4-l10-q2",
+        "e4-l10-q3",
+        "e4-l10-q4"
+      ],
+      "status": "verified"
     }
   ],
   "questions": [
-    { "id": "e4-l01-q1", "lessonId": "e4-l01", "stem": "Quin òrgan exerceix la intervenció d'armes, explosius, cartutxeria i articles pirotècnics?", "options": ["El Ministeri de Defensa", "El Ministeri de l'Interior, a través de la Direcció General de la Guàrdia Civil", "La Generalitat de Catalunya", "El Ministeri de Justícia"], "correct": 1, "explanation": "La Llei orgànica 4/2015 atribueix la intervenció d'armes al Ministeri de l'Interior, que l'exerceix a través de la Direcció General de la Guàrdia Civil.", "sourceChunkId": "e4-c001", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l01-q2", "lessonId": "e4-l01", "stem": "Quina norma aprova el Reglament d'armes?", "options": ["La Llei orgànica 4/2015", "El Reial decret 137/1993, de 29 de gener", "La Llei 43/2003, de forests", "El Reial decret 266/2007"], "correct": 1, "explanation": "El Reglament d'armes s'aprova pel Reial decret 137/1993, de 29 de gener, modificat el 2020. La LO 4/2015 és la llei de seguretat ciutadana.", "sourceChunkId": "e4-c001", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l01-q3", "lessonId": "e4-l01", "stem": "Sobre qui recau la competència en matèria d'armes i explosius, segons la Constitució?", "options": ["És compartida entre l'Estat i les comunitats autònomes", "És competència exclusiva de l'Estat", "Correspon a les comunitats autònomes", "Correspon als municipis"], "correct": 1, "explanation": "L'article 149 de la Constitució reserva a l'Estat com a competència exclusiva el règim de producció, comerç, tinença i ús d'armes i explosius.", "sourceChunkId": "e4-c001", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l01-q4", "lessonId": "e4-l01", "stem": "Quina d'aquestes conductes és una infracció lleu en matèria d'armes?", "options": ["L'ús d'armes de foc prohibides", "L'omissió o insuficiència de mesures per conservar la documentació d'armes", "L'ús d'armes curtes sense llicència", "Portar armes de guerra"], "correct": 1, "explanation": "És infracció lleu l'omissió o insuficiència de mesures per garantir la conservació de la documentació d'armes i explosius, i la falta de denúncia de la pèrdua o sostracció d'aquesta documentació.", "sourceChunkId": "e4-c001", "difficulty": 2, "status": "draft" },
-
-    { "id": "e4-l02-q1", "lessonId": "e4-l02", "stem": "A partir de quina data es considera que una arma de foc és «antiga»?", "options": ["L'1 de gener de 1890", "L'1 de gener de 1900", "L'1 de gener de 1850", "L'1 de gener de 1920"], "correct": 0, "explanation": "És arma antiga l'arma de foc el model o l'any de fabricació de la qual és anterior a l'1 de gener de 1890.", "sourceChunkId": "e4-c002", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l02-q2", "lessonId": "e4-l02", "stem": "Com es defineix una arma automàtica?", "options": ["Una arma que es recarrega manualment abans de cada tret", "Una arma que recarrega automàticament i permet diversos trets successius mentre s'acciona el disparador", "Una arma d'aire comprimit", "Una arma blanca"], "correct": 1, "explanation": "L'arma automàtica recarrega automàticament després de cada disparament i permet efectuar diversos trets successius mentre estigui accionat el disparador.", "sourceChunkId": "e4-c002", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l02-q3", "lessonId": "e4-l02", "stem": "Quina és la longitud màxima del canó (o total) d'una arma de foc curta?", "options": ["Canó fins a 30 cm o longitud total fins a 60 cm", "Canó fins a 50 cm o longitud total fins a 100 cm", "Canó fins a 20 cm o longitud total fins a 40 cm", "No hi ha límit definit"], "correct": 0, "explanation": "És arma de foc curta la que té un canó que no excedeixi 30 cm o una longitud total que no excedeixi 60 cm; la llarga és qualsevol que no sigui curta.", "sourceChunkId": "e4-c003", "difficulty": 3, "status": "draft" },
-    { "id": "e4-l02-q4", "lessonId": "e4-l02", "stem": "Quina energia cinètica en boca no pot superar l'arma Flobert?", "options": ["24,2 joules", "100 joules", "200 joules", "500 joules"], "correct": 1, "explanation": "L'arma Flobert és de percussió anular i la seva energia cinètica en boca no pot sobrepassar els 100 joules per a cap calibre.", "sourceChunkId": "e4-c003", "difficulty": 3, "status": "draft" },
-
-    { "id": "e4-l03-q1", "lessonId": "e4-l03", "stem": "A quina categoria pertanyen les pistoles i els revòlvers?", "options": ["1a categoria", "2a categoria", "3a categoria", "4a categoria"], "correct": 0, "explanation": "La 1a categoria comprèn les armes de foc curtes, és a dir, les pistoles i els revòlvers.", "sourceChunkId": "e4-c005", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l03-q2", "lessonId": "e4-l03", "stem": "Quina categoria inclou les armes de foc llargues ratllades utilitzables per a caça major?", "options": ["1a categoria", "2a categoria", "3a categoria", "4a categoria"], "correct": 1, "explanation": "La 2a categoria comprèn, entre altres, les armes de foc llargues ratllades utilitzables per a caça major.", "sourceChunkId": "e4-c005", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l03-q3", "lessonId": "e4-l03", "stem": "A partir de quina energia cinètica del projectil a la boca es classifiquen les armes d'aire o gas comprimit a la 3a categoria?", "options": ["24,2 joules", "100 joules", "150 joules", "10 joules"], "correct": 0, "explanation": "Les armes accionades per aire o gas comprimit s'inclouen a la 3a categoria quan l'energia cinètica del projectil a la boca excedeixi els 24,2 joules.", "sourceChunkId": "e4-c005", "difficulty": 3, "status": "draft" },
-    { "id": "e4-l03-q4", "lessonId": "e4-l03", "stem": "Què comprèn la 3a categoria, entre altres?", "options": ["Només pistoles", "Escopetes i altres armes llargues d'ànima llisa, i armes d'aire o gas amb energia superior a 24,2 joules", "Només armes de guerra", "Únicament armes prohibides"], "correct": 1, "explanation": "La 3a categoria inclou les armes llargues ratllades esportives de calibre 5,6 mm, les escopetes i altres armes llargues d'ànima llisa, i les armes d'aire o gas amb energia superior a 24,2 joules.", "sourceChunkId": "e4-c005", "difficulty": 2, "status": "draft" },
-
-    { "id": "e4-l04-q1", "lessonId": "e4-l04", "stem": "Quina d'aquestes armes està prohibida?", "options": ["Una escopeta de caça reglamentària", "Un bastó estoc", "Una arma antiga del segle XIX", "Una arma inutilitzada degudament"], "correct": 1, "explanation": "Els bastons estoc, els punyals de qualsevol classe i les navalles automàtiques es consideren armes prohibides.", "sourceChunkId": "e4-c006", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l04-q2", "lessonId": "e4-l04", "stem": "Quina capacitat de càrrega converteix una arma curta semiautomàtica de percussió central en prohibida?", "options": ["Superior a 11 cartutxos", "Superior a 21 cartutxos", "Superior a 5 cartutxos", "Qualsevol capacitat"], "correct": 1, "explanation": "Les armes de foc curtes semiautomàtiques de percussió central amb capacitat superior a vint-i-un cartutxos (inclòs el de la recambra) són prohibides; per a les llargues el llindar és d'onze cartutxos.", "sourceChunkId": "e4-c007", "difficulty": 3, "status": "draft" },
-    { "id": "e4-l04-q3", "lessonId": "e4-l04", "stem": "Què es considera un punyal a efectes de la prohibició?", "options": ["Qualsevol arma blanca", "Una arma blanca de fulla menor d'11 cm, de dos talls i punxeguda", "Només les navalles de més de 15 cm", "Les armes de foc simulades"], "correct": 1, "explanation": "Es consideren punyals les armes blanques de fulla menor d'11 centímetres, de dos talls i punxeguda; els punyals i les navalles automàtiques estan prohibits.", "sourceChunkId": "e4-c006", "difficulty": 3, "status": "draft" },
-    { "id": "e4-l04-q4", "lessonId": "e4-l04", "stem": "Qui pot tenir armes prohibides amb els requisits del Reglament?", "options": ["Ningú en cap cas", "Els museus, col·leccionistes o organismes", "Només els caçadors", "Només els menors d'edat"], "correct": 1, "explanation": "No es considera prohibida la tinença de les armes pels museus, col·leccionistes o organismes, amb els requisits i condicions que determina el Reglament d'armes.", "sourceChunkId": "e4-c006", "difficulty": 2, "status": "draft" },
-
-    { "id": "e4-l05-q1", "lessonId": "e4-l05", "stem": "A partir de quin calibre una arma de foc es considera arma de guerra?", "options": ["A partir de 20 mm", "A partir de 5,6 mm", "A partir de 9 mm", "A partir de 12 mm"], "correct": 0, "explanation": "Són armes de guerra les armes de foc o sistemes d'armes de foc de calibre igual o superior a 20 mm, entre altres.", "sourceChunkId": "e4-c008", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l05-q2", "lessonId": "e4-l05", "stem": "Quina d'aquestes és una arma de guerra?", "options": ["Una escopeta d'ànima llisa", "Una arma de foc automàtica", "Un revòlver", "Una arma Flobert"], "correct": 1, "explanation": "Les armes de foc automàtiques es consideren armes de guerra i queden prohibides per a particulars.", "sourceChunkId": "e4-c008", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l05-q3", "lessonId": "e4-l05", "stem": "Qui pot adquirir, posseir i utilitzar armes de guerra?", "options": ["Els particulars amb llicència", "Ningú, són prohibides per a particulars", "Els caçadors", "Els col·leccionistes sense requisits"], "correct": 1, "explanation": "Les armes de guerra queden prohibides per a particulars en la seva adquisició, tinença i ús; només poden ser dotació dels cossos de seguretat en els termes que fixi el Govern.", "sourceChunkId": "e4-c008", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l05-q4", "lessonId": "e4-l05", "stem": "Qui determina les armes de guerra que poden ser dotació dels membres de les forces i cossos de seguretat?", "options": ["El Ministeri de Defensa sol", "El Govern de l'Estat, a proposta conjunta de Defensa i Interior", "La Guàrdia Civil", "El Ministeri de l'Interior sol"], "correct": 1, "explanation": "Correspon al Govern de l'Estat, a proposta conjunta dels ministeris de Defensa i de l'Interior, determinar aquestes armes de dotació.", "sourceChunkId": "e4-c008", "difficulty": 3, "status": "draft" },
-
-    { "id": "e4-l06-q1", "lessonId": "e4-l06", "stem": "Quina és la validesa de la llicència D d'armes?", "options": ["Un any", "Cinc anys", "Deu anys", "Indefinida"], "correct": 1, "explanation": "La llicència D té cinc anys de validesa i autoritza per portar i utilitzar fins a cinc armes de la categoria 2a 2; ningú no pot tenir més d'una llicència D.", "sourceChunkId": "e4-c010", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l06-q2", "lessonId": "e4-l06", "stem": "Quantes armes com a màxim pot autoritzar la llicència E en total?", "options": ["Cinc", "Sis", "Dotze", "Vint"], "correct": 2, "explanation": "La llicència E no ha de permetre excedir sis escopetes o sis armes llargues ratllades per a tir esportiu, ni dotze armes en total.", "sourceChunkId": "e4-c010", "difficulty": 3, "status": "draft" },
-    { "id": "e4-l06-q3", "lessonId": "e4-l06", "stem": "Quan té validesa la llicència C (custòdia i vigilància)?", "options": ["Deu anys", "Cinc anys", "Només durant la prestació del servei de seguretat", "Tota la vida"], "correct": 2, "explanation": "Les llicències C tenen validesa exclusivament durant el temps de prestació del servei de seguretat i queden sense efecte quan el titular és fora de servei o cessa en el càrrec.", "sourceChunkId": "e4-c013", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l06-q4", "lessonId": "e4-l06", "stem": "On s'ha de presentar la sol·licitud d'expedició de les llicències d'armes?", "options": ["A l'Ajuntament del domicili", "A la Intervenció d'Armes de la Guàrdia Civil del domicili", "Al Ministeri de Justícia", "A qualsevol comissaria de policia"], "correct": 1, "explanation": "La sol·licitud d'expedició de les llicències d'armes s'ha de presentar a la Intervenció d'Armes de la Guàrdia Civil corresponent al domicili de l'interessat.", "sourceChunkId": "e4-c009", "difficulty": 1, "status": "draft" },
-
-    { "id": "e4-l07-q1", "lessonId": "e4-l07", "stem": "Quina edat mínima cal tenir per utilitzar armes llargues ratllades de caça major en categoria júnior?", "options": ["Catorze anys", "Setze anys", "Divuit anys", "Vint-i-un anys"], "correct": 1, "explanation": "Els majors de setze i menors de divuit anys poden utilitzar armes llargues ratllades per a caça major (categoria 3a 1) per a la caça o competicions júnior, acompanyats d'un adult amb llicència D, E o F.", "sourceChunkId": "e4-c011", "difficulty": 3, "status": "draft" },
-    { "id": "e4-l07-q2", "lessonId": "e4-l07", "stem": "Fins quan tenen validesa les autoritzacions especials d'ús d'armes per a menors?", "options": ["Un any", "Cinc anys", "Fins a la majoria d'edat del titular", "Deu anys"], "correct": 2, "explanation": "Les autoritzacions especials d'ús d'armes per a menors tenen validesa fins a la majoria d'edat dels titulars, sense necessitat de renovacions, i les concedeix el director general de la Guàrdia Civil.", "sourceChunkId": "e4-c011", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l07-q3", "lessonId": "e4-l07", "stem": "Quin document cal per portar armes reglamentades en un viatge per Espanya d'un resident d'un altre país de la Unió Europea?", "options": ["El passaport", "La Targeta Europea d'Armes de Foc", "La llicència de caça espanyola", "Un permís de l'Ajuntament"], "correct": 1, "explanation": "La tinença d'una arma de foc reglamentada durant un viatge per Espanya d'un resident d'un altre Estat membre de la UE només s'autoritza si ha obtingut la Targeta Europea d'Armes de Foc.", "sourceChunkId": "e4-c012", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l07-q4", "lessonId": "e4-l07", "stem": "Quina és la durada màxima d'una autorització per a viatges a través dels estats membres de la CEE?", "options": ["Un mes", "Un any, renovable", "Cinc anys", "No té límit"], "correct": 1, "explanation": "Les autoritzacions es poden concedir per a un o diversos viatges i per un termini màxim d'un any, renovable, i es fan constar a la Targeta Europea d'Armes de Foc.", "sourceChunkId": "e4-c012", "difficulty": 3, "status": "draft" },
-
-    { "id": "e4-l08-q1", "lessonId": "e4-l08", "stem": "Quina és la conseqüència de no passar dues revistes consecutives de l'arma?", "options": ["Cap conseqüència", "L'anul·lació i retirada de la guia de pertinença", "Una sanció econòmica automàtica", "L'ingrés a la llicència C"], "correct": 1, "explanation": "El fet de no passar dues revistes consecutives és causa d'anul·lació i retirada de la guia de pertinença, i l'arma dipositada ha de seguir la destinació establerta reglamentàriament.", "sourceChunkId": "e4-c014", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l08-q2", "lessonId": "e4-l08", "stem": "Què és inexcusable per passar la revista de l'arma?", "options": ["Presentar el DNI", "Presentar l'arma personalment o per tercer degudament autoritzat per escrit", "Pagament d'una taxa", "Declaració de l'Ajuntament"], "correct": 1, "explanation": "Per passar la revista és inexcusable la presentació de l'arma, personalment o per mitjà de tercer degudament autoritzat per escrit.", "sourceChunkId": "e4-c014", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l08-q3", "lessonId": "e4-l08", "stem": "Quin mes tenen assignat per passar la revista els posseïdors de llicència C?", "options": ["Abril", "Maig", "Juny", "Desembre"], "correct": 1, "explanation": "Els posseïdors de llicència C han de passar revista durant el mes de maig davant la Intervenció d'Armes corresponent; el personal de l'exèrcit i forces i cossos de seguretat ho fa l'abril.", "sourceChunkId": "e4-c014", "difficulty": 3, "status": "draft" },
-    { "id": "e4-l08-q4", "lessonId": "e4-l08", "stem": "A qui es poden prestar les armes de caça temporalment?", "options": ["A qualsevol persona", "A qui estigui proveït de llicència de caça i de la llicència d'arma llarga ratllada o escopeta corresponent", "Només a familiars", "Només a residents a l'estranger"], "correct": 1, "explanation": "Tant els espanyols com els estrangers residents a Espanya poden prestar les armes de caça a qui estigui proveït de llicència de caça i de la llicència d'arma llarga ratllada per a caça major o escopeta corresponent.", "sourceChunkId": "e4-c014", "difficulty": 2, "status": "draft" },
-
-    { "id": "e4-l09-q1", "lessonId": "e4-l09", "stem": "Com s'han de portar les armes reglamentàries per les vies i llocs públics urbans?", "options": ["Carregades i a mà", "Desmuntades o dins de les seves caixes o fundes", "Ocultes sota la roba", "Sempre amb el fiador tret"], "correct": 1, "explanation": "Només es poden portar armes reglamentàries per les vies i llocs públics urbans, i desmuntades o dins de les seves caixes o fundes, durant el trajecte entre el lloc on es guarden i el lloc d'activitat autoritzada.", "sourceChunkId": "e4-c016", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l09-q2", "lessonId": "e4-l09", "stem": "Quina obligació té el titular d'una arma en cas de pèrdua, robatori o sostracció?", "options": ["Cap obligació", "Declarar-ho immediatament a la Intervenció d'Armes", "Esperar un mes", "Comunicar-ho només a l'Ajuntament"], "correct": 1, "explanation": "Els titulars estan obligats a declarar immediatament a la Intervenció d'Armes la pèrdua, destrucció, robatori o sostracció de les armes o de la seva documentació.", "sourceChunkId": "e4-c015", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l09-q3", "lessonId": "e4-l09", "stem": "On poden ser utilitzades les armes?", "options": ["A qualsevol lloc públic", "Als polígons, galeries o camps de tir i als espais de caça, pesca o activitats esportives", "Només al domicili", "A la via pública en tot cas"], "correct": 1, "explanation": "Les armes només poden ser utilitzades als polígons, galeries o camps de tir i als camps o espais idonis per a l'exercici de la caça, la pesca o d'altres activitats esportives.", "sourceChunkId": "e4-c016", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l09-q4", "lessonId": "e4-l09", "stem": "Quina d'aquestes és una obligació comuna de qui posseeix armes de foc sotmeses a llicència?", "options": ["Guardar-les en qualsevol lloc", "Guardar-les en lloc segur i adoptar mesures contra l'accés de persones no autoritzades", "No declarar mai cap pèrdua", "Prestar-les sense control"], "correct": 1, "explanation": "Els posseïdors estan obligats a guardar les armes en lloc segur i a adoptar les mesures necessàries per reduir el risc d'accés de persones no autoritzades i evitar la pèrdua, robatori o sostracció.", "sourceChunkId": "e4-c015", "difficulty": 1, "status": "draft" },
-
-    { "id": "e4-l10-q1", "lessonId": "e4-l10", "stem": "Quina d'aquestes conductes és una infracció greu en matèria d'armes?", "options": ["L'omissió de les revistes", "L'ús d'armes de foc prohibides", "La falta de conservació de la documentació", "L'omissió de l'exhibició de l'arma"], "correct": 1, "explanation": "L'ús d'armes de foc prohibides, amb confiscació de les armes i municions, es considera infracció greu. L'omissió de revistes o de la conservació de la documentació són infraccions lleus.", "sourceChunkId": "e4-c017", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l10-q2", "lessonId": "e4-l10", "stem": "Quina norma tipifica les infraccions en matèria d'armes?", "options": ["El Reglament d'armes (RD 137/1993)", "La Llei orgànica 4/2015 de seguretat ciutadana", "La Llei 43/2003 de forests", "El Codi penal exclusivament"], "correct": 1, "explanation": "És la Llei orgànica 4/2015, de 30 de març, de protecció de la seguretat ciutadana, la que tipifica les infraccions en matèria d'armes.", "sourceChunkId": "e4-c001", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l10-q3", "lessonId": "e4-l10", "stem": "L'omissió de les revistes de les armes es considera:", "options": ["Infracció molt greu", "Infracció greu", "Infracció lleu", "Delicte en tot cas"], "correct": 2, "explanation": "L'omissió de les revistes, dels dipòsits o de l'exhibició de les armes als agents es considera infracció lleu (si no constitueix delicte).", "sourceChunkId": "e4-c017", "difficulty": 2, "status": "draft" },
-    { "id": "e4-l10-q4", "lessonId": "e4-l10", "stem": "Les infraccions en matèria d'armes es classifiquen en:", "options": ["Només greus i lleus", "Molt greus, greus i lleus", "Greus i molt greus només", "Lleus i penals només"], "correct": 1, "explanation": "Les infraccions es classifiquen en molt greus, greus i lleus, sempre que no constitueixin delicte.", "sourceChunkId": "e4-c017", "difficulty": 1, "status": "draft" }
+    {
+      "id": "e4-l01-q1",
+      "lessonId": "e4-l01",
+      "stem": "Quin òrgan exerceix la intervenció d'armes, explosius, cartutxeria i articles pirotècnics?",
+      "options": [
+        "El Ministeri de Defensa",
+        "El Ministeri de l'Interior, a través de la Direcció General de la Guàrdia Civil",
+        "La Generalitat de Catalunya",
+        "El Ministeri de Justícia"
+      ],
+      "correct": 1,
+      "explanation": "La Llei orgànica 4/2015 atribueix la intervenció d'armes al Ministeri de l'Interior, que l'exerceix a través de la Direcció General de la Guàrdia Civil.",
+      "sourceChunkId": "e4-c001",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l01-q2",
+      "lessonId": "e4-l01",
+      "stem": "Quina norma aprova el Reglament d'armes?",
+      "options": [
+        "La Llei orgànica 4/2015",
+        "El Reial decret 137/1993, de 29 de gener",
+        "La Llei 43/2003, de forests",
+        "El Reial decret 266/2007"
+      ],
+      "correct": 1,
+      "explanation": "El Reglament d'armes s'aprova pel Reial decret 137/1993, de 29 de gener, modificat el 2020. La LO 4/2015 és la llei de seguretat ciutadana.",
+      "sourceChunkId": "e4-c001",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l01-q3",
+      "lessonId": "e4-l01",
+      "stem": "Sobre qui recau la competència en matèria d'armes i explosius, segons la Constitució?",
+      "options": [
+        "És compartida entre l'Estat i les comunitats autònomes",
+        "És competència exclusiva de l'Estat",
+        "Correspon a les comunitats autònomes",
+        "Correspon als municipis"
+      ],
+      "correct": 1,
+      "explanation": "L'article 149 de la Constitució reserva a l'Estat com a competència exclusiva el règim de producció, comerç, tinença i ús d'armes i explosius.",
+      "sourceChunkId": "e4-c001",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l01-q4",
+      "lessonId": "e4-l01",
+      "stem": "Quina d'aquestes conductes és una infracció lleu en matèria d'armes?",
+      "options": [
+        "L'ús d'armes de foc prohibides",
+        "L'omissió o insuficiència de mesures per conservar la documentació d'armes",
+        "L'ús d'armes curtes sense llicència",
+        "Portar armes de guerra"
+      ],
+      "correct": 1,
+      "explanation": "És infracció lleu l'omissió o insuficiència de mesures per garantir la conservació de la documentació d'armes i explosius, i la falta de denúncia de la pèrdua o sostracció d'aquesta documentació.",
+      "sourceChunkId": "e4-c001",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l02-q1",
+      "lessonId": "e4-l02",
+      "stem": "A partir de quina data es considera que una arma de foc és «antiga»?",
+      "options": [
+        "L'1 de gener de 1890",
+        "L'1 de gener de 1900",
+        "L'1 de gener de 1850",
+        "L'1 de gener de 1920"
+      ],
+      "correct": 0,
+      "explanation": "És arma antiga l'arma de foc el model o l'any de fabricació de la qual és anterior a l'1 de gener de 1890.",
+      "sourceChunkId": "e4-c002",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l02-q2",
+      "lessonId": "e4-l02",
+      "stem": "Com es defineix una arma automàtica?",
+      "options": [
+        "Una arma que es recarrega manualment abans de cada tret",
+        "Una arma que recarrega automàticament i permet diversos trets successius mentre s'acciona el disparador",
+        "Una arma d'aire comprimit",
+        "Una arma blanca"
+      ],
+      "correct": 1,
+      "explanation": "L'arma automàtica recarrega automàticament després de cada disparament i permet efectuar diversos trets successius mentre estigui accionat el disparador.",
+      "sourceChunkId": "e4-c002",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l02-q3",
+      "lessonId": "e4-l02",
+      "stem": "Quina és la longitud màxima del canó (o total) d'una arma de foc curta?",
+      "options": [
+        "Canó fins a 30 cm o longitud total fins a 60 cm",
+        "Canó fins a 50 cm o longitud total fins a 100 cm",
+        "Canó fins a 20 cm o longitud total fins a 40 cm",
+        "No hi ha límit definit"
+      ],
+      "correct": 0,
+      "explanation": "És arma de foc curta la que té un canó que no excedeixi 30 cm o una longitud total que no excedeixi 60 cm; la llarga és qualsevol que no sigui curta.",
+      "sourceChunkId": "e4-c003",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l02-q4",
+      "lessonId": "e4-l02",
+      "stem": "Quina energia cinètica en boca no pot superar l'arma Flobert?",
+      "options": [
+        "24,2 joules",
+        "100 joules",
+        "200 joules",
+        "500 joules"
+      ],
+      "correct": 1,
+      "explanation": "L'arma Flobert és de percussió anular i la seva energia cinètica en boca no pot sobrepassar els 100 joules per a cap calibre.",
+      "sourceChunkId": "e4-c003",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l03-q1",
+      "lessonId": "e4-l03",
+      "stem": "A quina categoria pertanyen les pistoles i els revòlvers?",
+      "options": [
+        "1a categoria",
+        "2a categoria",
+        "3a categoria",
+        "4a categoria"
+      ],
+      "correct": 0,
+      "explanation": "La 1a categoria comprèn les armes de foc curtes, és a dir, les pistoles i els revòlvers.",
+      "sourceChunkId": "e4-c005",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l03-q2",
+      "lessonId": "e4-l03",
+      "stem": "Quina categoria inclou les armes de foc llargues ratllades utilitzables per a caça major?",
+      "options": [
+        "1a categoria",
+        "2a categoria",
+        "3a categoria",
+        "4a categoria"
+      ],
+      "correct": 1,
+      "explanation": "La 2a categoria comprèn, entre altres, les armes de foc llargues ratllades utilitzables per a caça major.",
+      "sourceChunkId": "e4-c005",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l03-q3",
+      "lessonId": "e4-l03",
+      "stem": "A partir de quina energia cinètica del projectil a la boca es classifiquen les armes d'aire o gas comprimit a la 3a categoria?",
+      "options": [
+        "24,2 joules",
+        "100 joules",
+        "150 joules",
+        "10 joules"
+      ],
+      "correct": 0,
+      "explanation": "Les armes accionades per aire o gas comprimit s'inclouen a la 3a categoria quan l'energia cinètica del projectil a la boca excedeixi els 24,2 joules.",
+      "sourceChunkId": "e4-c005",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l03-q4",
+      "lessonId": "e4-l03",
+      "stem": "Què comprèn la 3a categoria, entre altres?",
+      "options": [
+        "Només pistoles",
+        "Escopetes i altres armes llargues d'ànima llisa, i armes d'aire o gas amb energia superior a 24,2 joules",
+        "Només armes de guerra",
+        "Únicament armes prohibides"
+      ],
+      "correct": 1,
+      "explanation": "La 3a categoria inclou les armes llargues ratllades esportives de calibre 5,6 mm, les escopetes i altres armes llargues d'ànima llisa, i les armes d'aire o gas amb energia superior a 24,2 joules.",
+      "sourceChunkId": "e4-c005",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l04-q1",
+      "lessonId": "e4-l04",
+      "stem": "Quina d'aquestes armes està prohibida?",
+      "options": [
+        "Una escopeta de caça reglamentària",
+        "Un bastó estoc",
+        "Una arma antiga del segle XIX",
+        "Una arma inutilitzada degudament"
+      ],
+      "correct": 1,
+      "explanation": "Els bastons estoc, els punyals de qualsevol classe i les navalles automàtiques es consideren armes prohibides.",
+      "sourceChunkId": "e4-c006",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l04-q2",
+      "lessonId": "e4-l04",
+      "stem": "Quina capacitat de càrrega converteix una arma curta semiautomàtica de percussió central en prohibida?",
+      "options": [
+        "Superior a 11 cartutxos",
+        "Superior a 21 cartutxos",
+        "Superior a 5 cartutxos",
+        "Qualsevol capacitat"
+      ],
+      "correct": 1,
+      "explanation": "Les armes de foc curtes semiautomàtiques de percussió central amb capacitat superior a vint-i-un cartutxos (inclòs el de la recambra) són prohibides; per a les llargues el llindar és d'onze cartutxos.",
+      "sourceChunkId": "e4-c007",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l04-q3",
+      "lessonId": "e4-l04",
+      "stem": "Què es considera un punyal a efectes de la prohibició?",
+      "options": [
+        "Qualsevol arma blanca",
+        "Una arma blanca de fulla menor d'11 cm, de dos talls i punxeguda",
+        "Només les navalles de més de 15 cm",
+        "Les armes de foc simulades"
+      ],
+      "correct": 1,
+      "explanation": "Es consideren punyals les armes blanques de fulla menor d'11 centímetres, de dos talls i punxeguda; els punyals i les navalles automàtiques estan prohibits.",
+      "sourceChunkId": "e4-c006",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l04-q4",
+      "lessonId": "e4-l04",
+      "stem": "Qui pot tenir armes prohibides amb els requisits del Reglament?",
+      "options": [
+        "Ningú en cap cas",
+        "Els museus, col·leccionistes o organismes",
+        "Només els caçadors",
+        "Només els menors d'edat"
+      ],
+      "correct": 1,
+      "explanation": "No es considera prohibida la tinença de les armes pels museus, col·leccionistes o organismes, amb els requisits i condicions que determina el Reglament d'armes.",
+      "sourceChunkId": "e4-c006",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l05-q1",
+      "lessonId": "e4-l05",
+      "stem": "A partir de quin calibre una arma de foc es considera arma de guerra?",
+      "options": [
+        "A partir de 20 mm",
+        "A partir de 5,6 mm",
+        "A partir de 9 mm",
+        "A partir de 12 mm"
+      ],
+      "correct": 0,
+      "explanation": "Són armes de guerra les armes de foc o sistemes d'armes de foc de calibre igual o superior a 20 mm, entre altres.",
+      "sourceChunkId": "e4-c008",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l05-q2",
+      "lessonId": "e4-l05",
+      "stem": "Quina d'aquestes és una arma de guerra?",
+      "options": [
+        "Una escopeta d'ànima llisa",
+        "Una arma de foc automàtica",
+        "Un revòlver",
+        "Una arma Flobert"
+      ],
+      "correct": 1,
+      "explanation": "Les armes de foc automàtiques es consideren armes de guerra i queden prohibides per a particulars.",
+      "sourceChunkId": "e4-c008",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l05-q3",
+      "lessonId": "e4-l05",
+      "stem": "Qui pot adquirir, posseir i utilitzar armes de guerra?",
+      "options": [
+        "Els particulars amb llicència",
+        "Ningú, són prohibides per a particulars",
+        "Els caçadors",
+        "Els col·leccionistes sense requisits"
+      ],
+      "correct": 1,
+      "explanation": "Les armes de guerra queden prohibides per a particulars en la seva adquisició, tinença i ús; només poden ser dotació dels cossos de seguretat en els termes que fixi el Govern.",
+      "sourceChunkId": "e4-c008",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l05-q4",
+      "lessonId": "e4-l05",
+      "stem": "Qui determina les armes de guerra que poden ser dotació dels membres de les forces i cossos de seguretat?",
+      "options": [
+        "El Ministeri de Defensa sol",
+        "El Govern de l'Estat, a proposta conjunta de Defensa i Interior",
+        "La Guàrdia Civil",
+        "El Ministeri de l'Interior sol"
+      ],
+      "correct": 1,
+      "explanation": "Correspon al Govern de l'Estat, a proposta conjunta dels ministeris de Defensa i de l'Interior, determinar aquestes armes de dotació.",
+      "sourceChunkId": "e4-c008",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l06-q1",
+      "lessonId": "e4-l06",
+      "stem": "Quina és la validesa de la llicència D d'armes?",
+      "options": [
+        "Un any",
+        "Cinc anys",
+        "Deu anys",
+        "Indefinida"
+      ],
+      "correct": 1,
+      "explanation": "La llicència D té cinc anys de validesa i autoritza per portar i utilitzar fins a cinc armes de la categoria 2a 2; ningú no pot tenir més d'una llicència D.",
+      "sourceChunkId": "e4-c010",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l06-q2",
+      "lessonId": "e4-l06",
+      "stem": "Quantes armes com a màxim pot autoritzar la llicència E en total?",
+      "options": [
+        "Cinc",
+        "Sis",
+        "Dotze",
+        "Vint"
+      ],
+      "correct": 2,
+      "explanation": "La llicència E no ha de permetre excedir sis escopetes o sis armes llargues ratllades per a tir esportiu, ni dotze armes en total.",
+      "sourceChunkId": "e4-c010",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l06-q3",
+      "lessonId": "e4-l06",
+      "stem": "Quan té validesa la llicència C (custòdia i vigilància)?",
+      "options": [
+        "Deu anys",
+        "Cinc anys",
+        "Només durant la prestació del servei de seguretat",
+        "Tota la vida"
+      ],
+      "correct": 2,
+      "explanation": "Les llicències C tenen validesa exclusivament durant el temps de prestació del servei de seguretat i queden sense efecte quan el titular és fora de servei o cessa en el càrrec.",
+      "sourceChunkId": "e4-c013",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l06-q4",
+      "lessonId": "e4-l06",
+      "stem": "On s'ha de presentar la sol·licitud d'expedició de les llicències d'armes?",
+      "options": [
+        "A l'Ajuntament del domicili",
+        "A la Intervenció d'Armes de la Guàrdia Civil del domicili",
+        "Al Ministeri de Justícia",
+        "A qualsevol comissaria de policia"
+      ],
+      "correct": 1,
+      "explanation": "La sol·licitud d'expedició de les llicències d'armes s'ha de presentar a la Intervenció d'Armes de la Guàrdia Civil corresponent al domicili de l'interessat.",
+      "sourceChunkId": "e4-c009",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l07-q1",
+      "lessonId": "e4-l07",
+      "stem": "Quina edat mínima cal tenir per utilitzar armes llargues ratllades de caça major en categoria júnior?",
+      "options": [
+        "Catorze anys",
+        "Setze anys",
+        "Divuit anys",
+        "Vint-i-un anys"
+      ],
+      "correct": 1,
+      "explanation": "Els majors de setze i menors de divuit anys poden utilitzar armes llargues ratllades per a caça major (categoria 3a 1) per a la caça o competicions júnior, acompanyats d'un adult amb llicència D, E o F.",
+      "sourceChunkId": "e4-c011",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l07-q2",
+      "lessonId": "e4-l07",
+      "stem": "Fins quan tenen validesa les autoritzacions especials d'ús d'armes per a menors?",
+      "options": [
+        "Un any",
+        "Cinc anys",
+        "Fins a la majoria d'edat del titular",
+        "Deu anys"
+      ],
+      "correct": 2,
+      "explanation": "Les autoritzacions especials d'ús d'armes per a menors tenen validesa fins a la majoria d'edat dels titulars, sense necessitat de renovacions, i les concedeix el director general de la Guàrdia Civil.",
+      "sourceChunkId": "e4-c011",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l07-q3",
+      "lessonId": "e4-l07",
+      "stem": "Quin document cal per portar armes reglamentades en un viatge per Espanya d'un resident d'un altre país de la Unió Europea?",
+      "options": [
+        "El passaport",
+        "La Targeta Europea d'Armes de Foc",
+        "La llicència de caça espanyola",
+        "Un permís de l'Ajuntament"
+      ],
+      "correct": 1,
+      "explanation": "La tinença d'una arma de foc reglamentada durant un viatge per Espanya d'un resident d'un altre Estat membre de la UE només s'autoritza si ha obtingut la Targeta Europea d'Armes de Foc.",
+      "sourceChunkId": "e4-c012",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l07-q4",
+      "lessonId": "e4-l07",
+      "stem": "Quina és la validesa màxima de la Targeta Europea d'Armes de Foc?",
+      "options": [
+        "Un any, renovable",
+        "Cinc anys",
+        "Deu anys",
+        "No té límit"
+      ],
+      "correct": 1,
+      "explanation": "La Targeta Europea d'Armes de Foc (art. 113 del Reglament d'armes, redacció de 2020) és vàlida per un període màxim de cinc anys, prorrogable mentre es mantingui la titularitat. La guia deia «un any», però la reforma de 2020 ho va canviar.",
+      "sourceChunkId": "e4-c012",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l08-q1",
+      "lessonId": "e4-l08",
+      "stem": "Quina és la conseqüència de no passar dues revistes consecutives de l'arma?",
+      "options": [
+        "Cap conseqüència",
+        "L'anul·lació i retirada de la guia de pertinença",
+        "Una sanció econòmica automàtica",
+        "L'ingrés a la llicència C"
+      ],
+      "correct": 1,
+      "explanation": "El fet de no passar dues revistes consecutives és causa d'anul·lació i retirada de la guia de pertinença, i l'arma dipositada ha de seguir la destinació establerta reglamentàriament.",
+      "sourceChunkId": "e4-c014",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l08-q2",
+      "lessonId": "e4-l08",
+      "stem": "Què és inexcusable per passar la revista de l'arma?",
+      "options": [
+        "Presentar el DNI",
+        "Presentar l'arma personalment o per tercer degudament autoritzat per escrit",
+        "Pagament d'una taxa",
+        "Declaració de l'Ajuntament"
+      ],
+      "correct": 1,
+      "explanation": "Per passar la revista és inexcusable la presentació de l'arma, personalment o per mitjà de tercer degudament autoritzat per escrit.",
+      "sourceChunkId": "e4-c014",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l08-q3",
+      "lessonId": "e4-l08",
+      "stem": "Quin mes tenen assignat per passar la revista els posseïdors de llicència C?",
+      "options": [
+        "Abril",
+        "Maig",
+        "Juny",
+        "Desembre"
+      ],
+      "correct": 1,
+      "explanation": "Els posseïdors de llicència C han de passar revista durant el mes de maig davant la Intervenció d'Armes corresponent; el personal de l'exèrcit i forces i cossos de seguretat ho fa l'abril.",
+      "sourceChunkId": "e4-c014",
+      "difficulty": 3,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l08-q4",
+      "lessonId": "e4-l08",
+      "stem": "A qui es poden prestar les armes de caça temporalment?",
+      "options": [
+        "A qualsevol persona",
+        "A qui estigui proveït de llicència de caça i de la llicència d'arma llarga ratllada o escopeta corresponent",
+        "Només a familiars",
+        "Només a residents a l'estranger"
+      ],
+      "correct": 1,
+      "explanation": "Tant els espanyols com els estrangers residents a Espanya poden prestar les armes de caça a qui estigui proveït de llicència de caça i de la llicència d'arma llarga ratllada per a caça major o escopeta corresponent.",
+      "sourceChunkId": "e4-c014",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l09-q1",
+      "lessonId": "e4-l09",
+      "stem": "Com s'han de portar les armes reglamentàries per les vies i llocs públics urbans?",
+      "options": [
+        "Carregades i a mà",
+        "Desmuntades o dins de les seves caixes o fundes",
+        "Ocultes sota la roba",
+        "Sempre amb el fiador tret"
+      ],
+      "correct": 1,
+      "explanation": "Només es poden portar armes reglamentàries per les vies i llocs públics urbans, i desmuntades o dins de les seves caixes o fundes, durant el trajecte entre el lloc on es guarden i el lloc d'activitat autoritzada.",
+      "sourceChunkId": "e4-c016",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l09-q2",
+      "lessonId": "e4-l09",
+      "stem": "Quina obligació té el titular d'una arma en cas de pèrdua, robatori o sostracció?",
+      "options": [
+        "Cap obligació",
+        "Declarar-ho immediatament a la Intervenció d'Armes",
+        "Esperar un mes",
+        "Comunicar-ho només a l'Ajuntament"
+      ],
+      "correct": 1,
+      "explanation": "Els titulars estan obligats a declarar immediatament a la Intervenció d'Armes la pèrdua, destrucció, robatori o sostracció de les armes o de la seva documentació.",
+      "sourceChunkId": "e4-c015",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l09-q3",
+      "lessonId": "e4-l09",
+      "stem": "On poden ser utilitzades les armes?",
+      "options": [
+        "A qualsevol lloc públic",
+        "Als polígons, galeries o camps de tir i als espais de caça, pesca o activitats esportives",
+        "Només al domicili",
+        "A la via pública en tot cas"
+      ],
+      "correct": 1,
+      "explanation": "Les armes només poden ser utilitzades als polígons, galeries o camps de tir i als camps o espais idonis per a l'exercici de la caça, la pesca o d'altres activitats esportives.",
+      "sourceChunkId": "e4-c016",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l09-q4",
+      "lessonId": "e4-l09",
+      "stem": "Quina d'aquestes és una obligació comuna de qui posseeix armes de foc sotmeses a llicència?",
+      "options": [
+        "Guardar-les en qualsevol lloc",
+        "Guardar-les en lloc segur i adoptar mesures contra l'accés de persones no autoritzades",
+        "No declarar mai cap pèrdua",
+        "Prestar-les sense control"
+      ],
+      "correct": 1,
+      "explanation": "Els posseïdors estan obligats a guardar les armes en lloc segur i a adoptar les mesures necessàries per reduir el risc d'accés de persones no autoritzades i evitar la pèrdua, robatori o sostracció.",
+      "sourceChunkId": "e4-c015",
+      "difficulty": 1,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l10-q1",
+      "lessonId": "e4-l10",
+      "stem": "Quina d'aquestes conductes és una infracció molt greu en matèria d'armes?",
+      "options": [
+        "L'omissió de les revistes",
+        "L'ús d'armes de foc prohibides",
+        "Portar armes en un establiment públic",
+        "No declarar la pèrdua de l'arma"
+      ],
+      "correct": 1,
+      "explanation": "L'ús d'armes de foc prohibides, amb incautació de les armes i municions, és infracció molt greu (art. 155.b del Reglament d'armes). L'omissió de revistes i no declarar la pèrdua són lleus; portar armes en establiments públics és greu.",
+      "sourceChunkId": "e4-c017",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l10-q2",
+      "lessonId": "e4-l10",
+      "stem": "Quina norma tipifica les infraccions en matèria d'armes?",
+      "options": [
+        "El Reglament d'armes (RD 137/1993)",
+        "La Llei orgànica 4/2015 de seguretat ciutadana",
+        "La Llei 43/2003 de forests",
+        "El Codi penal exclusivament"
+      ],
+      "correct": 1,
+      "explanation": "És la Llei orgànica 4/2015, de 30 de març, de protecció de la seguretat ciutadana, la que tipifica les infraccions en matèria d'armes.",
+      "sourceChunkId": "e4-c001",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l10-q3",
+      "lessonId": "e4-l10",
+      "stem": "L'omissió de les revistes de les armes es considera:",
+      "options": [
+        "Infracció molt greu",
+        "Infracció greu",
+        "Infracció lleu",
+        "Delicte en tot cas"
+      ],
+      "correct": 2,
+      "explanation": "L'omissió de les revistes, dels dipòsits o de l'exhibició de les armes als agents es considera infracció lleu (art. 157 del Reglament d'armes), si no constitueix delicte.",
+      "sourceChunkId": "e4-c017",
+      "difficulty": 2,
+      "status": "verified"
+    },
+    {
+      "id": "e4-l10-q4",
+      "lessonId": "e4-l10",
+      "stem": "Les infraccions en matèria d'armes es classifiquen en:",
+      "options": [
+        "Només greus i lleus",
+        "Molt greus, greus i lleus",
+        "Greus i molt greus només",
+        "Lleus i penals només"
+      ],
+      "correct": 1,
+      "explanation": "Les infraccions es classifiquen en molt greus, greus i lleus, sempre que no constitueixin delicte.",
+      "sourceChunkId": "e4-c017",
+      "difficulty": 1,
+      "status": "verified"
+    }
   ]
 }
