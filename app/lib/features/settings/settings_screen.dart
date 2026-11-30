@@ -15,6 +15,17 @@ class SettingsScreen extends StatelessWidget {
       appBar: AppBar(title: const Text('Ajustos')),
       body: ListView(
         children: [
+          const SizedBox(height: 16),
+          Center(
+            child: Column(
+              children: [
+                Image.asset('assets/logo/logo-512.png', height: 72),
+                const SizedBox(height: 8),
+                Text('Opos · Agent Rural',
+                    style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+              ],
+            ),
+          ),
           const _Header('Aparença'),
           ListTile(
             title: const Text('Tema'),

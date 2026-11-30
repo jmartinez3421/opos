@@ -246,3 +246,16 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
 - **APK instal·lable**: `flutter build apk --debug` (no cal release signat; l'usuari el
   vol per instal·lar al mòbil). APK a `app/build/app/outputs/flutter-apk/app-debug.apk`.
 - Estat: `flutter analyze` net; `flutter test` 54/54; app a l'emulador sense errors.
+
+## Disseny · Logotip i icones (30/11/2026)
+
+- **Logotip**: PNG original a `design/agents-rurals-original.png` (1440×1200, fons blanc,
+  emblema fosc + verds propis del Cos).
+- **SVG vectorial a color** generat amb `vtracer` → `assets/logo/agents-rurals.svg`.
+- **Icona de l'app**: `design/logo-master-1024.png` (quadrat 1024 amb marge blanc) i
+  `ic_launcher.png` per densitat (mdpi 48, hdpi 72, xhdpi 96, xxhdpi 144, xxxhdpi 192) a
+  `app/android/app/src/main/res/mipmap-*/`. Màster 512 per a la botiga a `design/logo-512.png`.
+- **A la app**: `assets/logo/logo-512.png` (declarat a pubspec) es mostra al capçal de
+  Ajustos amb el nom «Opos · Agent Rural».
+- Verificat: APK amb els 5 `ic_launcher` i l'asset del logo; `flutter analyze` net;
+  54 tests; app a l'emulador sense errors.

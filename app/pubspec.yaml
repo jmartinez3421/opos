@@ -71,6 +71,7 @@ flutter:
   assets:
     - assets/content/
     - assets/content/exams/
+    - assets/logo/
     - assets/sfx/
 
   # An image asset can refer to one or more resolution-specific "variants", see
