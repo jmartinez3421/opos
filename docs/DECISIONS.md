@@ -229,3 +229,20 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   01/20 PI, 04/22 A, 04/22 B).
 - `content:build` (exclou `manifest.json`) còpia els 4 exàmens als assets. App a l'emulador
   sense errors; `flutter analyze` net; 51 tests.
+
+## Fase 7 · Pulido i APK instal·lable (30/11/2026)
+
+- **Copia de seguretat** (portapaples, sense dependències noves):
+  - `AppState.exportProgress()` / `importProgress()` (JSON amb `app`, `schemaVersion`,
+    `exportedAt` i `data`).
+  - Ajustos: «Exporta el progrés» (copia al portapaples) i «Importa el progrés»
+    (enganxa JSON, valida esquema). Reemplaçament del progrés amb confirmació implícita.
+  - Tests `backup_test.dart` (anada i tornada, JSON invàlid, esquema incompatible).
+- **Accessibilitat**: etiquetes `Semantics` als nodes del camí (classe/repàs, estat
+  bloquejada/completada), àrees tàctils de 48 px, opció «reduir animacions», text que
+  respecta l'escala del sistema.
+- **Rendiment**: contingut carregat per tema des dels assets; llistes `ListView`
+  virtualitzades; arrencada ràpida a l'emulador.
+- **APK instal·lable**: `flutter build apk --debug` (no cal release signat; l'usuari el
+  vol per instal·lar al mòbil). APK a `app/build/app/outputs/flutter-apk/app-debug.apk`.
+- Estat: `flutter analyze` net; `flutter test` 54/54; app a l'emulador sense errors.

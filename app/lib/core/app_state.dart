@@ -1,6 +1,8 @@
 // Estat global de l'app (fases 3–4): contingut + progrés + gamificació.
 // ChangeNotifier senzill; Riverpod s'incorporarà més endavant.
 
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
 import 'content_repository.dart';
 import 'exam_models.dart';
@@ -300,5 +302,33 @@ class AppState extends ChangeNotifier {
     progress = Progress();
     notifyListeners();
     await _persist();
+  }
+
+  // ---- Copia de seguretat (exportar / importar) ----
+
+  /// Serialitza el progrés a un JSON portable (per copiar al portapaples).
+  String exportProgress() => jsonEncode({
+        'app': 'opos',
+        'schemaVersion': progress.schemaVersion,
+        'exportedAt': DateTime.now().toIso8601String(),
+        'data': progress.toJson(),
+      });
+
+  /// Importa el progrés des d'un JSON (el format d'exportProgress o el JSON del
+  /// progrés directament). Torna false si no és vàlid o incompatible.
+  Future<bool> importProgress(String raw) async {
+    try {
+      final decoded = jsonDecode(raw);
+      final Map<String, dynamic> j = decoded is Map<String, dynamic> ? decoded : {};
+      final data = (j['data'] as Map<String, dynamic>?) ?? j;
+      final p = Progress.fromJson(data);
+      if (p.schemaVersion != progressSchemaVersion) return false;
+      progress = p;
+      notifyListeners();
+      await _persist();
+      return true;
+    } catch (_) {
+      return false;
+    }
   }
 }

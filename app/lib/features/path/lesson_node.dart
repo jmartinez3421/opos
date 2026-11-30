@@ -26,6 +26,7 @@ class PathButton extends StatefulWidget {
     required this.reduce,
     this.pillLabel = 'COMENÇA',
     this.size = kNodeSize,
+    this.semanticLabel,
   });
 
   final Widget child;
@@ -37,6 +38,7 @@ class PathButton extends StatefulWidget {
   final bool reduce;
   final String pillLabel;
   final double size;
+  final String? semanticLabel;
 
   @override
   State<PathButton> createState() => _PathButtonState();
@@ -175,7 +177,11 @@ class _PathButtonState extends State<PathButton> with TickerProviderStateMixin {
               widget.onTap();
             },
             onTapCancel: () => setState(() => _pressed = false),
-            child: Padding(padding: const EdgeInsets.all(10), child: node),
+            child: Semantics(
+              button: true,
+              label: widget.semanticLabel,
+              child: Padding(padding: const EdgeInsets.all(10), child: node),
+            ),
           ),
         ],
       ),
@@ -261,6 +267,9 @@ class LessonNodeView extends StatelessWidget {
       isCurrent: isCurrent,
       highlight: highlight,
       reduce: reduce,
+      semanticLabel: locked
+          ? 'Classe ${node.indexInUnit + 1} (bloquejada)'
+          : 'Classe ${node.indexInUnit + 1}${node.isCompleted ? ', completada' : ''}',
       child: icon,
     );
   }
@@ -319,6 +328,7 @@ class ReviewNodeView extends StatelessWidget {
       highlight: highlight,
       reduce: reduce,
       pillLabel: 'REPÀS',
+      semanticLabel: locked ? 'Repàs de tema (bloquejat)' : 'Repàs de tema',
       child: icon,
     );
   }

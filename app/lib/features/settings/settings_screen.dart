@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_state.dart';
@@ -50,6 +51,18 @@ class SettingsScreen extends StatelessWidget {
             ]),
           ),
           const _Header('Dades'),
+          ListTile(
+            leading: const Icon(Icons.download),
+            title: const Text('Exporta el progrés'),
+            subtitle: const Text('Copia el progrés al portapaples'),
+            onTap: () => _export(context),
+          ),
+          ListTile(
+            leading: const Icon(Icons.upload),
+            title: const Text('Importa el progrés'),
+            subtitle: const Text('Enganxa un progrés desat'),
+            onTap: () => _import(context),
+          ),
           Padding(
             padding: const EdgeInsets.all(16),
             child: FilledButton.tonalIcon(
@@ -61,6 +74,56 @@ class SettingsScreen extends StatelessWidget {
         ],
       ),
     );
+  }
+
+  Future<void> _export(BuildContext context) async {
+    final json = appState.exportProgress();
+    await Clipboard.setData(ClipboardData(text: json));
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(
+        content: Text('Progrés copiat al portapaples. Guarda\'l en un lloc segur.'),
+        behavior: SnackBarBehavior.floating,
+      ),
+    );
+  }
+
+  Future<void> _import(BuildContext context) async {
+    final initial = await Clipboard.getData(Clipboard.kTextPlain);
+    final controller = TextEditingController(text: initial?.text ?? '');
+    if (!context.mounted) return;
+    final raw = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Importa el progrés'),
+        content: TextField(
+          controller: controller,
+          minLines: 3,
+          maxLines: 6,
+          decoration: const InputDecoration(
+            border: OutlineInputBorder(),
+            hintText: 'Enganxa aquí el JSON del progrés',
+          ),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Cancel·la')),
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx, controller.text),
+            child: const Text('Importa'),
+          ),
+        ],
+      ),
+    );
+    if (raw == null || raw.trim().isEmpty) return;
+    final ok = await appState.importProgress(raw.trim());
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(ok ? 'Progrés importat correctament.' : 'No s\'ha pogut importar (JSON no vàlid o incompatible).'),
+        behavior: SnackBarBehavior.floating,
+      ),
+    );
+    if (ok) Navigator.of(context).pop();
   }
 
   String _themeLabel(String m) => switch (m) {
