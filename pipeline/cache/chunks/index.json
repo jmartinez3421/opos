@@ -1,14 +1,82 @@
 {
-  "g1": {
+  "e1": {
+    "chunks": 31,
+    "words": 16770
+  },
+  "e2": {
+    "chunks": 10,
+    "words": 6041
+  },
+  "e3": {
+    "chunks": 48,
+    "words": 23733
+  },
+  "e5": {
+    "chunks": 26,
+    "words": 14141
+  },
+  "e6": {
+    "chunks": 19,
+    "words": 10162
+  },
+  "e7": {
+    "chunks": 33,
+    "words": 16611
+  },
+  "e8": {
+    "chunks": 11,
+    "words": 5546
+  },
+  "e9": {
+    "chunks": 16,
+    "words": 8737
+  },
+  "e10": {
+    "chunks": 11,
+    "words": 6445
+  },
+  "e11": {
+    "chunks": 30,
+    "words": 16508
+  },
+  "e12": {
+    "chunks": 18,
+    "words": 8138
+  },
+  "e13": {
+    "chunks": 19,
+    "words": 10645
+  },
+  "e14": {
+    "chunks": 10,
+    "words": 4737
+  },
+  "e15": {
     "chunks": 21,
-    "words": 11541
+    "words": 11259
   },
-  "g2": {
-    "chunks": 15,
-    "words": 7096
+  "e16": {
+    "chunks": 17,
+    "words": 9184
   },
-  "g4": {
-    "chunks": 24,
-    "words": 13476
+  "e17": {
+    "chunks": 19,
+    "words": 9991
+  },
+  "e18": {
+    "chunks": 31,
+    "words": 15616
+  },
+  "e19": {
+    "chunks": 18,
+    "words": 8037
+  },
+  "e20": {
+    "chunks": 26,
+    "words": 13960
+  },
+  "e21": {
+    "chunks": 16,
+    "words": 8195
   }
 }

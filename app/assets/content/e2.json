@@ -1,0 +1,694 @@
+{
+  "unit": {
+    "id": "e2",
+    "block": "especific",
+    "title": "Els agents rurals com a policia judicial",
+    "officialTopics": [],
+    "lessonIds": [
+      "e2-l01",
+      "e2-l02",
+      "e2-l03",
+      "e2-l04",
+      "e2-l05",
+      "e2-l06"
+    ],
+    "reviewQuestionIds": [
+      "e2-l01-q1",
+      "e2-l02-q1",
+      "e2-l03-q1",
+      "e2-l04-q1",
+      "e2-l05-q1",
+      "e2-l06-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e2-l01",
+      "unitId": "e2",
+      "order": 0,
+      "title": "Els agents rurals com a policia judicial",
+      "minutes": 4,
+      "cards": [
+        "**L'article 126 de la Constitució estableix que**\n\nL'**article 126 de la Constitució** estableix que la **policia judicial depèn dels jutges, dels tribunals i del Ministeri Fiscal** en les seves funcions d'indagació del delicte i de descobriment i assegurament del delinqüent, en els termes que la llei estableixi.\nLa regulació de la policia judicial és **estatal**: la Llei d'enjudiciament criminal, la Llei orgànica del Poder Judicial, la Llei orgànica 2/1986 de forces i cossos de seguretat i el Reial decret 769/1987 de regulació de la policia judicial.\nL'**article 144.6 de l'Estatut** estableix que els membres del Cos d'Agents Rurals tenen la condició d'**agents de l'autoritat** i exerceixen funcions de **policia administrativa especial i policia judicial** en els termes que estableix la llei. La Llei 17/2003 els atribueix la investigació de les infraccions del seu àmbit.",
+        "**La policia judicial té per objecte esbrinar**\n\nLa policia judicial té per objecte **esbrinar els delictes públics**, practicar les diligències per comprovar-los i descobrir els delinqüents, i **recollir els efectes, instruments o proves** del delicte per posar-los a disposició de l'autoritat judicial. Tan bon punt en tinguin coneixement, ho han de participar al jutge o al Ministeri Fiscal."
+      ],
+      "keyPoints": [
+        "La policia judicial depèn dels jutges, tribunals i Ministeri Fiscal (art. 126 CE).",
+        "La regulació és estatal (LECrim, LOPJ, LO 2/1986, RD 769/1987).",
+        "Els Agents Rurals exerceixen policia judicial en sentit genèric (art. 144.6 EAC).",
+        "Han d'esbrinar els delictes i posar els efectes a disposició de l'autoritat judicial."
+      ],
+      "examTraps": [
+        "No confondre policia judicial (depèn de jutges i fiscal) amb policia administrativa (depèn de l'Administració).",
+        "Els Agents Rurals són agents de l'autoritat i exerceixen policia judicial en sentit genèric."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e2-c001",
+          "heading": "2.1. Els agents rurals com a policia judicial"
+        },
+        {
+          "chunkId": "e2-c002",
+          "heading": "L’Estatut d’autonomia de Catalunya 2006 estableix:"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e2-l01-q1",
+        "e2-l01-q2",
+        "e2-l01-q4",
+        "e2-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e2-l02",
+      "unitId": "e2",
+      "order": 1,
+      "title": "Delictes sobre l'ordenació del territori i l'urbanisme",
+      "minutes": 4,
+      "cards": [
+        "**Els delictes d'ordenació del territori i l'urbanisme**\n\nEls delictes d'**ordenació del territori i l'urbanisme** estan tipificats al **Codi penal** (Llei orgànica 10/1995). Els Agents Rurals, com a policia judicial, investiguen els delictes relatius a l'ordenació del territori i l'urbanisme tipificats al títol XVI del Codi penal.\nL'**article 319.1** castiga els promotors, constructors o tècnics directors que portin a terme obres d'urbanització, construcció o edificació **no autoritzables** en sòls destinats a vials, zones verdes, béns de domini públic o llocs amb valor paisatgístic, ecològic, artístic, històric o cultural, amb penes de presó, multa i inhabilitació especial.\nL'**article 319.2** castiga les mateixes conductes quan es duen a terme en **sòl no urbanitzable**, amb pena de presó d'un a tres anys, multa i inhabilitació especial.",
+        "**En tots els casos, si el benefici**\n\nEn tots els casos, si el **benefici obtingut** pel delicte és superior a la quantitat resultant, la multa ha de ser del **tant al triple** de l'import del benefici. Els jutges poden ordenar la restauració o reconstrucció a càrrec de l'autor."
+      ],
+      "keyPoints": [
+        "Els delictes d'ordenació del territori i urbanisme estan tipificats al Codi penal (art. 319).",
+        "L'art. 319 castiga obres no autoritzables en sòl protegit o no urbanitzable.",
+        "Les penes inclouen presó, multa i inhabilitació especial.",
+        "Els Agents Rurals investiguen aquests delictes en l'àmbit de les seves funcions."
+      ],
+      "examTraps": [
+        "No confondre l'art. 319.1 (sòl protegit) amb l'art. 319.2 (sòl no urbanitzable).",
+        "Les penes es poden elevar si el benefici obtingut és superior."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e2-c003",
+          "heading": "patrimoni històric, contra els recursos naturals i del medi am-"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei orgànica 10/1995, del Codi penal",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent dels articles penals amb el BOE.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e2-l02-q1",
+        "e2-l02-q2",
+        "e2-l02-q4",
+        "e2-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e2-l03",
+      "unitId": "e2",
+      "order": 2,
+      "title": "Delictes contra el patrimoni històric",
+      "minutes": 4,
+      "cards": [
+        "**Els delictes contra el patrimoni històric estan**\n\nEls delictes contra el **patrimoni històric** estan tipificats als articles 321 a 323 del **Codi penal**. Els Agents Rurals els investiguen com a policia judicial en l'àmbit de les seves funcions.\nL'**article 321** castiga els qui **enderroquin o alterin greument edificis singularment protegits** pel seu interès històric, artístic, cultural o monumental, amb penes de presó de sis mesos a tres anys, multa i inhabilitació especial. Els jutges poden ordenar la **reconstrucció o restauració** a càrrec de l'autor.\nL'**article 322** castiga l'**autoritat o funcionari públic** que, sabent-ne la injustícia, hagi emès informe favorable sobre projectes d'enderroc o alteració d'edificis protegits, o hagi resolt o votat a favor de la concessió sabent-ne la injustícia.",
+        "**L'article 323 castiga el qui causi danys**\n\nL'**article 323** castiga el qui **causi danys** en béns de valor històric, artístic, científic, cultural o monumental, o en jaciments arqueològics, amb pena de presó de sis mesos a tres anys o multa. Si els danys són especialment greus, es pot imposar la pena superior en grau."
+      ],
+      "keyPoints": [
+        "Els delictes contra el patrimoni històric estan als arts. 321 a 323 del Codi penal.",
+        "L'art. 321 castiga l'enderroc o alteració greu d'edificis singularment protegits.",
+        "L'art. 322 castiga l'autoritat o funcionari que emet informe favorable sabent la injustícia.",
+        "L'art. 323 castiga els danys en béns de valor històric, artístic, científic o cultural."
+      ],
+      "examTraps": [
+        "No confondre l'art. 321 (enderroc d'edificis protegits) amb l'art. 323 (danys en béns).",
+        "Els jutges poden ordenar la reconstrucció o restauració a càrrec de l'autor."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e2-c004",
+          "heading": "2.2.2.1. Article 321"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei orgànica 10/1995, del Codi penal",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e2-l03-q1",
+        "e2-l03-q2",
+        "e2-l03-q4",
+        "e2-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e2-l04",
+      "unitId": "e2",
+      "order": 3,
+      "title": "Delictes contra els recursos naturals i el medi ambient",
+      "minutes": 4,
+      "cards": [
+        "**Els delictes contra els recursos naturals**\n\nEls delictes contra els **recursos naturals i el medi ambient** estan tipificats als articles 325 a 331 del **Codi penal**. Els Agents Rurals els investiguen com a policia judicial.\nL'**article 326** castiga els qui, contravenint les lleis, **recullin, transportin, valoritzin, transformin, eliminin o aprofitin residus** (o no en controlin adequadament les activitats) de manera que causin o puguin causar danys substancials a la qualitat de l'aire, del sòl o de les aigües, o a animals o plantes.\nL'**article 330** castiga el qui, en un **espai natural protegit**, **danyi greument** algun dels elements que hagin servit per qualificar-lo, amb pena de presó d'un a quatre anys i multa.\nL'**article 331** estableix que els fets d'aquest capítol es sancionen amb la **pena inferior en grau** quan s'han comès per **imprudència greu**."
+      ],
+      "keyPoints": [
+        "Els delictes contra els recursos naturals i el medi ambient estan als arts. 325 a 331 del Codi penal.",
+        "L'art. 326 castiga el qui recull, transporta o elimina residus causant danys substancials.",
+        "L'art. 330 castiga el qui danyi greument elements d'un espai natural protegit.",
+        "L'art. 331 imposa la pena inferior en grau quan es cometen per imprudència greu."
+      ],
+      "examTraps": [
+        "No confondre l'art. 326 (residus) amb l'art. 326 bis (instal·lacions perilloses).",
+        "L'art. 331 redueix la pena per imprudència greu."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e2-c005",
+          "heading": "2.2.3.2. Article 326"
+        },
+        {
+          "chunkId": "e2-c006",
+          "heading": "2.2.3.7. Article 330"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei orgànica 10/1995, del Codi penal",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e2-l04-q1",
+        "e2-l04-q2",
+        "e2-l04-q4",
+        "e2-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e2-l05",
+      "unitId": "e2",
+      "order": 4,
+      "title": "Delictes relatius a la protecció de la flora, fauna i animals",
+      "minutes": 4,
+      "cards": [
+        "**Els delictes relatius a la protecció de**\n\nEls delictes relatius a la **protecció de la flora, la fauna i els animals domèstics** estan tipificats als articles 332 a 340 del **Codi penal**.\nL'**article 332** castiga el qui, contravenint les lleis, **talli, tali, arrenqui, recol·lecti, adquireixi, posseeixi o destrueixi espècies protegides de flora silvestre** (o en trafiqui), o qui en destrueixi o alteri greument l'hàbitat. La pena s'imposa en la meitat superior si l'espècie està en perill d'extinció.\nL'**article 333** castiga el qui **introdueixi o alliberi espècies de flora o fauna no autòctona** de manera que perjudiqui l'equilibri biològic, contravenint les lleis protectores.",
+        "**L'article 340 bis castiga el maltractament d'animals**\n\nL'**article 340 bis** castiga el **maltractament** d'animals domèstics, amansats o sota control humà que causi lesions que requereixin tractament veterinari; l'**article 340 ter** castiga l'**abandonament** d'un animal vertebrat sota la responsabilitat del qui l'abandona en condicions que perillin la seva vida o integritat."
+      ],
+      "keyPoints": [
+        "Els delictes de flora i fauna estan als arts. 332 a 340 del Codi penal.",
+        "L'art. 332 castiga el qui talla, arrenca o destrueix espècies protegides de flora.",
+        "L'art. 333 castiga la introducció d'espècies no autòctones que perjudiquin l'equilibri biològic.",
+        "L'art. 340 bis castiga el maltractament d'animals; el 340 ter, l'abandonament."
+      ],
+      "examTraps": [
+        "No confondre l'art. 332 (flora protegida) amb l'art. 333 (espècies no autòctones).",
+        "El maltractament (340 bis) i l'abandonament (340 ter) són delictes diferents."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "e2-c006",
+          "heading": "2.2.3.7. Article 330"
+        },
+        {
+          "chunkId": "e2-c008",
+          "heading": "2.2.5.1. Article 340 bis."
+        },
+        {
+          "chunkId": "e2-c009",
+          "heading": "2.2.5.2. Article 340 ter."
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei orgànica 10/1995, del Codi penal",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e2-l05-q1",
+        "e2-l05-q2",
+        "e2-l05-q4",
+        "e2-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e2-l06",
+      "unitId": "e2",
+      "order": 5,
+      "title": "Delictes d'incendis",
+      "minutes": 4,
+      "cards": [
+        "**Els delictes d'incendis estan tipificats als articles**\n\nEls **delictes d'incendis** estan tipificats als articles 351 a 358 del **Codi penal**. Els Agents Rurals, com a policia judicial, investiguen els delictes d'incendi forestal (títol XVII, capítol II).\nL'**article 351** castiga els qui **provoquin un incendi que comporti perill per a la vida o la integritat física de les persones** amb pena de presó de **deu a vint anys**.\nL'**article 355** permet als jutges decidir que la **qualificació del sòl** a les zones afectades per un incendi forestal no es pugui modificar en un termini de fins a **trenta anys**, i limitar o suprimir els usos, així com la intervenció administrativa de la fusta cremada.",
+        "**L'article 358 castiga el qui per imprudència**\n\nL'**article 358** castiga el qui per **imprudència greu** provoqui algun dels delictes d'incendi, amb la **pena inferior en grau** a les previstes per a cada cas."
+      ],
+      "keyPoints": [
+        "Els delictes d'incendis estan als arts. 351 a 358 del Codi penal.",
+        "L'art. 351 castiga l'incendi que comporti perill per a la vida o integritat (presó 10-20 anys).",
+        "L'art. 355 permet limitar la qualificació del sòl fins a 30 anys i la intervenció de la fusta cremada.",
+        "L'art. 358 castiga la imprudència greu amb la pena inferior en grau."
+      ],
+      "examTraps": [
+        "No confondre l'incendi amb perill per a les persones (art. 351) amb l'incendi de béns propis (art. 357).",
+        "La imprudència greu (art. 358) comporta la pena inferior en grau."
+      ],
+      "coversTopics": [
+        5
+      ],
+      "sources": [
+        {
+          "chunkId": "e2-c009",
+          "heading": "2.2.5.2. Article 340 ter."
+        },
+        {
+          "chunkId": "e2-c010",
+          "heading": "2.2.6.5. Article 355"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei orgànica 10/1995, del Codi penal",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el BOE.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e2-l06-q1",
+        "e2-l06-q2",
+        "e2-l06-q4",
+        "e2-l06-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e2-l01-q1",
+      "lessonId": "e2-l01",
+      "stem": "De qui depèn la policia judicial (art. 126 CE)?",
+      "options": [
+        "A) De l'Administració",
+        "B) Dels jutges, tribunals i Ministeri Fiscal",
+        "C) Del Parlament",
+        "D) De la Generalitat"
+      ],
+      "correct": 1,
+      "explanation": "L'article 126 CE estableix que la policia judicial depèn dels jutges, dels tribunals i del Ministeri Fiscal en les funcions d'indagació del delicte.",
+      "sourceChunkId": "e2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l01-q2",
+      "lessonId": "e2-l01",
+      "stem": "Quina condició tenen els membres del Cos d'Agents Rurals (art. 144.6 EAC)?",
+      "options": [
+        "A) Agents de l'autoritat i exerceixen policia administrativa especial i judicial",
+        "B) Personal eventual",
+        "C) Jutges",
+        "D) Cap condició"
+      ],
+      "correct": 0,
+      "explanation": "L'article 144.6 EAC estableix que tenen la condició d'agents de l'autoritat i exerceixen funcions de policia administrativa especial i policia judicial.",
+      "sourceChunkId": "e2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l01-q4",
+      "lessonId": "e2-l01",
+      "stem": "Quina és la finalitat de la policia judicial?",
+      "options": [
+        "A) Esbrinar els delictes i recollir proves per posar-los a disposició de l'autoritat judicial",
+        "B) Aprovar lleis",
+        "C) Cobrar impostos",
+        "D) Elegir càrrecs"
+      ],
+      "correct": 0,
+      "explanation": "La policia judicial esbrina els delictes públics, practica diligències i recull els efectes i proves per posar-los a disposició de l'autoritat judicial.",
+      "sourceChunkId": "e2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l01-q3",
+      "lessonId": "e2-l01",
+      "stem": "On es regula la policia judicial?",
+      "options": [
+        "A) Només en normativa autonòmica",
+        "B) En normes estatals (LECrim, LOPJ, LO 2/1986, RD 769/1987)",
+        "C) En el Codi civil",
+        "D) No està regulada"
+      ],
+      "correct": 1,
+      "explanation": "La regulació de la funció de policia judicial es troba en normes estatals: la LECrim, la LOPJ, la LO 2/1986 i el RD 769/1987.",
+      "sourceChunkId": "e2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l02-q1",
+      "lessonId": "e2-l02",
+      "stem": "Quin article del Codi penal castiga les obres no autoritzables en sòl protegit o no urbanitzable?",
+      "options": [
+        "A) L'article 319",
+        "B) L'article 321",
+        "C) L'article 332",
+        "D) L'article 351"
+      ],
+      "correct": 0,
+      "explanation": "L'article 319 del Codi penal castiga les obres d'urbanització, construcció o edificació no autoritzables en sòl protegit (319.1) o no urbanitzable (319.2).",
+      "sourceChunkId": "e2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l02-q2",
+      "lessonId": "e2-l02",
+      "stem": "Qui pot ser castigat per l'art. 319?",
+      "options": [
+        "A) Els promotors, constructors o tècnics directors",
+        "B) Només els funcionaris",
+        "C) Només els menors",
+        "D) Ningú"
+      ],
+      "correct": 0,
+      "explanation": "L'article 319 castiga els promotors, constructors o tècnics directors que portin a terme les obres no autoritzables.",
+      "sourceChunkId": "e2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l02-q4",
+      "lessonId": "e2-l02",
+      "stem": "Què passa si el benefici obtingut és superior a la quantitat resultant?",
+      "options": [
+        "A) La multa és del tant al triple del benefici",
+        "B) No hi ha multa",
+        "C) S'arxiva el cas",
+        "D) Es redueix la pena"
+      ],
+      "correct": 0,
+      "explanation": "Quan el benefici obtingut pel delicte sigui superior a la quantitat resultant, la multa ha de ser del tant al triple de l'import del benefici.",
+      "sourceChunkId": "e2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l02-q3",
+      "lessonId": "e2-l02",
+      "stem": "Quina és la pena de presó de l'art. 319.2 (sòl no urbanitzable)?",
+      "options": [
+        "A) D'un a tres anys",
+        "B) De deu a vint anys",
+        "C) De sis mesos a un any",
+        "D) Cap pena de presó"
+      ],
+      "correct": 0,
+      "explanation": "L'article 319.2 imposa la pena de presó d'un a tres anys, multa i inhabilitació especial per a les obres en sòl no urbanitzable.",
+      "sourceChunkId": "e2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l03-q1",
+      "lessonId": "e2-l03",
+      "stem": "Quin article castiga l'enderroc o alteració greu d'edificis singularment protegits?",
+      "options": [
+        "A) L'article 321",
+        "B) L'article 319",
+        "C) L'article 332",
+        "D) L'article 351"
+      ],
+      "correct": 0,
+      "explanation": "L'article 321 castiga els qui enderroquin o alterin greument edificis singularment protegits pel seu interès històric, artístic, cultural o monumental.",
+      "sourceChunkId": "e2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l03-q2",
+      "lessonId": "e2-l03",
+      "stem": "Què pot ordenar el jutge a càrrec de l'autor (art. 321)?",
+      "options": [
+        "A) La reconstrucció o restauració de l'obra",
+        "B) Res",
+        "C) La demolició",
+        "D) Una indemnització a l'Estat"
+      ],
+      "correct": 0,
+      "explanation": "Els jutges o tribunals poden ordenar, motivadament, a càrrec de l'autor, la reconstrucció o restauració de l'obra, sense perjudici de les indemnitzacions a tercers.",
+      "sourceChunkId": "e2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l03-q4",
+      "lessonId": "e2-l03",
+      "stem": "Qui castiga l'art. 322?",
+      "options": [
+        "A) L'autoritat o funcionari que emet informe favorable sabent la injustícia",
+        "B) Només els particulars",
+        "C) Els menors",
+        "D) Ningú"
+      ],
+      "correct": 0,
+      "explanation": "L'article 322 castiga l'autoritat o el funcionari públic que, sabent-ne la injustícia, hagi emès informe favorable o hagi resolt a favor de la concessió.",
+      "sourceChunkId": "e2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l03-q3",
+      "lessonId": "e2-l03",
+      "stem": "Què castiga l'article 323?",
+      "options": [
+        "A) Els danys en béns de valor històric, artístic, científic o cultural",
+        "B) El trànsit",
+        "C) La caça",
+        "D) Els incendis domèstics"
+      ],
+      "correct": 0,
+      "explanation": "L'article 323 castiga el qui causi danys en béns de valor històric, artístic, científic, cultural o monumental, o en jaciments arqueològics.",
+      "sourceChunkId": "e2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l04-q1",
+      "lessonId": "e2-l04",
+      "stem": "Quin article castiga el qui recull, transporta o elimina residus causant danys substancials?",
+      "options": [
+        "A) L'article 326",
+        "B) L'article 321",
+        "C) L'article 332",
+        "D) L'article 351"
+      ],
+      "correct": 0,
+      "explanation": "L'article 326 castiga les conductes relacionades amb residus que causin o puguin causar danys substancials a l'aire, sòl, aigües, animals o plantes.",
+      "sourceChunkId": "e2-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l04-q2",
+      "lessonId": "e2-l04",
+      "stem": "Què castiga l'article 330?",
+      "options": [
+        "A) Danyar greument elements d'un espai natural protegit",
+        "B) El trànsit",
+        "C) La caça",
+        "D) Els residus urbans"
+      ],
+      "correct": 0,
+      "explanation": "L'article 330 castiga el qui, en un espai natural protegit, danyi greument algun dels elements que hagin servit per qualificar-lo.",
+      "sourceChunkId": "e2-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l04-q4",
+      "lessonId": "e2-l04",
+      "stem": "Què passa quan els fets es cometen per imprudència greu (art. 331)?",
+      "options": [
+        "A) S'imposa la pena superior",
+        "B) S'imposa la pena inferior en grau",
+        "C) No hi ha sanció",
+        "D) S'arxiva"
+      ],
+      "correct": 1,
+      "explanation": "L'article 331 estableix que aquests fets es sancionen amb la pena inferior en grau quan s'han comès per imprudència greu.",
+      "sourceChunkId": "e2-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l04-q3",
+      "lessonId": "e2-l04",
+      "stem": "Quin és l'àmbit de l'art. 326?",
+      "options": [
+        "A) Els residus i la contaminació",
+        "B) El patrimoni històric",
+        "C) Els incendis",
+        "D) La caça"
+      ],
+      "correct": 0,
+      "explanation": "L'article 326 se centra en la gestió de residus i la contaminació que causi danys substancials al medi ambient.",
+      "sourceChunkId": "e2-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l05-q1",
+      "lessonId": "e2-l05",
+      "stem": "Quin article castiga el qui talla, arrenca o destrueix espècies protegides de flora?",
+      "options": [
+        "A) L'article 332",
+        "B) L'article 319",
+        "C) L'article 351",
+        "D) L'article 326"
+      ],
+      "correct": 0,
+      "explanation": "L'article 332 castiga les conductes contra espècies protegides de flora silvestre i la destrucció o alteració greu del seu hàbitat.",
+      "sourceChunkId": "e2-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l05-q2",
+      "lessonId": "e2-l05",
+      "stem": "Què castiga l'article 333?",
+      "options": [
+        "A) La introducció d'espècies no autòctones que perjudiquin l'equilibri biològic",
+        "B) El trànsit",
+        "C) Els incendis",
+        "D) El patrimoni històric"
+      ],
+      "correct": 0,
+      "explanation": "L'article 333 castiga el qui introdueixi o alliberi espècies de flora o fauna no autòctona de manera que perjudiqui l'equilibri biològic.",
+      "sourceChunkId": "e2-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l05-q4",
+      "lessonId": "e2-l05",
+      "stem": "Què castiga l'article 340 ter?",
+      "options": [
+        "A) L'abandonament d'un animal vertebrat sota la seva responsabilitat",
+        "B) La caça",
+        "C) Els residus",
+        "D) El trànsit"
+      ],
+      "correct": 0,
+      "explanation": "L'article 340 ter castiga qui abandoni un animal vertebrat sota la seva responsabilitat en condicions en què pugui perillar la seva vida o integritat.",
+      "sourceChunkId": "e2-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l05-q3",
+      "lessonId": "e2-l05",
+      "stem": "Què implica que l'espècie estigui en perill d'extinció (art. 332)?",
+      "options": [
+        "A) La pena s'imposa en la meitat superior",
+        "B) No hi ha pena",
+        "C) S'arxiva",
+        "D) Es redueix la pena"
+      ],
+      "correct": 0,
+      "explanation": "L'article 332.2 estableix que la pena s'ha d'imposar en la meitat superior si es tracta d'espècies o subespècies catalogades en perill d'extinció.",
+      "sourceChunkId": "e2-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l06-q1",
+      "lessonId": "e2-l06",
+      "stem": "Quina és la pena de l'art. 351 per provocar un incendi amb perill per a la vida?",
+      "options": [
+        "A) Presó de deu a vint anys",
+        "B) Presó de sis mesos a un any",
+        "C) Multa només",
+        "D) Cap pena"
+      ],
+      "correct": 0,
+      "explanation": "L'article 351 castiga amb pena de presó de deu a vint anys els qui provoquin un incendi que comporti perill per a la vida o la integritat física de les persones.",
+      "sourceChunkId": "e2-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l06-q2",
+      "lessonId": "e2-l06",
+      "stem": "Què permet l'article 355 en un incendi forestal?",
+      "options": [
+        "A) Limitar la qualificació del sòl fins a trenta anys",
+        "B) Amnistia",
+        "C) Reduir la pena",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "L'article 355 permet als jutges decidir que la qualificació del sòl no es pugui modificar en un termini de fins a trenta anys, i limitar o suprimir els usos.",
+      "sourceChunkId": "e2-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l06-q4",
+      "lessonId": "e2-l06",
+      "stem": "Quina pena té la imprudència greu en incendis (art. 358)?",
+      "options": [
+        "A) La pena inferior en grau",
+        "B) La pena superior",
+        "C) Cap",
+        "D) Presó permanent"
+      ],
+      "correct": 0,
+      "explanation": "L'article 358 castiga el qui per imprudència greu provoqui un incendi amb la pena inferior en grau a les previstes per a cada cas.",
+      "sourceChunkId": "e2-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e2-l06-q3",
+      "lessonId": "e2-l06",
+      "stem": "Quin títol del Codi penal regula els incendis?",
+      "options": [
+        "A) El títol XVII, capítol II",
+        "B) El títol XVI",
+        "C) El títol I",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Els delictes d'incendi es tipifiquen al títol XVII, capítol II, de la Llei orgànica 10/1995, del Codi penal.",
+      "sourceChunkId": "e2-c009",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}

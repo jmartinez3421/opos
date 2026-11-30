@@ -1,0 +1,682 @@
+{
+  "unit": {
+    "id": "e1",
+    "block": "especific",
+    "title": "El Departament d'Interior: funcions i estructura",
+    "officialTopics": [],
+    "lessonIds": [
+      "e1-l01",
+      "e1-l02",
+      "e1-l03",
+      "e1-l04",
+      "e1-l05",
+      "e1-l06"
+    ],
+    "reviewQuestionIds": [
+      "e1-l01-q1",
+      "e1-l02-q1",
+      "e1-l03-q1",
+      "e1-l04-q1",
+      "e1-l05-q1",
+      "e1-l06-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e1-l01",
+      "unitId": "e1",
+      "order": 0,
+      "title": "El Departament d'Interior: funcions i estructura",
+      "minutes": 4,
+      "cards": [
+        "**El Govern s'organitza en departaments dirigits per**\n\nEl Govern s'organitza en departaments dirigits per un conseller. El **Decret 184/2022, de 10 d'octubre**, fixa la denominació i l'àmbit de competència dels departaments (14 en total), i el **Decret 12/2023, de 24 de gener**, reestructura el **Departament d'Interior**.\nEl Departament d'Interior té competències en: **seguretat ciutadana**, **trànsit**, **emergències i protecció civil**, **prevenció i extinció d'incendis i salvament**, **espectacles públics i activitats recreatives**, i la **vigilància i protecció del medi natural mitjançant el Cos d'Agents Rurals**.\nS'hi adscriuen l'**Institut de Seguretat Pública de Catalunya**, el **Centre d'Atenció i Gestió de Trucades d'Urgència 112** i el **Servei Català de Trànsit**.",
+        "**El Departament d'Interior s'estructura (Decret 12/2023) en**\n\nEl Departament d'Interior s'estructura (Decret 12/2023) en la Secretaria General i diverses direccions generals: Prevenció, Extinció d'Incendis i Salvaments; Policia; Protecció Civil; Administració de Seguretat; Coordinació de les Policies Locals; i **Direcció General dels Agents Rurals**."
+      ],
+      "keyPoints": [
+        "El Departament d'Interior s'organitza en òrgans dirigits per un conseller (Decret 12/2023).",
+        "Les competències inclouen seguretat ciutadana, trànsit, emergències i protecció civil, incendis i Agents Rurals.",
+        "S'hi adscriuen l'Institut de Seguretat Pública, el 112 i el Servei Català de Trànsit.",
+        "El president determina per decret el nombre i l'àmbit dels departaments (Decret 184/2022)."
+      ],
+      "examTraps": [
+        "No confondre el Decret 184/2022 (denominació i competències) amb el Decret 12/2023 (reestructuració del Departament d'Interior).",
+        "El Departament d'Interior té 14 departaments de referència; Interior és un d'ells."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e1-c001",
+          "heading": "1.1. El Departament d’Interior: estructura i funcions"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Decret 184/2022 i Decret 12/2023 (estructura del Govern i d'Interior)",
+          "issue": "anual",
+          "note": "L'estructura dels departaments canvia amb cada Govern; cal contrastar la vigència.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e1-l01-q1",
+        "e1-l01-q2",
+        "e1-l01-q4",
+        "e1-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e1-l02",
+      "unitId": "e1",
+      "order": 1,
+      "title": "La Direcció General dels Agents Rurals",
+      "minutes": 4,
+      "cards": [
+        "**Correspon a la Direcció General dels Agents**\n\nCorrespon a la **Direcció General dels Agents Rurals** l'execució i compliment de les missions del Departament d'Interior en matèria de **vigilància, control i col·laboració en la gestió del medi natural** i la protecció i prevenció integrals del medi ambient.\nCorrespon al **director o directora general dels Agents Rurals** el **comandament del Cos d'Agents Rurals** i la direcció, coordinació i inspecció dels serveis de gestió i protecció del medi natural i de les seves instal·lacions.\nLa Direcció General exerceix funcions com: **coordinar les estratègies** del Cos sota el comandament del conseller, **elaborar i dictar circulars i protocols**, dirigir l'execució del pressupost, promoure la coordinació operativa i **planificar les actuacions** de vigilància, inspecció, recerca i protecció del medi.\nTambé correspon a la Direcció General **supervisar i coordinar** les actuacions dels agents rurals vinculades a altres òrgans del Departament, altres departaments o administracions, i proposar plans d'educació, recerca i formació ambientals."
+      ],
+      "keyPoints": [
+        "La Direcció General dels Agents Rurals exerceix les competències d'Interior en medi natural.",
+        "El director general té el comandament del Cos d'Agents Rurals.",
+        "Coordina estratègies, dicta instruccions i planifica actuacions de vigilància i protecció.",
+        "Depèn orgànicament de la Direcció General i funcionalment de les autoritats superiors."
+      ],
+      "examTraps": [
+        "No confondre la Direcció General dels Agents Rurals (òrgan) amb el Cos d'Agents Rurals (cos de funcionaris).",
+        "El director general exerceix el comandament del Cos."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e1-c002",
+          "heading": "1.2.2. Funcions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e1-l02-q1",
+        "e1-l02-q2",
+        "e1-l02-q4",
+        "e1-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e1-l03",
+      "unitId": "e1",
+      "order": 2,
+      "title": "Normativa bàsica reguladora del Cos d'Agents Rurals",
+      "minutes": 4,
+      "cards": [
+        "**El Cos d'Agents Rurals es va crear**\n\nEl Cos d'Agents Rurals es va crear per la **Llei 9/1986, de 10 de novembre**, de cossos de funcionaris de la Generalitat, amb funcions de policia i guarda de béns forestals, cinegètics i piscícoles, de vies pecuàries i d'espais naturals protegits. La seva regulació actual és la **Llei 17/2003, de 4 de juliol, del Cos d'Agents Rurals**.\nL'**article 144.6 de l'Estatut d'autonomia** estableix que la Generalitat exerceix les competències en medi ambient per mitjà del Cos d'Agents Rurals, i que els seus membres tenen la condició d'**agents de l'autoritat** i exerceixen funcions de **policia administrativa especial i policia judicial**.",
+        "**La Llei estatal 43/2003, de 21 de**\n\nLa **Llei estatal 43/2003, de 21 de novembre, de forests** (modificada el 2006) reconeix la figura de l'**agent forestal** com a persona funcionària amb condició d'agent de l'autoritat i funcions de policia judicial en sentit genèric.\nLa Llei 17/2003 es desplega mitjançant el **Decret 266/2007, de 4 de desembre**, pel qual s'aprova el **Reglament del Cos d'Agents Rurals**. Altres normes: Decret 391/2011 (uniforme i imatge) i Decret 249/2019 (Reglament d'armes del Cos)."
+      ],
+      "keyPoints": [
+        "El Cos d'Agents Rurals es va crear per la Llei 9/1986 i es regula per la Llei 17/2003.",
+        "L'Estatut (art. 144.6) atribueix la condició d'agents de l'autoritat als seus membres.",
+        "La Llei estatal 43/2003 reconeix l'agent forestal com a agent de l'autoritat.",
+        "El Decret 266/2007 aprova el Reglament del Cos d'Agents Rurals."
+      ],
+      "examTraps": [
+        "No confondre la Llei 9/1986 (creació) amb la Llei 17/2003 (regulació actual).",
+        "L'Estatut (144.6) i la Llei 43/2003 reconeixen la condició d'agent de l'autoritat."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e1-c007",
+          "heading": "1.3. Normativa bàsica reguladora del Cos d’Agents Rurals"
+        },
+        {
+          "chunkId": "e1-c008",
+          "heading": "1.3. Normativa bàsica reguladora del Cos d’Agents Rurals"
+        },
+        {
+          "chunkId": "e1-c010",
+          "heading": "1.3.2. Estatut d’autonomia de Catalunya"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei 17/2003, del Cos d'Agents Rurals (i Decret 266/2007)",
+          "issue": "modificada",
+          "note": "Cal contrastar la redacció vigent amb el DOGC/BOE.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e1-l03-q1",
+        "e1-l03-q2",
+        "e1-l03-q4",
+        "e1-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e1-l04",
+      "unitId": "e1",
+      "order": 3,
+      "title": "Les funcions del Cos d'Agents Rurals",
+      "minutes": 5,
+      "cards": [
+        "**Les funcions del Cos s'ordenen per àmbits**\n\nLes funcions del Cos s'ordenen per **àmbits materials**: **incendis forestals**, **fauna, caça i pesca**, **espais naturals protegits i biodiversitat**, i **forestal**. Les **funcions bàsiques** són les no especialitzades; les **especialitzades** requereixen més experiència i capacitació tècnica.\nEn l'àmbit d'**incendis forestals**: la detecció i vigilància, el control de les activitats i infraestructures que generen risc, la col·laboració en els plans de prevenció i la **intervenció immediata** fins a l'arribada dels serveis d'extinció.\nEn l'àmbit de **fauna, caça i pesca**: el control i inspecció de la captura, tinença, exhibició i comerç de fauna, els censos, la captura i alliberament d'animals, i la prevenció del **furtivisme** i de l'ús de verins.",
+        "**En l'àmbit dels espais naturals protegits**\n\nEn l'àmbit dels **espais naturals protegits i la biodiversitat**: la vigilància i control dels usos, la prevenció del compliment de les normes, el control d'activitats extractives i la vigilància de les aigües continentals i el domini públic hidràulic. En l'àmbit **forestal**: col·laboració en aprofitaments, replanteig, inventari i control de plagues."
+      ],
+      "keyPoints": [
+        "Les funcions del Cos s'ordenen per àmbits materials: incendis, fauna/caça/pesca, espais naturals i forestal.",
+        "Les funcions bàsiques són les no especialitzades; les especialitzades requereixen més dificultat tècnica.",
+        "En incendis: detecció, vigilància, control i intervenció immediata fins a l'arribada dels serveis.",
+        "En fauna: control de captura, tinença i comerç, censos i prevenció del furtivisme."
+      ],
+      "examTraps": [
+        "No confondre funcions bàsiques (comunes) amb especialitzades (més complexes).",
+        "Cada àmbit material té funcions pròpies; no són interculturals."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e1-c013",
+          "heading": "Funcions d’informació i assessorament"
+        },
+        {
+          "chunkId": "e1-c014",
+          "heading": "Àmbit material de fauna, caça i pesca:"
+        },
+        {
+          "chunkId": "e1-c015",
+          "heading": "Àmbit material dels espais naturals protegits i de la biodiversitat:"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e1-l04-q1",
+        "e1-l04-q2",
+        "e1-l04-q4",
+        "e1-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e1-l05",
+      "unitId": "e1",
+      "order": 4,
+      "title": "Estructura, categories i accés al Cos",
+      "minutes": 4,
+      "cards": [
+        "**L'estructura organitzativa del Cos d'Agents Rurals té**\n\nL'**estructura organitzativa** del Cos d'Agents Rurals té nivells descendents: **Àrea General, divisió, regió, àrea i unitat**. L'**Àrea General** és el nivell superior, encapçalada per l'**inspector o inspectora en cap**, que té el comandament operatiu.\nL'**escala bàsica** comprèn tres categories professionals: **agent** (inferior, funcions bàsiques), **agent major** (mitjana, àrea d'especialització i direcció de grups) i **oficial o oficiala** (superior, coordinació, control i inspecció).\nL'accés a la categoria d'**agent** es fa per **concurs oposició**, amb superació d'un **curs selectiu eliminatori** i un **període de pràctiques de sis mesos**. L'accés a agent major i oficial es fa per **promoció interna** (concurs oposició) amb dos anys d'antiguitat a la categoria inferior.",
+        "**Els sistemes de selecció garanteixen els principis**\n\nEls sistemes de selecció garanteixen els principis d'**igualtat, mèrit i capacitat** i publicitat. Les proves són teòriques i pràctiques, amb proves de capacitat física, mèdiques, psicotècniques i de coneixement. Cal tenir el permís de conducció B i complir les condicions per al permís d'armes."
+      ],
+      "keyPoints": [
+        "L'estructura operativa és: Àrea General, divisió, regió, àrea i unitat.",
+        "L'Àrea General és el nivell superior, encapçalada per l'inspector en cap.",
+        "L'escala bàsica té tres categories: agent, agent major i oficial.",
+        "L'accés a agent és per concurs oposició amb curs selectiu i sis mesos de pràctiques."
+      ],
+      "examTraps": [
+        "No confondre l'estructura operativa (Àrea General, divisió, regió, àrea, unitat) amb l'escala (categories professionals).",
+        "L'accés a agent major i oficial és per promoció interna."
+      ],
+      "coversTopics": [
+        1,
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e1-c003",
+          "heading": "Estructura organitzativa del Cos d’Agents Rurals"
+        },
+        {
+          "chunkId": "e1-c018",
+          "heading": "Escala bàsica: comprèn tres categories professionals."
+        },
+        {
+          "chunkId": "e1-c020",
+          "heading": "Principis generals de selecció"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e1-l05-q1",
+        "e1-l05-q2",
+        "e1-l05-q4",
+        "e1-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e1-l06",
+      "unitId": "e1",
+      "order": 5,
+      "title": "Dependència, drets i deures",
+      "minutes": 4,
+      "cards": [
+        "**Els membres del Cos d'Agents Rurals tenen**\n\nEls membres del Cos d'Agents Rurals tenen els **drets i deures** que els pertoquen com a funcionaris de l'Administració de la Generalitat, d'acord amb la legislació general de funció pública, i han d'actuar conforme als principis de la Llei.\nEls membres adscrits a una **àrea d'especialització** depenen **orgànicament** dels superiors de l'**àrea bàsica** on estan destinats, però tenen **dependència funcional** dels superiors de la seva àrea d'especialització o grup de suport o especial per a les funcions pròpies.\nEl Cos actua en tot el territori de Catalunya. En supòsits **excepcionals**, si la naturalesa del servei ho requereix i en virtut dels principis d'**auxili i cooperació**, a petició de l'autoritat competent, poden actuar **fora del territori de Catalunya**.",
+        "**La segona activitat permet als membres que**\n\nLa **segona activitat** permet als membres que, per raó d'edat o de circumstàncies, no poden prestar servei ordinari, continuar en tasques adaptades a les seves capacitats, dins del Cos."
+      ],
+      "keyPoints": [
+        "Els membres del Cos tenen els drets i deures com a funcionaris de la Generalitat.",
+        "Depenen orgànicament de l'àrea bàsica i funcionalment de l'àrea d'especialització.",
+        "Poden actuar fora de Catalunya en supòsits excepcionals (auxili i cooperació).",
+        "La segona activitat permet continuar en tasques adaptades a les capacitats."
+      ],
+      "examTraps": [
+        "No confondre dependència orgànica (àrea bàsica) amb dependència funcional (àrea d'especialització).",
+        "L'actuació fora de Catalunya és excepcional, per auxili i cooperació."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e1-c024",
+          "heading": "1.3.4.12. Dependència orgànica i funcional i direcció operativa"
+        },
+        {
+          "chunkId": "e1-c011",
+          "heading": "Caràcter del Cos d’Agents Rurals"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e1-l06-q1",
+        "e1-l06-q2",
+        "e1-l06-q4",
+        "e1-l06-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e1-l01-q1",
+      "lessonId": "e1-l01",
+      "stem": "Quina norma reestructura el Departament d'Interior?",
+      "options": [
+        "A) El Decret 184/2022",
+        "B) El Decret 12/2023, de 24 de gener",
+        "C) La Llei 17/2003",
+        "D) El Decret 266/2007"
+      ],
+      "correct": 1,
+      "explanation": "El Decret 12/2023, de 24 de gener, de reestructuració del Departament d'Interior estableix la seva estructura orgànica.",
+      "sourceChunkId": "e1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l01-q2",
+      "lessonId": "e1-l01",
+      "stem": "Quina d'aquestes és una competència del Departament d'Interior?",
+      "options": [
+        "A) La seguretat ciutadana",
+        "B) La recaptació d'impostos",
+        "C) L'educació",
+        "D) La sanitat"
+      ],
+      "correct": 0,
+      "explanation": "El Departament d'Interior té competències en seguretat ciutadana, trànsit, emergències i protecció civil, incendis i Agents Rurals.",
+      "sourceChunkId": "e1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l01-q4",
+      "lessonId": "e1-l01",
+      "stem": "Quin òrgan està adscrit al Departament d'Interior?",
+      "options": [
+        "A) El Centre d'Atenció i Gestió de Trucades d'Urgència 112",
+        "B) La Biblioteca de Catalunya",
+        "C) L'Agència Tributària",
+        "D) El Consell de Garanties"
+      ],
+      "correct": 0,
+      "explanation": "Resten adscrits al Departament d'Interior l'Institut de Seguretat Pública, el 112 i el Servei Català de Trànsit.",
+      "sourceChunkId": "e1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l01-q3",
+      "lessonId": "e1-l01",
+      "stem": "Qui determina el nombre i l'àmbit dels departaments del Govern?",
+      "options": [
+        "A) El president de la Generalitat, per decret",
+        "B) El Parlament, per llei",
+        "C) El conseller d'Interior",
+        "D) El rei"
+      ],
+      "correct": 0,
+      "explanation": "El president determina per decret el nombre, la denominació i l'àmbit de competència dels departaments (Decret 184/2022).",
+      "sourceChunkId": "e1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l02-q1",
+      "lessonId": "e1-l02",
+      "stem": "Qui té el comandament del Cos d'Agents Rurals?",
+      "options": [
+        "A) El conseller d'Interior",
+        "B) El director o directora general dels Agents Rurals",
+        "C) El president de la Generalitat",
+        "D) El cap de la Policia"
+      ],
+      "correct": 1,
+      "explanation": "Correspon al director general dels Agents Rurals el comandament del Cos i la direcció, coordinació i inspecció dels serveis.",
+      "sourceChunkId": "e1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l02-q2",
+      "lessonId": "e1-l02",
+      "stem": "Quina és una funció de la Direcció General dels Agents Rurals?",
+      "options": [
+        "A) Planificar les actuacions de vigilància i protecció del medi",
+        "B) Aprovar les lleis",
+        "C) Jutjar els incompliments",
+        "D) Elegir els diputats"
+      ],
+      "correct": 0,
+      "explanation": "La Direcció General planifica les actuacions de vigilància, inspecció, col·laboració, recerca i protecció del medi mitjançant el Cos d'Agents Rurals.",
+      "sourceChunkId": "e1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l02-q4",
+      "lessonId": "e1-l02",
+      "stem": "De qui depèn funcionalment la Direcció General dels Agents Rurals?",
+      "options": [
+        "A) Dels ajuntaments",
+        "B) De les autoritats superiors del Departament",
+        "C) Del Tribunal Suprem",
+        "D) De la Unió Europea"
+      ],
+      "correct": 1,
+      "explanation": "La Direcció General exerceix les seves funcions sota la direcció i supervisió de les autoritats superiors del Departament d'Interior.",
+      "sourceChunkId": "e1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l02-q3",
+      "lessonId": "e1-l02",
+      "stem": "Què correspon al director general en relació amb el pressupost?",
+      "options": [
+        "A) Dirigir l'execució del pressupost assignat al seu centre directiu",
+        "B) Aprovar els pressupostos de l'Estat",
+        "C) Cobrar els impostos",
+        "D) No cap funció pressupostària"
+      ],
+      "correct": 0,
+      "explanation": "Correspon a la Direcció General dirigir l'execució del pressupost assignat al seu centre directiu, sense perjudici de les competències de la Secretaria General.",
+      "sourceChunkId": "e1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l03-q1",
+      "lessonId": "e1-l03",
+      "stem": "Quina llei regula actualment el Cos d'Agents Rurals?",
+      "options": [
+        "A) La Llei 9/1986",
+        "B) La Llei 17/2003, de 4 de juliol",
+        "C) La Llei 43/2003",
+        "D) La Llei 39/2015"
+      ],
+      "correct": 1,
+      "explanation": "El Cos es va crear per la Llei 9/1986, però la seva regulació actual és la Llei 17/2003, de 4 de juliol, del Cos d'Agents Rurals.",
+      "sourceChunkId": "e1-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l03-q2",
+      "lessonId": "e1-l03",
+      "stem": "Què estableix l'article 144.6 de l'Estatut sobre els membres del Cos?",
+      "options": [
+        "A) Que són agents de l'autoritat i exerceixen policia administrativa especial i judicial",
+        "B) Que són personal laboral",
+        "C) Que no tenen cap condició especial",
+        "D) Que depenen del Parlament"
+      ],
+      "correct": 0,
+      "explanation": "L'article 144.6 EAC estableix que els membres del Cos tenen la condició d'agents de l'autoritat i exerceixen funcions de policia administrativa especial i policia judicial.",
+      "sourceChunkId": "e1-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l03-q4",
+      "lessonId": "e1-l03",
+      "stem": "Quina norma aprova el Reglament del Cos d'Agents Rurals?",
+      "options": [
+        "A) El Decret 266/2007, de 4 de desembre",
+        "B) El Decret 184/2022",
+        "C) La Llei 39/2015",
+        "D) El Decret 12/2023"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 266/2007, de 4 de desembre, aprova el Reglament del Cos d'Agents Rurals.",
+      "sourceChunkId": "e1-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l03-q3",
+      "lessonId": "e1-l03",
+      "stem": "Què reconeix la Llei estatal 43/2003 (mod. 2006) sobre l'agent forestal?",
+      "options": [
+        "A) Que és personal eventual",
+        "B) Que té condició d'agent de l'autoritat i funcions de policia judicial genèrica",
+        "C) Que és un jutge",
+        "D) Que no té funcions"
+      ],
+      "correct": 1,
+      "explanation": "La Llei 43/2003 reconeix l'agent forestal com a funcionari amb condició d'agent de l'autoritat i funcions de policia judicial en sentit genèric.",
+      "sourceChunkId": "e1-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l04-q1",
+      "lessonId": "e1-l04",
+      "stem": "Quins són els àmbits materials de les funcions del Cos?",
+      "options": [
+        "A) Només incendis",
+        "B) Incendis, fauna/caça/pesca, espais naturals i forestal",
+        "C) Només seguretat ciutadana",
+        "D) Trànsit i sanitat"
+      ],
+      "correct": 1,
+      "explanation": "Les funcions s'ordenen per àmbits materials: incendis forestals, fauna/caça/pesca, espais naturals i biodiversitat, i forestal.",
+      "sourceChunkId": "e1-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l04-q2",
+      "lessonId": "e1-l04",
+      "stem": "Què és una funció especialitzada?",
+      "options": [
+        "A) Una funció comuna a tots els àmbits",
+        "B) Una funció que requereix més experiència i capacitació tècnica",
+        "C) Una funció de mer tràmit",
+        "D) Cap funció"
+      ],
+      "correct": 1,
+      "explanation": "Les funcions especialitzades són les que revesteixen especial dificultat i requereixen més experiència i capacitació tècnica; les bàsiques són les no especialitzades.",
+      "sourceChunkId": "e1-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l04-q4",
+      "lessonId": "e1-l04",
+      "stem": "En matèria d'incendis, què fa el Cos fins a l'arribada dels serveis d'extinció?",
+      "options": [
+        "A) Res",
+        "B) La intervenció immediata i el control de l'incendi",
+        "C) Aprovar el pressupost",
+        "D) Jutjar els responsables"
+      ],
+      "correct": 1,
+      "explanation": "Correspon al Cos la intervenció immediata i el control de l'incendi forestal fins a l'arribada dels serveis d'extinció.",
+      "sourceChunkId": "e1-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l04-q3",
+      "lessonId": "e1-l04",
+      "stem": "En l'àmbit de fauna, quina és una funció del Cos?",
+      "options": [
+        "A) La prevenció del furtivisme i l'ús de verins",
+        "B) La recaptació d'impostos",
+        "C) L'educació universitària",
+        "D) El trànsit"
+      ],
+      "correct": 0,
+      "explanation": "El Cos preveu la prevenció, vigilància i control de les activitats de furtivisme i de l'ús de verins i altres mitjans massius i no selectius.",
+      "sourceChunkId": "e1-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l05-q1",
+      "lessonId": "e1-l05",
+      "stem": "Quin és el nivell superior de l'estructura operativa del Cos?",
+      "options": [
+        "A) L'Àrea General",
+        "B) La divisió",
+        "C) La regió",
+        "D) La unitat"
+      ],
+      "correct": 0,
+      "explanation": "L'Àrea General constitueix el nivell superior de l'estructura operativa, encapçalada per l'inspector en cap.",
+      "sourceChunkId": "e1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l05-q2",
+      "lessonId": "e1-l05",
+      "stem": "Quines són les tres categories de l'escala bàsica?",
+      "options": [
+        "A) Agent, agent major i oficial",
+        "B) Inspector, sotsinspector i agent",
+        "C) Cap, sotscap i agent",
+        "D) Només agent"
+      ],
+      "correct": 0,
+      "explanation": "L'escala bàsica comprèn les categories d'agent (inferior), agent major (mitjana) i oficial (superior).",
+      "sourceChunkId": "e1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l05-q4",
+      "lessonId": "e1-l05",
+      "stem": "Com s'accedeix a la categoria d'agent?",
+      "options": [
+        "A) Per concurs oposició, amb curs selectiu i sis mesos de pràctiques",
+        "B) Per lliure designació",
+        "C) Per antiguitat",
+        "D) Per promoció interna"
+      ],
+      "correct": 0,
+      "explanation": "S'accedeix a agent per concurs oposició, amb superació d'un curs selectiu eliminatori i un període de pràctiques de sis mesos.",
+      "sourceChunkId": "e1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l05-q3",
+      "lessonId": "e1-l05",
+      "stem": "Què garanteixen els sistemes de selecció?",
+      "options": [
+        "A) Només l'antiguitat",
+        "B) Els principis d'igualtat, mèrit i capacitat i publicitat",
+        "C) La lliure designació",
+        "D) Cap principi"
+      ],
+      "correct": 1,
+      "explanation": "Els sistemes de selecció han de garantir els principis d'igualtat, mèrit i capacitat i la publicitat del procés selectiu.",
+      "sourceChunkId": "e1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l06-q1",
+      "lessonId": "e1-l06",
+      "stem": "De qui depèn orgànicament un agent adscrit a una àrea d'especialització?",
+      "options": [
+        "A) De l'àrea bàsica on està destinat",
+        "B) Del Parlament",
+        "C) De l'Ajuntament",
+        "D) Del jutge"
+      ],
+      "correct": 0,
+      "explanation": "Depèn orgànicament dels superiors de l'àrea bàsica on està destinat, tot i que funcionalment depèn de la seva àrea d'especialització.",
+      "sourceChunkId": "e1-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l06-q2",
+      "lessonId": "e1-l06",
+      "stem": "Quan poden actuar els membres del Cos fora de Catalunya?",
+      "options": [
+        "A) Sempre",
+        "B) Només en supòsits excepcionals, per auxili i cooperació",
+        "C) Mai",
+        "D) Només els oficials"
+      ],
+      "correct": 1,
+      "explanation": "En supòsits excepcionals, si la naturalesa del servei ho requereix i en virtut dels principis d'auxili i cooperació, poden actuar fora de Catalunya a petició de l'autoritat competent.",
+      "sourceChunkId": "e1-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l06-q4",
+      "lessonId": "e1-l06",
+      "stem": "Què és la segona activitat?",
+      "options": [
+        "A) Una sanció",
+        "B) La possibilitat de continuar en tasques adaptades a les capacitats",
+        "C) Un nou Cos",
+        "D) Una excedència"
+      ],
+      "correct": 1,
+      "explanation": "La segona activitat permet continuar en tasques adaptades a les capacitats del membre del Cos.",
+      "sourceChunkId": "e1-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e1-l06-q3",
+      "lessonId": "e1-l06",
+      "stem": "Els membres del Cos tenen els drets i deures de:",
+      "options": [
+        "A) Funcionaris de l'Administració de la Generalitat",
+        "B) Personal eventual",
+        "C) Contractistes",
+        "D) Cap dret"
+      ],
+      "correct": 0,
+      "explanation": "Tenen els drets i deures que els pertoquen com a funcionaris de l'Administració de la Generalitat, d'acord amb la legislació de funció pública.",
+      "sourceChunkId": "e1-c024",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
