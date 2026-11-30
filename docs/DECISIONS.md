@@ -278,7 +278,17 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
 ## Tancament · APK de release (30/11/2026)
 
 - `flutter build apk --release` (signingConfig de debug, sense keystore) → APK instal·lable
-  de **52,3 MB** a `app/build/app/outputs/flutter-apk/app-release.apk`.
+  de **52,3 MB** a `../app/build/app/outputs/flutter-apk/Opos_v1.apk`.
 - Verificat: instal·lat i arrencat a l'emulador (topResumedActivity, sense errors).
 - La puntuació dels simulacres queda **provisional** (pendent de les bases 01/26 si algun dia
   estan disponibles). Tanca les fases 0–7 i el material d'exàmens (7 simulacres).
+
+## Icona adaptativa i nom de l'app (30/11/2026)
+
+- **Nom**: `android:label="Opos"` (confirmat per aapt2: application-label 'Opos').
+- **Icona adaptativa** (API 26+): `mipmap-anydpi-v26/ic_launcher.xml` i
+  `ic_launcher_round.xml` amb `background` (color blanc), `foreground`
+  (`drawable-*/ic_launcher_foreground.png`, logo a color dins la zona segura 66%) i
+  **`monochrome`** (`drawable-*/ic_launcher_monochrome.png`, silueta blanca) per als
+  iconos temàtics d'Android 13+. Generat amb un script Node (decode/encode PNG).
+- APK release reconstruït (52,6 MB), instal·lat i arrencat a l'emulador sense errors.
