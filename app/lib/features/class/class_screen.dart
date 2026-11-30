@@ -32,6 +32,14 @@ class _ClassScreenState extends State<ClassScreen> {
     _s = widget.appState.startOrResume(widget.lesson, widget.lesson.questionIds.length);
     _card = _s.cardIndex.clamp(0, widget.lesson.cards.length - 1);
     if (_s.phase == 'reading' && _s.cardIndex != _card) _s.cardIndex = _card;
+    _markRead(_card);
+  }
+
+  void _markRead(int i) {
+    if (!_s.cardsRead.contains(i)) {
+      _s.cardsRead.add(i);
+      widget.appState.saveSession(_s);
+    }
   }
 
   @override
@@ -75,6 +83,7 @@ class _ClassScreenState extends State<ClassScreen> {
       _s.cardIndex = _card;
       _s.phase = 'reading';
     });
+    _markRead(_card);
     _pc.animateToPage(_card, duration: const Duration(milliseconds: 250), curve: Curves.easeOut);
     _save();
   }
@@ -227,15 +236,23 @@ class _ClassScreenState extends State<ClassScreen> {
           child: Text('Targeta ${_card + 1} de $total',
               style: Theme.of(context).textTheme.labelLarge?.copyWith(color: Theme.of(context).colorScheme.primary)),
         ),
-        _Dots(count: total, index: _card, onTap: _goCard),
+        _Dots(
+          count: total,
+          index: _card,
+          onTap: _goCard,
+          painted: List<bool>.generate(total, (i) => _s.cardsRead.contains(i)),
+        ),
         Expanded(
           child: PageView.builder(
             controller: _pc,
-            onPageChanged: (i) => setState(() {
-              _card = i;
-              _s.cardIndex = i;
-              _s.phase = 'reading';
-            }),
+            onPageChanged: (i) {
+              setState(() {
+                _card = i;
+                _s.cardIndex = i;
+                _s.phase = 'reading';
+              });
+              _markRead(i);
+            },
             itemCount: total,
             itemBuilder: (context, i) => SingleChildScrollView(
               padding: const EdgeInsets.all(20),
@@ -447,15 +464,19 @@ class _ClassScreenState extends State<ClassScreen> {
 }
 
 class _Dots extends StatelessWidget {
-  const _Dots({required this.count, required this.index, required this.onTap, this.answered, this.correct});
+  const _Dots({required this.count, required this.index, required this.onTap, this.answered, this.correct, this.painted});
   final int count;
   final int index;
   final ValueChanged<int> onTap;
   final List<int?>? answered;
   final List<int>? Function()? correct;
+  final List<bool>? painted;
 
   Color _segColor(BuildContext context, int i) {
     final scheme = Theme.of(context).colorScheme;
+    if (painted != null) {
+      return (i < painted!.length && painted![i]) ? scheme.primary : scheme.outlineVariant;
+    }
     final ans = answered;
     final cor = correct?.call();
     if (ans != null && i < ans.length && ans[i] != null) {

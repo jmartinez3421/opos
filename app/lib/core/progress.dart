@@ -80,6 +80,7 @@ class ClassSession {
   String phase; // 'reading' | 'test' | 'result'
   bool finished;
   List<String>? retryQuestionIds; // si es defineix, el test usa només aquestes preguntes
+  List<int> cardsRead; // índexs de targetes ja llegides
 
   ClassSession({
     required this.lessonId,
@@ -89,7 +90,9 @@ class ClassSession {
     this.phase = 'reading',
     this.finished = false,
     this.retryQuestionIds,
-  }) : answers = answers ?? [];
+    List<int>? cardsRead,
+  })  : answers = answers ?? [],
+        cardsRead = cardsRead ?? [];
 
   int get totalQuestions => answers.length;
   int get answeredCount => answers.where((a) => a != null).length;
@@ -102,6 +105,7 @@ class ClassSession {
         phase: j['phase'] as String? ?? 'reading',
         finished: j['finished'] as bool? ?? false,
         retryQuestionIds: (j['retryQuestionIds'] as List?)?.cast<String>(),
+        cardsRead: ((j['cardsRead'] ?? []) as List).map((e) => (e as num).toInt()).toList(),
       );
 
   Map<String, dynamic> toJson() => {
@@ -112,6 +116,7 @@ class ClassSession {
         'phase': phase,
         'finished': finished,
         'retryQuestionIds': retryQuestionIds,
+        'cardsRead': cardsRead,
       };
 }
 
