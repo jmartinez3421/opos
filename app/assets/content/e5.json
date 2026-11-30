@@ -1,0 +1,790 @@
+{
+  "unit": {
+    "id": "e5",
+    "block": "especific",
+    "title": "Normativa i competències de la pesca",
+    "officialTopics": [],
+    "lessonIds": [
+      "e5-l01",
+      "e5-l02",
+      "e5-l03",
+      "e5-l04",
+      "e5-l05",
+      "e5-l06",
+      "e5-l07"
+    ],
+    "reviewQuestionIds": [
+      "e5-l01-q1",
+      "e5-l02-q1",
+      "e5-l03-q1",
+      "e5-l04-q1",
+      "e5-l05-q1",
+      "e5-l06-q1",
+      "e5-l07-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e5-l01",
+      "unitId": "e5",
+      "order": 0,
+      "title": "Normativa i competències de la pesca",
+      "minutes": 4,
+      "cards": [
+        "**L'article 119 de l'Estatut atribueix a la**\n\nL'**article 119 de l'Estatut** atribueix a la **Generalitat la competència exclusiva en matèria de pesca fluvial**, que inclou la planificació i regulació dels recursos pesquers, la delimitació d'espais protegits, el règim d'intervenció administrativa i la vigilància dels aprofitaments.\nFins al 2009 la pesca es regia per la **Llei estatal de 1942** i el Reglament de 1943. El 2009 el Parlament va aprovar la **Llei 22/2009, del 23 de desembre, d'ordenació sostenible de la pesca en aigües continentals**, que encara no disposa de desplegament reglamentari complet.\nEl **Pla d'ordenació de la pesca en aigües continentals** és l'instrument tècnic que classifica els trams d'aigua a efectes de pesca. A manca de la seva aprovació, en fa les funcions la **Resolució anual de vedes de pesca**."
+      ],
+      "keyPoints": [
+        "La pesca en aigües continentals és competència exclusiva de la Generalitat (art. 119 EAC).",
+        "La Llei 22/2009 ordena la pesca en aigües continentals (encara sense desplegament reglamentari).",
+        "Abans es regia per la Llei estatal de 1942 i el Reglament de 1943.",
+        "La Resolució anual de vedes fa les funcions del Pla d'ordenació a manca d'aprovació."
+      ],
+      "examTraps": [
+        "No dir que la pesca fluvial és competència de l'Estat: és exclusiva de la Generalitat (art. 119 EAC).",
+        "La Llei 22/2009 encara no té desplegament reglamentari complet."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e5-c001",
+          "heading": "5.1.1. Introducció i competències"
+        },
+        {
+          "chunkId": "e5-c004",
+          "heading": "5.1.4. Pla d’ordenació de la pesca en aigües continentals"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei 22/2009, d'ordenació sostenible de la pesca en aigües continentals",
+          "issue": "modificada",
+          "note": "Cal contrastar el desplegament reglamentari i la vigència.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e5-l01-q1",
+        "e5-l01-q2",
+        "e5-l01-q4",
+        "e5-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e5-l02",
+      "unitId": "e5",
+      "order": 1,
+      "title": "Definicions de pesca",
+      "minutes": 4,
+      "cards": [
+        "**Aigües continentals: tots els rius, rierols, estanys**\n\n**Aigües continentals:** tots els rius, rierols, estanys, basses, llacs, canals, embassaments i altres aigües (dolces, salabroses o salades) dins els límits de Catalunya, en terra ferma. Es classifiquen en **aigües de salmònids** (truita comuna) i **aigües de ciprínids**.\n**Espècie autòctona:** la present dins la seva àrea de distribució natural. **Espècie al·lòctona o introduïda:** la present fora de la seva àrea natural. **Espècie pescable:** la que té poblacions suficients per suportar la pesca amb captura. **Espècie protegida:** la declarada protegida o amenaçada.\nModalitats segons la finalitat: **pesca professional** (comercial), **esportiva** (competició), **científica** (recerca), **recreativa** (lleure) i **pesca sense mort** (retorn immediat dels exemplars a l'aigua)."
+      ],
+      "keyPoints": [
+        "Aigües continentals: rius, rierols, estanys, basses, llacs, canals i embassaments dins Catalunya.",
+        "Aigües de salmònids (truita comuna) i aigües de ciprínids són les categories ecològiques.",
+        "Espècie autòctona (dins la seva àrea natural) vs al·lòctona/introduïda (fora).",
+        "Pesca esportiva, recreativa, professional, científica i sense mort són modalitats segons la finalitat."
+      ],
+      "examTraps": [
+        "No confondre espècie autòctona (àrea natural) amb al·lòctona (introduïda).",
+        "Pesca recreativa (lleure) ≠ esportiva (competició) ≠ professional (comercial)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e5-c002",
+          "heading": "5.1.3. Definicions"
+        },
+        {
+          "chunkId": "e5-c003",
+          "heading": "5.1.3. Definicions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e5-l02-q1",
+        "e5-l02-q2",
+        "e5-l02-q4",
+        "e5-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e5-l03",
+      "unitId": "e5",
+      "order": 2,
+      "title": "Dret a pescar, llicències i permisos",
+      "minutes": 4,
+      "cards": [
+        "**El dret a pescar correspon a totes**\n\nEl **dret a pescar** correspon a totes les persones no incapacitades que tinguin la **llicència de pesca recreativa** (majors de 14 anys). Els menors de 14 anys poden obtenir la llicència gratuïtament i pescar sense llicència si van acompanyats d'una persona major d'edat titular.\nPer pescar en una **zona de pesca controlada** cal, a més de la llicència, un **permís de pesca** personal i intransferible, que és **a risc i ventura** (un cop expedit, no es devol l'import si no se'n fa ús, llevat de causes de l'Administració).\nEn **aigües de titularitat privada** cal, a més de la llicència, l'**autorització de la persona titular** de les aigües. El pescador ha de dur la llicència i el permís durant l'exercici de la pesca, juntament amb el document d'identitat."
+      ],
+      "keyPoints": [
+        "El dret a pescar correspon a qui tingui la llicència de pesca recreativa (majors de 14 anys).",
+        "Per pescar en zona de pesca controlada cal, a més, un permís de pesca personal i intransferible.",
+        "En aigües privades cal l'autorització de la persona titular.",
+        "Els menors de 14 anys poden pescar sense llicència si van acompanyats d'un adult titular."
+      ],
+      "examTraps": [
+        "No confondre la llicència (general) amb el permís (zona de pesca controlada).",
+        "El permís és a risc i ventura: no es devol l'import si no se'n fa ús."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e5-c004",
+          "heading": "5.1.4. Pla d’ordenació de la pesca en aigües continentals"
+        },
+        {
+          "chunkId": "e5-c013",
+          "heading": "5.1.10.1. Llicència de pesca recreativa en aigües continentals"
+        },
+        {
+          "chunkId": "e5-c014",
+          "heading": "5.1.10.2. Permís de pesca"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e5-l03-q1",
+        "e5-l03-q2",
+        "e5-l03-q4",
+        "e5-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e5-l04",
+      "unitId": "e5",
+      "order": 3,
+      "title": "Arts, modalitats i prohibicions de pesca",
+      "minutes": 4,
+      "cards": [
+        "**Els hams i esquers permesos varien segons**\n\nEls **hams i esquers permesos** varien segons la zona: en aigües de salmònids, hams simples sense arponet (o aixafat); en aigües de ciprínids, hams simples amb o sense arponet. La Resolució anual de pesca els detalla per a cada zona.\n**Arts i accions no autoritzades:** es prohibeixen en tots els casos les substàncies **explosives**, **verinoses**, desoxygenadores, paralitzants o repel·lents. També es prohibeix el **grumeig** (tirar substàncies a l'aigua per atreure peixos) en les zones que es determini.\n**Prohibicions per raó del lloc:** es prohibeix pescar als canals i obres de captació en aigües de salmònids, als **passos o escales de peixos** (i col·locar-hi esquer a menys de 50 m) i a l'espai comprès entre una presa i la seva zona d'influència (50 metres)."
+      ],
+      "keyPoints": [
+        "Els hams i esquers permesos varien segons la zona (salmònids, ciprínids, intensives).",
+        "Es prohibeixen substàncies explosives, verinoses i paralitzants per pescar.",
+        "Es prohibeix pescar en canals, passos o escales de peixos i a menys de 50 m d'una presa.",
+        "Es prohibeix el grumeig (tirar substàncies per atreure peixos) en algunes zones."
+      ],
+      "examTraps": [
+        "No confondre hams permesos en aigües de salmònids (sense arponet) amb ciprínids (amb/sense).",
+        "La prohibició de pescar a menys de 50 m de la presa o escala de peixos."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e5-c010",
+          "heading": "5.1.9.2. Hams permesos"
+        },
+        {
+          "chunkId": "e5-c011",
+          "heading": "5.1.9.4. Prohibicions de pescar per raó del lloc"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e5-l04-q1",
+        "e5-l04-q2",
+        "e5-l04-q4",
+        "e5-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e5-l05",
+      "unitId": "e5",
+      "order": 4,
+      "title": "Classificació de les zones de pesca",
+      "minutes": 4,
+      "cards": [
+        "**Les aigües continentals es classifiquen, a efectes**\n\nLes aigües continentals es classifiquen, a efectes de gestió, en **aigües de salmònids** (subdividides en alta i baixa muntanya) i **aigües de ciprínids**. Aquesta classificació consta al Pla d'ordenació de la pesca.\n**Zones de pesca lliure sense mort:** l'únic requeriment és estar en possessió de la **llicència** pertinent; cal retornar immediatament tots els exemplars a l'aigua. **Zones de pesca controlada:** cal **llicència + permís**; s'hi pot practicar pesca amb o sense mort.\n**Zones de pesca controlada intensiva:** cursos o masses d'aigua dins les zones controlades, habilitats per suportar una **alta pressió de pesca**, on es poden fer repoblacions periòdiques. Cada zona controlada té una matrícula que indica la conca i la modalitat (amb mort / sense mort)."
+      ],
+      "keyPoints": [
+        "Les aigües es classifiquen en salmònids (alta i baixa muntanya) i ciprínids.",
+        "Zones de pesca lliure sense mort: cal només la llicència.",
+        "Zones de pesca controlada: cal llicència + permís; poden ser amb o sense mort.",
+        "Zones de pesca controlada intensiva: habilitades per alta pressió de pesca i repoblacions."
+      ],
+      "examTraps": [
+        "No confondre zona lliure sense mort (només llicència) amb controlada (llicència + permís).",
+        "Les zones intensives se subdivideixen dins les controlades."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e5-c016",
+          "heading": "5.1.15.3. Pesca a Era Val d’Aran"
+        },
+        {
+          "chunkId": "e5-c017",
+          "heading": "5.2.2.2. Zones de pesca lliure sense mort"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e5-l05-q1",
+        "e5-l05-q2",
+        "e5-l05-q4",
+        "e5-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e5-l06",
+      "unitId": "e5",
+      "order": 5,
+      "title": "Espècies piscícoles i períodes hàbils",
+      "minutes": 4,
+      "cards": [
+        "**Les espècies de peixos i crustacis es**\n\nLes espècies de peixos i crustacis es classifiquen en **protegides**, **pescables** i **introduïdes**. La classificació consta al Pla d'ordenació de la pesca i es revisa pel procediment que es determini per reglament.\nLes **espècies protegides** no poden ésser objecte de pesca, captura ni aprofitament; si accidentalment se'n captura una, s'ha de **retornar immediatament** a l'aigua. Tots els exemplars pescats d'**espècies introduïdes** han d'ésser **eliminats**.\nEls **períodes hàbils** es fixen a la **Resolució anual de pesca** (per exemple, la Resolució ACC/483/2023 per a la temporada 2023), amb previsions singulars per a cada espècie i zona (salmònids d'alta/baixa muntanya, zones intensives, etc.)."
+      ],
+      "keyPoints": [
+        "Les espècies es classifiquen en protegides, pescables i introduïdes.",
+        "Les espècies protegides no poden ésser objecte de pesca; si es captura accidentalment, es retorna.",
+        "Els exemplars d'espècies introduïdes s'han d'eliminar.",
+        "Els períodes hàbils es fixen a la Resolució anual de pesca (per exemple, ACC/483/2023)."
+      ],
+      "examTraps": [
+        "No confondre espècies pescables (es poden capturar) amb introduïdes (s'han d'eliminar).",
+        "Les dates dels períodes hàbils canvien cada temporada."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e5-c008",
+          "heading": "5.1.7.1. Classificació de les espècies de peixos i de crustacis a efectes de la pesca"
+        },
+        {
+          "chunkId": "e5-c020",
+          "heading": "5.3.1.3. Espècies exòtiques invasores"
+        },
+        {
+          "chunkId": "e5-c021",
+          "heading": "5.3.2.1. Períodes hàbils per a la temporada 2022"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Resolució anual de pesca (ACC/483/2023 i successives)",
+          "issue": "anual",
+          "note": "Les espècies i períodes hàbils canvien cada temporada; cal consultar la Resolució vigent.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e5-l06-q1",
+        "e5-l06-q2",
+        "e5-l06-q4",
+        "e5-l06-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e5-l07",
+      "unitId": "e5",
+      "order": 6,
+      "title": "Infraccions i sancions de pesca",
+      "minutes": 4,
+      "cards": [
+        "**Les infraccions en matèria de pesca en**\n\nLes infraccions en matèria de pesca en aigües continentals es classifiquen en **lleus, greus i molt greus**, segons la seva gravetat i el risc o dany produït a les poblacions aqüícoles i al medi.\nSón infraccions greus o molt greus les conductes més perjudicials, com l'ús de mitjans prohibits (substàncies explosives o verinoses), la captura d'espècies protegides o el incompliment de les prohibicions establertes a la Llei i a la Resolució anual de pesca.\nLes **infraccions lleus** inclouen incompliments de menor impacte (formals o de tramitació). Les **sancions** es graduen segons la gravetat i poden incloure multes, la retirada o suspensió de la llicència o el permís i la confiscació de les armes o arts."
+      ],
+      "keyPoints": [
+        "Les infraccions de pesca es classifiquen en lleus, greus i molt greus.",
+        "Són infraccions greus/molt greus les conductes més perjudicials (protecció de les espècies, ús de mitjans prohibits).",
+        "Les infraccions lleus inclouen incompliments formals o de menor impacte.",
+        "Les sancions poden incloure multes, retirada de llicència i confiscació."
+      ],
+      "examTraps": [
+        "No confondre infraccions lleus (formals) amb greus/molt greus (prohibicions substancials).",
+        "Les sancions es graduen segons la gravetat."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e5-c023",
+          "heading": "5.5.1. Infraccions lleus"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei 22/2009 (infraccions i sancions de pesca)",
+          "issue": "modificada",
+          "note": "Cal contrastar la tipificació i les sancions vigents.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e5-l07-q1",
+        "e5-l07-q2",
+        "e5-l07-q4",
+        "e5-l07-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e5-l01-q1",
+      "lessonId": "e5-l01",
+      "stem": "Qui té la competència exclusiva en pesca fluvial?",
+      "options": [
+        "A) L'Estat",
+        "B) La Generalitat (art. 119 EAC)",
+        "C) Els municipis",
+        "D) La Unió Europea"
+      ],
+      "correct": 1,
+      "explanation": "L'article 119 EAC atribueix a la Generalitat la competència exclusiva en matèria de pesca fluvial.",
+      "sourceChunkId": "e5-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l01-q2",
+      "lessonId": "e5-l01",
+      "stem": "Quina llei ordena la pesca en aigües continentals a Catalunya?",
+      "options": [
+        "A) La Llei 22/2009, del 23 de desembre",
+        "B) La Llei 39/2015",
+        "C) La Llei 1/1970 de caça",
+        "D) El Decret 266/2007"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 22/2009, del 23 de desembre, d'ordenació sostenible de la pesca en aigües continentals és la norma vigent.",
+      "sourceChunkId": "e5-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l01-q4",
+      "lessonId": "e5-l01",
+      "stem": "Què fa les funcions del Pla d'ordenació a manca d'aprovació?",
+      "options": [
+        "A) La Resolució anual de vedes de pesca",
+        "B) El Codi penal",
+        "C) L'Estatut",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "A manca d'aprovació del Pla d'ordenació, en fa les funcions la Resolució anual de vedes de pesca.",
+      "sourceChunkId": "e5-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l01-q3",
+      "lessonId": "e5-l01",
+      "stem": "Què inclou la competència de pesca fluvial?",
+      "options": [
+        "A) Planificació, regulació, delimitació d'espais i vigilància",
+        "B) Només el cobrament de taxes",
+        "C) Només la caça",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Inclou la planificació i regulació dels recursos, la delimitació d'espais protegits, el règim d'intervenció i la vigilància dels aprofitaments.",
+      "sourceChunkId": "e5-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l02-q1",
+      "lessonId": "e5-l02",
+      "stem": "Què són les aigües continentals?",
+      "options": [
+        "A) Només els rius",
+        "B) Rius, rierols, estanys, basses, llacs, canals i embassaments dins Catalunya",
+        "C) Només el mar",
+        "D) Les aigües salades"
+      ],
+      "correct": 1,
+      "explanation": "Són aigües continentals tots els rius, rierols, estanys, basses, llacs, canals, embassaments i altres aigües dins els límits de Catalunya.",
+      "sourceChunkId": "e5-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l02-q2",
+      "lessonId": "e5-l02",
+      "stem": "Quina és la diferència entre espècie autòctona i al·lòctona?",
+      "options": [
+        "A) Cap",
+        "B) L'autòctona és dins la seva àrea natural; l'al·lòctona, fora",
+        "C) L'al·lòctona és protegida",
+        "D) L'autòctona és introduïda"
+      ],
+      "correct": 1,
+      "explanation": "L'espècie autòctona és la present dins la seva àrea de distribució natural; l'al·lòctona o introduïda és la present fora d'aquesta àrea.",
+      "sourceChunkId": "e5-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l02-q4",
+      "lessonId": "e5-l02",
+      "stem": "Què és la pesca sense mort?",
+      "options": [
+        "A) La que retorna immediatament els exemplars a l'aigua",
+        "B) La comercial",
+        "C) La competició",
+        "D) La recerca"
+      ],
+      "correct": 0,
+      "explanation": "La pesca sense mort és la que retorna tots els exemplars capturats a les aigües de procedència immediatament i de la manera menys lesiva possible.",
+      "sourceChunkId": "e5-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l02-q3",
+      "lessonId": "e5-l02",
+      "stem": "Quina modalitat té finalitat de lleure?",
+      "options": [
+        "A) La recreativa",
+        "B) La professional",
+        "C) La científica",
+        "D) La esportiva"
+      ],
+      "correct": 0,
+      "explanation": "La pesca recreativa és la que s'exerceix amb finalitats de lleure, ni comercials, ni esportives, ni de recerca ni professionals.",
+      "sourceChunkId": "e5-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l03-q1",
+      "lessonId": "e5-l03",
+      "stem": "Què cal tenir per pescar (dret a pescar)?",
+      "options": [
+        "A) La llicència de pesca recreativa",
+        "B) Només el DNI",
+        "C) Un permís d'armes",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El dret a pescar correspon a qui tingui la llicència de pesca recreativa i compleixi els requisits.",
+      "sourceChunkId": "e5-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l03-q2",
+      "lessonId": "e5-l03",
+      "stem": "Què cal, a més de la llicència, per pescar en zona de pesca controlada?",
+      "options": [
+        "A) Un permís de pesca personal i intransferible",
+        "B) Res",
+        "C) Un permís d'armes",
+        "D) Una autorització judicial"
+      ],
+      "correct": 0,
+      "explanation": "Per pescar en zones de pesca controlada cal, a més de la llicència, el permís de pesca pertinent, personal i intransferible.",
+      "sourceChunkId": "e5-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l03-q4",
+      "lessonId": "e5-l03",
+      "stem": "Què cal per pescar en aigües privades?",
+      "options": [
+        "A) Només la llicència",
+        "B) L'autorització de la persona titular de les aigües",
+        "C) Res",
+        "D) Un permís d'armes"
+      ],
+      "correct": 1,
+      "explanation": "En aigües de titularitat privada cal, a més de la llicència, l'autorització de la persona titular de les aigües.",
+      "sourceChunkId": "e5-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l03-q3",
+      "lessonId": "e5-l03",
+      "stem": "Què significa que el permís és a risc i ventura?",
+      "options": [
+        "A) Que es garanteix la captura",
+        "B) Que un cop expedit no es devol l'import si no se'n fa ús",
+        "C) Que és gratuït",
+        "D) Que és transferible"
+      ],
+      "correct": 1,
+      "explanation": "El permís és a risc i ventura: un cop expedit, si no se n'ha fet ús, no se'n pot demanar la devolució de l'import (llevat de causes de l'Administració).",
+      "sourceChunkId": "e5-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l04-q1",
+      "lessonId": "e5-l04",
+      "stem": "Què es prohibeix en tots els casos per pescar?",
+      "options": [
+        "A) Les substàncies explosives i verinoses",
+        "B) Els hams simples",
+        "C) Les canyes",
+        "D) Els permisos"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeixen en tots els casos les substàncies explosives, verinoses, desoxygenadores, paralitzants o repel·lents.",
+      "sourceChunkId": "e5-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l04-q2",
+      "lessonId": "e5-l04",
+      "stem": "On es prohibeix pescar (entre altres llocs)?",
+      "options": [
+        "A) Als passos o escales de peixos",
+        "B) A les zones de pesca lliure",
+        "C) Als embassaments",
+        "D) A tot Catalunya"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix pescar als passos o escales de peixos i col·locar-hi esquer a menys de 50 metres de l'entrada o sortida.",
+      "sourceChunkId": "e5-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l04-q4",
+      "lessonId": "e5-l04",
+      "stem": "Què és el grumeig?",
+      "options": [
+        "A) Tirar substàncies a l'aigua per atreure peixos",
+        "B) Una modalitat de caça",
+        "C) Un tipus de llicència",
+        "D) Una zona de pesca"
+      ],
+      "correct": 0,
+      "explanation": "El grumeig és l'acció de tirar, dipositar o aportar substàncies a les aigües per atreure'n exemplars de peixos o crustacis.",
+      "sourceChunkId": "e5-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l04-q3",
+      "lessonId": "e5-l04",
+      "stem": "A quina distància mínima d'una presa es prohibeix pescar?",
+      "options": [
+        "A) 50 metres",
+        "B) 120 metres",
+        "C) 200 metres",
+        "D) 500 metres"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix pescar a l'espai comprès entre una presa i la seva zona d'influència, de 50 metres enllà del punt de caiguda de l'aigua.",
+      "sourceChunkId": "e5-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l05-q1",
+      "lessonId": "e5-l05",
+      "stem": "En què es classifiquen les aigües a efectes de gestió?",
+      "options": [
+        "A) En salmònids i ciprínids",
+        "B) En grans i petites",
+        "C) En públiques i privades",
+        "D) En dolces i salades"
+      ],
+      "correct": 0,
+      "explanation": "Les aigües es classifiquen en aigües de salmònids (alta i baixa muntanya) i aigües de ciprínids.",
+      "sourceChunkId": "e5-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l05-q2",
+      "lessonId": "e5-l05",
+      "stem": "Què es requereix per pescar en zona lliure sense mort?",
+      "options": [
+        "A) Només la llicència",
+        "B) Llicència i permís",
+        "C) Permís d'armes",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "L'únic requeriment per pescar en zones de pesca lliure sense mort és estar en possessió de la llicència pertinent.",
+      "sourceChunkId": "e5-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l05-q4",
+      "lessonId": "e5-l05",
+      "stem": "Què caracteritza les zones de pesca controlada intensiva?",
+      "options": [
+        "A) Estan habilitades per alta pressió de pesca i repoblacions",
+        "B) No s'hi pot pescar",
+        "C) Només per a menors",
+        "D) Són marines"
+      ],
+      "correct": 0,
+      "explanation": "Les zones de pesca controlada intensiva estan habilitades per suportar una alta pressió de pesca i s'hi poden fer repoblacions periòdiques.",
+      "sourceChunkId": "e5-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l05-q3",
+      "lessonId": "e5-l05",
+      "stem": "Què cal per pescar en zona de pesca controlada?",
+      "options": [
+        "A) Llicència i permís",
+        "B) Només llicència",
+        "C) Només permís",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "A les zones de pesca controlada cal, a més de la llicència, el permís de pesca pertinent.",
+      "sourceChunkId": "e5-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l06-q1",
+      "lessonId": "e5-l06",
+      "stem": "En què es classifiquen les espècies a efectes de pesca?",
+      "options": [
+        "A) En protegides, pescables i introduïdes",
+        "B) En grans i petites",
+        "C) En autòctones i marines",
+        "D) En comestibles i no"
+      ],
+      "correct": 0,
+      "explanation": "Les espècies es classifiquen en protegides, pescables i introduïdes (art. 5.1.7.1).",
+      "sourceChunkId": "e5-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l06-q2",
+      "lessonId": "e5-l06",
+      "stem": "Què es fa amb una espècie protegida capturada accidentalment?",
+      "options": [
+        "A) Es retorna immediatament a l'aigua",
+        "B) Es ven",
+        "C) Es conserva",
+        "D) Es menja"
+      ],
+      "correct": 0,
+      "explanation": "Les espècies protegides no poden ésser objecte de pesca; si se'n captura una accidentalment, s'ha de retornar immediatament a les aigües de procedència.",
+      "sourceChunkId": "e5-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l06-q4",
+      "lessonId": "e5-l06",
+      "stem": "Què es fa amb els exemplars d'espècies introduïdes?",
+      "options": [
+        "A) S'han d'eliminar",
+        "B) Es retornen",
+        "C) Es venen",
+        "D) Es conserven"
+      ],
+      "correct": 0,
+      "explanation": "Tots els exemplars pescats d'espècies introduïdes han d'ésser eliminats per mitjà del procediment més adequat.",
+      "sourceChunkId": "e5-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l06-q3",
+      "lessonId": "e5-l06",
+      "stem": "On es fixen els períodes hàbils de pesca?",
+      "options": [
+        "A) A la Resolució anual de pesca",
+        "B) Al Codi penal",
+        "C) A l'Estatut",
+        "D) Al Reglament d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Els períodes hàbils es fixen a la Resolució anual de pesca (per exemple, la Resolució ACC/483/2023).",
+      "sourceChunkId": "e5-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l07-q1",
+      "lessonId": "e5-l07",
+      "stem": "Com es classifiquen les infraccions de pesca?",
+      "options": [
+        "A) Només lleus",
+        "B) Lleus, greus i molt greus",
+        "C) Greus i molt greus",
+        "D) Penals només"
+      ],
+      "correct": 1,
+      "explanation": "Les infraccions es classifiquen en lleus, greus i molt greus, segons la gravetat.",
+      "sourceChunkId": "e5-c023",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l07-q2",
+      "lessonId": "e5-l07",
+      "stem": "Quina és una infracció greu o molt greu?",
+      "options": [
+        "A) L'ús de substàncies explosives o verinoses",
+        "B) Arribar tard",
+        "C) Omplir malament un paper",
+        "D) Tenir la llicència"
+      ],
+      "correct": 0,
+      "explanation": "L'ús de mitjans prohibits com substàncies explosives o verinoses és una infracció greu o molt greu.",
+      "sourceChunkId": "e5-c023",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l07-q4",
+      "lessonId": "e5-l07",
+      "stem": "Quines sancions pot comportar una infracció?",
+      "options": [
+        "A) Multes, retirada de llicència i confiscació",
+        "B) Només advertència",
+        "C) Cap",
+        "D) Sempre presó"
+      ],
+      "correct": 0,
+      "explanation": "Les sancions es graduen segons la gravetat i poden incloure multes, retirada o suspensió de la llicència o permís i confiscació.",
+      "sourceChunkId": "e5-c023",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e5-l07-q3",
+      "lessonId": "e5-l07",
+      "stem": "Què caracteritza les infraccions lleus?",
+      "options": [
+        "A) Incompliments de menor impacte o formals",
+        "B) Els danys més greus",
+        "C) Sempre delictes",
+        "D) Cap incompliment"
+      ],
+      "correct": 0,
+      "explanation": "Les infraccions lleus inclouen incompliments de menor impacte, formals o de tramitació.",
+      "sourceChunkId": "e5-c023",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
