@@ -1,10 +1,11 @@
 # P6 · Validació de contingut
 
-Fitxers: e1.json, e2.json, e4.json, g1.json, g2.json, g3.json, g4.json
+Fitxers: e1.json, e2.json, e3.json, e4.json, g1.json, g2.json, g3.json, g4.json
 
 ## Resum per unitat
 - e1: 6 lliçons, 24 preguntes, epígrafs coberts [0,1,2]
 - e2: 6 lliçons, 24 preguntes, epígrafs coberts [0,1,2,3,4,5]
+- e3: 9 lliçons, 36 preguntes, epígrafs coberts [0,1,2,3,4]
 - e4: 10 lliçons, 40 preguntes, epígrafs coberts []
 - g1: 8 lliçons, 34 preguntes, epígrafs coberts [0,1,2,3]
 - g2: 6 lliçons, 25 preguntes, epígrafs coberts [0,1,2,3,4]
@@ -14,7 +15,7 @@ Fitxers: e1.json, e2.json, e4.json, g1.json, g2.json, g3.json, g4.json
 ## Errors (0)
 Cap.
 
-## Avisos (212)
+## Avisos (248)
 - e1.json: e1-l01-q1 encara draft
 - e1.json: e1-l01-q2 encara draft
 - e1.json: e1-l01-q4 encara draft
@@ -63,6 +64,42 @@ Cap.
 - e2.json: e2-l06-q2 encara draft
 - e2.json: e2-l06-q4 encara draft
 - e2.json: e2-l06-q3 encara draft
+- e3.json: e3-l01-q1 encara draft
+- e3.json: e3-l01-q2 encara draft
+- e3.json: e3-l01-q4 encara draft
+- e3.json: e3-l01-q3 encara draft
+- e3.json: e3-l02-q1 encara draft
+- e3.json: e3-l02-q2 encara draft
+- e3.json: e3-l02-q4 encara draft
+- e3.json: e3-l02-q3 encara draft
+- e3.json: e3-l03-q1 encara draft
+- e3.json: e3-l03-q2 encara draft
+- e3.json: e3-l03-q4 encara draft
+- e3.json: e3-l03-q3 encara draft
+- e3.json: e3-l04-q1 encara draft
+- e3.json: e3-l04-q2 encara draft
+- e3.json: e3-l04-q4 encara draft
+- e3.json: e3-l04-q3 encara draft
+- e3.json: e3-l05-q1 encara draft
+- e3.json: e3-l05-q2 encara draft
+- e3.json: e3-l05-q4 encara draft
+- e3.json: e3-l05-q3 encara draft
+- e3.json: e3-l06-q1 encara draft
+- e3.json: e3-l06-q2 encara draft
+- e3.json: e3-l06-q4 encara draft
+- e3.json: e3-l06-q3 encara draft
+- e3.json: e3-l07-q1 encara draft
+- e3.json: e3-l07-q2 encara draft
+- e3.json: e3-l07-q4 encara draft
+- e3.json: e3-l07-q3 encara draft
+- e3.json: e3-l08-q1 encara draft
+- e3.json: e3-l08-q2 encara draft
+- e3.json: e3-l08-q4 encara draft
+- e3.json: e3-l08-q3 encara draft
+- e3.json: e3-l09-q1 encara draft
+- e3.json: e3-l09-q2 encara draft
+- e3.json: e3-l09-q4 encara draft
+- e3.json: e3-l09-q3 encara draft
 - e4.json: e4-l01-q1 encara draft
 - e4.json: e4-l01-q2 encara draft
 - e4.json: e4-l01-q3 encara draft

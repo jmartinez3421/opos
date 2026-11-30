@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:51:38.189Z",
+  "generatedAt": "2026-11-30T08:55:07.944Z",
   "units": [
     {
       "id": "e1",
@@ -17,6 +17,14 @@
       "lessons": 6,
       "questions": 24,
       "sha256": "dc37e5656ee4b308"
+    },
+    {
+      "id": "e3",
+      "title": "Normativa i competències de la caça",
+      "block": "especific",
+      "lessons": 9,
+      "questions": 36,
+      "sha256": "4cfbd1bd59ea5cf4"
     },
     {
       "id": "e4",
@@ -60,8 +68,8 @@
     }
   ],
   "totals": {
-    "units": 7,
-    "lessons": 51,
-    "questions": 212
+    "units": 8,
+    "lessons": 60,
+    "questions": 248
   }
 }

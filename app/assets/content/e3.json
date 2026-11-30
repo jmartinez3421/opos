@@ -1,0 +1,1025 @@
+{
+  "unit": {
+    "id": "e3",
+    "block": "especific",
+    "title": "Normativa i competències de la caça",
+    "officialTopics": [],
+    "lessonIds": [
+      "e3-l01",
+      "e3-l02",
+      "e3-l03",
+      "e3-l04",
+      "e3-l05",
+      "e3-l06",
+      "e3-l07",
+      "e3-l08",
+      "e3-l09"
+    ],
+    "reviewQuestionIds": [
+      "e3-l01-q1",
+      "e3-l02-q1",
+      "e3-l03-q1",
+      "e3-l04-q1",
+      "e3-l05-q1",
+      "e3-l06-q1",
+      "e3-l07-q1",
+      "e3-l08-q1",
+      "e3-l09-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e3-l01",
+      "unitId": "e3",
+      "order": 0,
+      "title": "Normativa i competències de la caça",
+      "minutes": 4,
+      "cards": [
+        "**L'article 119 de l'Estatut estableix que correspon**\n\nL'**article 119 de l'Estatut** estableix que correspon a la **Generalitat la competència exclusiva en matèria de caça**, que inclou la regulació del règim d'intervenció administrativa, la vigilància i els aprofitaments cinegètics. L'exercici de la caça també es veu afectat per l'article 149.1.23 CE (legislació bàsica de medi ambient de l'Estat).\nLa normativa bàsica és la **Llei estatal 1/1970, de 4 d'abril, de caça**, i el seu Reglament de 1971. Defineix la caça com a activitat esportiva i/o de lleure i té per funció la protecció, conservació i foment de la riquesa cinegètica i el seu aprofitament ordenat.",
+        "**Catalunya va assumir les competències el 1980**\n\nCatalunya va assumir les competències el 1980, però **encara no ha aprovat la seva pròpia llei de caça**; regula parcialment aspectos mitjançant la **Resolució anual de vedes**, que es promulga cada temporada i fixa les espècies objecte d'aprofitament i els períodes hàbils.\nEl **Cos d'Agents Rurals** té com a funcions la vigilància, control, inspecció i col·laboració en la gestió de les zones de caça, el control de les repoblacions, la prevenció del furtivisme i l'ús de verins, i la vigilància de l'activitat cinegètica i del transport i comerç dels exemplars."
+      ],
+      "keyPoints": [
+        "La caça és competència exclusiva de la Generalitat (art. 119 EAC).",
+        "La base estatal és la Llei estatal 1/1970 de caça i el seu Reglament.",
+        "La Resolució anual de vedes fixa espècies i períodes hàbils cada temporada.",
+        "El Cos d'Agents Rurals vigila, controla i inspecciona l'activitat cinegètica."
+      ],
+      "examTraps": [
+        "No dir que Catalunya té llei pròpia de caça: la base continua essent la Llei estatal 1/1970.",
+        "La competència exclusiva és de la Generalitat (art. 119 EAC), però la legislació bàsica de medi ambient és de l'Estat."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c001",
+          "heading": "3.1. L’activitat cinegètica a Catalunya: normativa i regulació d’aplicació a Catalunya"
+        },
+        {
+          "chunkId": "e3-c003",
+          "heading": "3.1.2. Normativa i regulació d’aplicació a Catalunya"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei estatal 1/1970 de caça (i Reglament 1971)",
+          "issue": "modificada",
+          "note": "Norma estatal bàsica; cal contrastar la vigència i les modificacions.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e3-l01-q1",
+        "e3-l01-q2",
+        "e3-l01-q4",
+        "e3-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l02",
+      "unitId": "e3",
+      "order": 1,
+      "title": "Definicions de caça",
+      "minutes": 4,
+      "cards": [
+        "**Acció de caçar: és l'exercida per l'ésser**\n\n**Acció de caçar:** és l'exercida per l'ésser humà mitjançant l'ús d'arts, armes o mitjans apropiats per buscar, atraure o perseguir peces de caça amb l'objectiu de matar-les, capturar-les o facilitar la seva captura per un tercer.\n**Persona caçadora:** el dret a caçar correspon a tota persona **major de catorze anys** que estigui en possessió de la llicència de caça i compleixi els altres requisits. Per caçar amb armes de foc o accionades per aire o gas comprimit cal haver complert **18 anys** o anar acompanyat d'una persona caçadora major d'edat (a menys de **120 metres**).",
+        "**Peça de caça: són els animals definits**\n\n**Peça de caça:** són els animals definits com a tals; la Generalitat estableix les espècies que poden ser objecte de caça, sense afectar les incloses a la Llista d'espècies silvestres en règim de protecció especial. **Vedes:** el departament fixa a la Resolució anual de vedes les limitacions i èpoques hàbils."
+      ],
+      "keyPoints": [
+        "Caçar és buscar, atraure o perseguir peces amb arts, armes o mitjans per matar-les o capturar-les.",
+        "El dret a caçar correspon a qui tingui 14 anys o més i llicència de caça.",
+        "Per caçar amb armes de foc cal tenir 18 anys o anar acompanyat d'un caçador major.",
+        "La Resolució anual de vedes fixa les èpoques hàbils i les mesures protectores."
+      ],
+      "examTraps": [
+        "No confondre l'edat mínima per caçar (14 anys) amb l'edat per usar armes de foc (18 anys o acompanyat).",
+        "La distància màxima de vigilància del menor és de 120 metres."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c004",
+          "heading": "3.1.3. Definicions"
+        },
+        {
+          "chunkId": "e3-c005",
+          "heading": "3.1.3. Definicions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e3-l02-q1",
+        "e3-l02-q2",
+        "e3-l02-q4",
+        "e3-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l03",
+      "unitId": "e3",
+      "order": 2,
+      "title": "Gossos, limitacions i arts prohibits",
+      "minutes": 4,
+      "cards": [
+        "**Els gossos utilitzats per a la caça**\n\nEls gossos utilitzats per a la caça han d'estar sota control. Es considera que vaguen fora de control quan s'allunyen de la persona que els vigila més de **50 metres** en zones obertes sense vegetació o més de **15 metres** en zones amb vegetació que els pugui ocultar; la persona és responsable d'una infracció de caçar sense llicència.\n**Limitacions i prohibicions en benefici de la caça:** és prohibit caçar en època de veda (llevat de règim especial), caçar de nit (fora del període d'una hora abans de la sortida del sol a una hora després de la posta), caçar en dies de fortuna, en dies de neu que cobreixi el terra, i caçar en línia de ressaga.",
+        "**Arts prohibits: es prohibeix la venda**\n\n**Arts prohibits:** es prohibeix la venda i utilització de xarxes japoneses (només científiques amb autorització), paranys de cep i de ballesta, i l'ús de balins, armes d'aire comprimit i calibre 22 a la caça. Es prohibeix la munició de plom en zones humides, Xarxa Natura 2000 i espais protegits."
+      ],
+      "keyPoints": [
+        "Els gossos de caça han d'estar sota control; es consideren fora de control si s'allunyen més de 50 m (zones obertes) o 15 m (vegetació).",
+        "Es prohibeix caçar en època de veda, de nit, en dies de fortuna i en línia de ressaga.",
+        "Es prohibeixen xarxes japoneses, paranys de cep i ballesta, i balins/calibre 22 a la caça.",
+        "Es prohibeix la munició de plom en zones humides i Xarxa Natura 2000."
+      ],
+      "examTraps": [
+        "No confondre les distàncies del gos (50 m zones obertes / 15 m amb vegetació).",
+        "Les xarxes japoneses només es permeten amb finalitat científica i autorització."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c006",
+          "heading": "3.1.4. Dels gossos i de la caça:"
+        },
+        {
+          "chunkId": "e3-c008",
+          "heading": "3.1.5. Limitacions i prohibicions dictades en benefici de la caça"
+        },
+        {
+          "chunkId": "e3-c009",
+          "heading": "3.1.6. Arts prohibits per a la captura d’animals"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e3-l03-q1",
+        "e3-l03-q2",
+        "e3-l03-q4",
+        "e3-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l04",
+      "unitId": "e3",
+      "order": 3,
+      "title": "Llicències i seguretat a les caceres",
+      "minutes": 4,
+      "cards": [
+        "**No es concedeix llicència de caça als**\n\n**No es concedeix llicència de caça** als menors de catorze anys, als menors no emancipats sense autorització, als inhabilitats per sentència ferma i als qui no superin les proves d'aptitud. Les llicències són nul·les si es caça amb armes que requereixin autorització especial sense tenir-la o sense l'assegurança obligatòria.\n**Tipus de llicències:** tipus **A** (caça amb armes de foc i assimilables, d'1, 3 o 5 anys), tipus **B** (altres procediments), tipus **C** (per tenir canilles), tipus **JA/JB** (majors de 65 anys, amb/sense armes de foc) i tipus **AT** (caça amb armes de foc durant 15 dies seguits).",
+        "**Seguretat a les caceres: quan dos grups**\n\n**Seguretat a les caceres:** quan dos grups de caçadors es creuin a menys de **50 metres** és obligatori descarregar les armes. En batudes no es pot disparar fins al senyal convingut ni després d'acabar, i les parades han d'estar protegides o a més de 250 metres. Cal dur roba d'alta visibilitat."
+      ],
+      "keyPoints": [
+        "No es concedeix llicència als menors de 14 anys ni als inhabilitats per sentència.",
+        "Tipus de llicències: A (armes de foc), B (altres mètodes), C (canilles), JA/JB (majors de 65), AT (15 dies).",
+        "Cal assegurança obligatòria de responsabilitat civil per caçar.",
+        "En batudes cal roba d'alta visibilitat i respectar les distàncies de seguretat."
+      ],
+      "examTraps": [
+        "No confondre la llicència tipus A (armes de foc) amb la tipus B (altres mètodes).",
+        "La llicència AT és per 15 dies seguits."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c011",
+          "heading": "No es concedeix llicència de caça:"
+        },
+        {
+          "chunkId": "e3-c012",
+          "heading": "3.1.11. Seguretat a les caceres"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e3-l04-q1",
+        "e3-l04-q2",
+        "e3-l04-q4",
+        "e3-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l05",
+      "unitId": "e3",
+      "order": 4,
+      "title": "Protecció de la fauna, autoritzacions i emergència",
+      "minutes": 4,
+      "cards": [
+        "**La Resolució anual de vedes pot contenir**\n\nLa **Resolució anual de vedes** pot contenir mesures especials de protecció de la fauna salvatge, que canvien cada temporada. Per exemple, es prohibeix la caça de la becada a l'aguait i la caça en zones de nidificació de l'àliga cuabarrada en el període delimitat.\n**Autoritzacions excepcionals:** quan una espècie cinegètica es produeixi o pugui produir-se en abundància perillosa o nociva per a les persones, l'agricultura, la ramaderia o la caça, els serveis territorials poden autoritzar excepcionalment la captura d'aquestes espècies. Les autoritzacions han d'especificar l'espècie, les causes, el període, els llocs i els mètodes.",
+        "**Emergència cinegètica: es declara per sobreabundància quan**\n\n**Emergència cinegètica:** es declara per sobreabundància quan es superen els llindars (per exemple, abundàncies mitjanes hivernals superiors a **8 porcs/km²** o **50 conills/km²**) i es produeixen danys reiterats a l'agricultura o la ramaderia. La declaració es fa per resolució i es publica al DOGC."
+      ],
+      "keyPoints": [
+        "La Resolució anual de vedes fixa mesures de protecció de la fauna salvatge.",
+        "Es prohibeix caçar la becada a l'aguait i caçar en zones de nidificació de l'àliga cuabarrada.",
+        "Les autoritzacions excepcionals permeten capturar espècies que causin danys.",
+        "L'emergència cinegètica es declara per sobreabundància (senglar >8/km², conill >50/km²)."
+      ],
+      "examTraps": [
+        "No confondre les autoritzacions excepcionals (danys) amb l'emergència cinegètica (sobreabundància declarada).",
+        "Les mesures de protecció canvien cada temporada."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c015",
+          "heading": "3.1.13. Mesures especials de protecció de la fauna salvatge:"
+        },
+        {
+          "chunkId": "e3-c019",
+          "heading": "3.1.15. Autoritzacions excepcionals"
+        },
+        {
+          "chunkId": "e3-c022",
+          "heading": "3.1.15.1. Emergència cinegètica"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e3-l05-q1",
+        "e3-l05-q2",
+        "e3-l05-q4",
+        "e3-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l06",
+      "unitId": "e3",
+      "order": 5,
+      "title": "Modalitats de caça",
+      "minutes": 4,
+      "cards": [
+        "**Caça major: l'acostament és caça dinàmica, generalment**\n\n**Caça major:** l'**acostament** és caça dinàmica, generalment individual, que consisteix a anar a la crida i cerca d'un exemplar; l'**aguait** és caça estàtica, individual, mimetitzada en un lloc de pas; la **batuda** és caça col·lectiva, la més practicada i tradicional a Catalunya per al senglar.\n**Caça menor:** al pas o aguait (estàtica, aus migradores), al salt (dinàmica, amb gossos), en mà (col·lectiva, en formació de C), falconeria (alt o baix vol), a dent (podencs), llebrers (no practicada a Catalunya) i fura i sendera.\nLa **perdiu amb reclam** és una modalitat **no autoritzada a Catalunya**. La falconeria, la caça a dent i amb llebrers requereixen llicència de caixa tipus **B** (altres mètodes). Les competicions de gossos requereixen autorització dels serveis territorials."
+      ],
+      "keyPoints": [
+        "Modalitats de caça major: acostament, aguait i batuda.",
+        "La batuda és la modalitat més practicada a Catalunya per al senglar.",
+        "Modalitats de caça menor: al pas/aguait, al salt, en mà, falconeria, a dent, llebrers, fura i sendera.",
+        "La perdiu amb reclam no està autoritzada a Catalunya."
+      ],
+      "examTraps": [
+        "No confondre l'acostament (dinàmica, individual) amb l'aguait (estàtica, individual).",
+        "La falconeria, a dent i llebrers requereixen llicència tipus B."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c024",
+          "heading": "3.1.16. Autoritzacions de competicions de caça"
+        },
+        {
+          "chunkId": "e3-c026",
+          "heading": "3.2.3. Modalitats de caça menor"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e3-l06-q1",
+        "e3-l06-q2",
+        "e3-l06-q4",
+        "e3-l06-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l07",
+      "unitId": "e3",
+      "order": 6,
+      "title": "Classificació dels terrenys cinegètics",
+      "minutes": 4,
+      "cards": [
+        "**Els terrenys, a efectes cinegètics, poden ser**\n\nEls terrenys, a efectes cinegètics, poden ser d'**aprofitament comú** o estar sotmesos a **règim especial**. Són d'aprofitament comú els que no estan sotmesos a règim especial, amb independència del caràcter privat o públic de la propietat; s'hi pot caçar sense més limitacions que les generals.\nSón de **règim cinegètic especial**: els parcs nacionals, els **refugis de caça** (assimilats als refugis de fauna salvatge), les **reserves nacionals de caça**, les **zones de seguretat**, les **àrees privades i locals de caça**, els **tancats** i els adscrits a **caça controlada**.\nAls **refugis de caça i de fauna salvatge** hi és permanentment prohibit l'exercici de la caça, llevat d'autoritzacions per raons biològiques, tècniques o científiques. Les **àrees privades de caça** tenen superfícies mínimes de 250 ha (caça menor) o 500 ha (caça major), que es dupliquen si són de diverses persones titulars."
+      ],
+      "keyPoints": [
+        "Els terrenys poden ser d'aprofitament comú o sotmesos a règim especial.",
+        "Són d'aprofitament comú els no sotmesos a règim especial; s'hi pot caçar sense més limitacions que les generals.",
+        "Són de règim especial: refugis, reserves, zones de seguretat, àrees privades i locals de caça, tancats i caça controlada.",
+        "Als refugis de caça hi és permanentment prohibit caçar."
+      ],
+      "examTraps": [
+        "No confondre terrenys d'aprofitament comú (sense règim especial) amb terrenys de règim especial.",
+        "Les àrees privades de caça tenen superfícies mínimes (250 ha caça menor, 500 ha caça major)."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c028",
+          "heading": "3.3. Classificació dels terrenys cinegètics"
+        },
+        {
+          "chunkId": "e3-c029",
+          "heading": "3.3. Classificació dels terrenys cinegètics"
+        },
+        {
+          "chunkId": "e3-c032",
+          "heading": "Infografia del Cos d’Agents Rurals."
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e3-l07-q1",
+        "e3-l07-q2",
+        "e3-l07-q4",
+        "e3-l07-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l08",
+      "unitId": "e3",
+      "order": 7,
+      "title": "Espècies cinegètiques i períodes hàbils",
+      "minutes": 4,
+      "cards": [
+        "**Les espècies que poden ser objecte d'aprofitament**\n\nLes espècies que poden ser objecte d'aprofitament cinegètic a Catalunya són les que figuren a l'**annex 1 de la Resolució anual de vedes**, que es publica cada temporada (per exemple, la Resolució ACC/929/2023 per a la temporada 2023-2024).\nEls **períodes hàbils** es determinen anualment. A la temporada 2023-2024, la caça menor en general va del **segon diumenge d'octubre** al **primer diumenge de febrer**, ambdós inclosos, amb previsions singulars per a determinades espècies.\nLa **mitja veda** només es pot practicar en terrenys cinegètics de règim especial que ho tinguin aprovat al seu PTGC. Els dies hàbils per a la caça menor en terrenys d'aprofitament comú es limiten als diumenges i festius no locals."
+      ],
+      "keyPoints": [
+        "Les espècies objecte de caça figuren a l'annex 1 de la Resolució anual de vedes.",
+        "Els períodes hàbils es fixen anualment (Resolució ACC/929/2023 per a 2023-2024).",
+        "La caça menor general va del segon diumenge d'octubre al primer diumenge de febrer.",
+        "La mitja veda només es practica en terrenys de règim especial que ho tinguin aprovat al PTGC."
+      ],
+      "examTraps": [
+        "No memoritzar dates com si fossin fixes: els períodes hàbils canvien cada temporada.",
+        "La mitja veda no es practica a qualsevol terreny, només en règim especial amb PTGC."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c033",
+          "heading": "3.3.3. Terrenys tancats"
+        },
+        {
+          "chunkId": "e3-c039",
+          "heading": "3.4.2.7. Autoritzacions i precintes de caça major"
+        },
+        {
+          "chunkId": "e3-c040",
+          "heading": "3.4.2.7. Autoritzacions i precintes de caça major"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Resolució anual de vedes (ACC/929/2023 i successives)",
+          "issue": "anual",
+          "note": "Les espècies i períodes hàbils canvien cada temporada; cal consultar la Resolució vigent.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e3-l08-q1",
+        "e3-l08-q2",
+        "e3-l08-q4",
+        "e3-l08-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e3-l09",
+      "unitId": "e3",
+      "order": 8,
+      "title": "Infraccions i sancions",
+      "minutes": 4,
+      "cards": [
+        "**Les infraccions en matèria de caça es**\n\nLes infraccions en matèria de caça es classifiquen en **molt greus, greus, menys greus i lleus**. Els delictes i faltes tipificats a la Llei estatal 1/1970 que no són al Codi penal van passar a ser **infraccions administratives molt greus**.\nSón **infraccions molt greus**, entre d'altres: emprar esquers enverinats, caçar de nit amb armes de foc auxiliant-se amb focus d'un vehicle, caçar sense permís en terrenys de règim especial quan el valor cinegètic excedeixi 15 €, i caçar amb la llicència retirada.\nSón **infraccions greus**, entre d'altres: caçar en un refugi de caça sense autorització, incomplir les condicions d'establiment d'una àrea de caça, aprofitament abusiu i desordenat, i caçar en règim especial sense permís. Les **sancions** inclouen multes, suspensió o retirada de llicència i confiscació."
+      ],
+      "keyPoints": [
+        "Les infraccions de caça es classifiquen en molt greus, greus, menys greus i lleus.",
+        "Són molt greus: emprar esquers enverinats, caçar de nit amb focus, caçar sense permís en règim especial.",
+        "Són greus: caçar en refugi sense autorització, incomplir condicions d'àrees de caça.",
+        "Les sancions inclouen multes, suspensió de llicència i confiscació."
+      ],
+      "examTraps": [
+        "No confondre infraccions molt greus (esquers, caça nocturna) amb greus (refugis, condicions d'acotats).",
+        "Els delictes i faltes de la Llei 1/1970 van passar a ser infraccions administratives molt greus."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "e3-c042",
+          "heading": "3.5. Infraccions"
+        },
+        {
+          "chunkId": "e3-c043",
+          "heading": "3.5.1.2. Infraccions greus"
+        },
+        {
+          "chunkId": "e3-c048",
+          "heading": "3.5.2. Sancions"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Llei estatal 1/1970 de caça (infraccions i sancions)",
+          "issue": "modificada",
+          "note": "Cal contrastar la tipificació i les sancions vigents.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e3-l09-q1",
+        "e3-l09-q2",
+        "e3-l09-q4",
+        "e3-l09-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e3-l01-q1",
+      "lessonId": "e3-l01",
+      "stem": "Qui té la competència exclusiva en matèria de caça?",
+      "options": [
+        "A) L'Estat",
+        "B) La Generalitat (art. 119 EAC)",
+        "C) Els municipis",
+        "D) La Unió Europea"
+      ],
+      "correct": 1,
+      "explanation": "L'article 119 EAC estableix que correspon a la Generalitat la competència exclusiva en matèria de caça.",
+      "sourceChunkId": "e3-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l01-q2",
+      "lessonId": "e3-l01",
+      "stem": "Quina és la norma bàsica estatal de caça?",
+      "options": [
+        "A) La Llei estatal 1/1970, de 4 d'abril",
+        "B) La Llei 39/2015",
+        "C) La Llei 42/2007",
+        "D) El Decret 266/2007"
+      ],
+      "correct": 0,
+      "explanation": "La base de la regulació continua essent la Llei estatal 1/1970, de 4 d'abril, de caça, i el seu Reglament.",
+      "sourceChunkId": "e3-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l01-q4",
+      "lessonId": "e3-l01",
+      "stem": "Què fixa la Resolució anual de vedes?",
+      "options": [
+        "A) Les espècies objecte d'aprofitament i els períodes hàbils",
+        "B) Els pressupostos",
+        "C) Les sancions penals",
+        "D) La estructura del Cos"
+      ],
+      "correct": 0,
+      "explanation": "La Resolució anual de vedes fixa les espècies objecte d'aprofitament cinegètic i els períodes hàbils de caça per a cada temporada.",
+      "sourceChunkId": "e3-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l01-q3",
+      "lessonId": "e3-l01",
+      "stem": "Quina és una funció del Cos d'Agents Rurals en matèria de caça?",
+      "options": [
+        "A) La vigilància, control i inspecció de l'activitat cinegètica",
+        "B) Aprovar la llei de caça",
+        "C) Cobrar les multes",
+        "D) Jutjar els caçadors"
+      ],
+      "correct": 0,
+      "explanation": "El Cos d'Agents Rurals té funcions de vigilància, control, inspecció i col·laboració en la gestió de l'activitat cinegètica.",
+      "sourceChunkId": "e3-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l02-q1",
+      "lessonId": "e3-l02",
+      "stem": "A quina edat es pot tenir el dret a caçar?",
+      "options": [
+        "A) Als 14 anys o més, amb llicència",
+        "B) Als 18 anys",
+        "C) Als 21 anys",
+        "D) A qualsevol edat"
+      ],
+      "correct": 0,
+      "explanation": "El dret a caçar correspon a tota persona major de catorze anys que estigui en possessió de la llicència de caça.",
+      "sourceChunkId": "e3-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l02-q2",
+      "lessonId": "e3-l02",
+      "stem": "Què cal per caçar amb armes de foc sent menor de 18 anys?",
+      "options": [
+        "A) Anar acompanyat d'un caçador major d'edat a menys de 120 metres",
+        "B) Tenir un permís especial",
+        "C) No es pot",
+        "D) Tenir 16 anys"
+      ],
+      "correct": 0,
+      "explanation": "Per caçar amb armes de foc cal haver complert 18 anys o anar acompanyat d'una altra persona caçadora major d'edat, a una distància no superior a 120 metres.",
+      "sourceChunkId": "e3-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l02-q4",
+      "lessonId": "e3-l02",
+      "stem": "Qui fixa les èpoques hàbils i les vedes?",
+      "options": [
+        "A) La Resolució anual de vedes del departament competent",
+        "B) El Codi penal",
+        "C) Els ajuntaments",
+        "D) La Unió Europea"
+      ],
+      "correct": 0,
+      "explanation": "El departament competent fixa a la Resolució anual de vedes les limitacions i èpoques hàbils de caça.",
+      "sourceChunkId": "e3-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l02-q3",
+      "lessonId": "e3-l02",
+      "stem": "Quina és la distància màxima a què ha d'estar el caçador major que vigila un menor?",
+      "options": [
+        "A) 50 metres",
+        "B) 120 metres",
+        "C) 200 metres",
+        "D) 500 metres"
+      ],
+      "correct": 1,
+      "explanation": "La distància entre el menor i el caçador major que el vigila no ha de ser més gran de 120 metres.",
+      "sourceChunkId": "e3-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l03-q1",
+      "lessonId": "e3-l03",
+      "stem": "A quina distància es considera que un gos està fora de control en zones obertes?",
+      "options": [
+        "A) 50 metres",
+        "B) 15 metres",
+        "C) 120 metres",
+        "D) 200 metres"
+      ],
+      "correct": 0,
+      "explanation": "En zones obertes sense vegetació, es considera que el gos vaguen fora de control si s'allunya més de 50 metres (15 metres en zones amb vegetació).",
+      "sourceChunkId": "e3-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l03-q2",
+      "lessonId": "e3-l03",
+      "stem": "Què es prohibeix en benefici de la caça?",
+      "options": [
+        "A) Caçar en època de veda i de nit",
+        "B) Caçar amb gossos",
+        "C) Caçar en règim especial",
+        "D) Tenir llicència"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix caçar en època de veda (llevat de règim especial), de nit, en dies de fortuna i en línia de ressaga.",
+      "sourceChunkId": "e3-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l03-q4",
+      "lessonId": "e3-l03",
+      "stem": "Quin art està prohibit per a la captura d'animals?",
+      "options": [
+        "A) Les xarxes japoneses (llevat de ús científic autoritzat)",
+        "B) Els gossos",
+        "C) Les escopetes",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix la venda i utilització de xarxes japoneses, que només es poden utilitzar amb finalitats científiques i autorització especial.",
+      "sourceChunkId": "e3-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l03-q3",
+      "lessonId": "e3-l03",
+      "stem": "Què passa amb la munició de plom en zones humides?",
+      "options": [
+        "A) És obligatòria",
+        "B) Està prohibida",
+        "C) És opcional",
+        "D) Només per a caça major"
+      ],
+      "correct": 1,
+      "explanation": "Es prohibeix la tinença i ús de munició que contingui plom durant la caça i el tir esportiu en zones humides, Xarxa Natura 2000 i espais naturals protegits.",
+      "sourceChunkId": "e3-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l04-q1",
+      "lessonId": "e3-l04",
+      "stem": "A qui no es concedeix llicència de caça?",
+      "options": [
+        "A) Als menors de 14 anys",
+        "B) Als majors de 65 anys",
+        "C) Als caçadors amb experiència",
+        "D) A ningú"
+      ],
+      "correct": 0,
+      "explanation": "No es concedeix llicència als menors de catorze anys, als menors no emancipats sense autorització, als inhabilitats i als qui no superin les proves.",
+      "sourceChunkId": "e3-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l04-q2",
+      "lessonId": "e3-l04",
+      "stem": "Quin tipus de llicència correspon a la caça amb armes de foc?",
+      "options": [
+        "A) Tipus A",
+        "B) Tipus B",
+        "C) Tipus C",
+        "D) Tipus AT"
+      ],
+      "correct": 0,
+      "explanation": "La llicència tipus A és per a la caça amb armes de foc i assimilables (d'1, 3 o 5 anys).",
+      "sourceChunkId": "e3-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l04-q4",
+      "lessonId": "e3-l04",
+      "stem": "Què és obligatori quan dos grups es creuen a menys de 50 metres?",
+      "options": [
+        "A) Disparar",
+        "B) Descarregar les armes",
+        "C) Canviar de lloc",
+        "D) Res"
+      ],
+      "correct": 1,
+      "explanation": "Quan grups de caçadors que cacin en sentit contrari es trobin a menys de 50 metres, és obligatori descarregar les armes.",
+      "sourceChunkId": "e3-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l04-q3",
+      "lessonId": "e3-l04",
+      "stem": "Què cal tenir per caçar, a més de la llicència?",
+      "options": [
+        "A) L'assegurança obligatòria de responsabilitat civil",
+        "B) Un permís de l'Ajuntament sempre",
+        "C) Res més",
+        "D) Una autorització judicial"
+      ],
+      "correct": 0,
+      "explanation": "La llicència és nul·la si es caça sense l'assegurança obligatòria de responsabilitat civil de la persona caçadora.",
+      "sourceChunkId": "e3-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l05-q1",
+      "lessonId": "e3-l05",
+      "stem": "Què estableix la Resolució anual de vedes en matèria de fauna?",
+      "options": [
+        "A) Mesures especials de protecció que canvien cada temporada",
+        "B) Les sancions penals",
+        "C) Els pressupostos",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La Resolució anual de vedes pot contenir mesures especials de protecció de la fauna salvatge, que poden canviar a cada temporada.",
+      "sourceChunkId": "e3-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l05-q2",
+      "lessonId": "e3-l05",
+      "stem": "Quan es pot autoritzar excepcionalment la captura d'una espècie?",
+      "options": [
+        "A) Quan sigui perillosa o nociva per a les persones, l'agricultura o la caça",
+        "B) Sempre",
+        "C) Mai",
+        "D) Només per a caça major"
+      ],
+      "correct": 0,
+      "explanation": "Les autoritzacions excepcionals permeten capturar espècies quan es produeix una abundància perillosa o nociva per a les persones, l'agricultura, la ramaderia, els terrenys forestals, les espècies protegides o la caça.",
+      "sourceChunkId": "e3-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l05-q4",
+      "lessonId": "e3-l05",
+      "stem": "Quin és un llindar d'emergència cinegètica per al senglar?",
+      "options": [
+        "A) Superiors a 8 porcs/km²",
+        "B) Superiors a 50 conills/km²",
+        "C) Superiors a 100",
+        "D) Cap llindar"
+      ],
+      "correct": 0,
+      "explanation": "Es declara emergència cinegètica, entre altres, quan les abundàncies mitjanes hivernals superen els 8 porcs/km² (senglar) o els 50 conills/km² (conill) i hi hagi danys reiterats.",
+      "sourceChunkId": "e3-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l05-q3",
+      "lessonId": "e3-l05",
+      "stem": "Qui autoritza les captures excepcionals?",
+      "options": [
+        "A) Els serveis territorials del departament competent",
+        "B) El jutge",
+        "C) L'Ajuntament",
+        "D) La Unió Europea"
+      ],
+      "correct": 0,
+      "explanation": "Les persones titulars de la direcció dels serveis territorials del departament competent en matèria d'activitats cinegètiques poden autoritzar excepcionalment les captures.",
+      "sourceChunkId": "e3-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l06-q1",
+      "lessonId": "e3-l06",
+      "stem": "Quina és la modalitat més practicada a Catalunya per caçar el senglar?",
+      "options": [
+        "A) La batuda",
+        "B) L'aguait",
+        "C) La falconeria",
+        "D) Els llebrers"
+      ],
+      "correct": 0,
+      "explanation": "La batuda és la modalitat més practicada i tradicional a Catalunya per a la cacera del porc senglar.",
+      "sourceChunkId": "e3-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l06-q2",
+      "lessonId": "e3-l06",
+      "stem": "Què és l'acostament?",
+      "options": [
+        "A) Caça estàtica individual",
+        "B) Caça dinàmica, generalment individual, a la crida i cerca d'un exemplar",
+        "C) Caça col·lectiva",
+        "D) Caça amb falcó"
+      ],
+      "correct": 1,
+      "explanation": "L'acostament és caça dinàmica, generalment individual, que consisteix a anar a la crida i cerca d'un determinat exemplar.",
+      "sourceChunkId": "e3-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l06-q4",
+      "lessonId": "e3-l06",
+      "stem": "Quina modalitat NO està autoritzada a Catalunya?",
+      "options": [
+        "A) La batuda",
+        "B) La perdiu amb reclam",
+        "C) L'aguait",
+        "D) El salt"
+      ],
+      "correct": 1,
+      "explanation": "La perdiu amb reclam és una modalitat no autoritzada a Catalunya.",
+      "sourceChunkId": "e3-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l06-q3",
+      "lessonId": "e3-l06",
+      "stem": "Quina llicència cal per a la falconeria?",
+      "options": [
+        "A) Tipus A",
+        "B) Tipus B",
+        "C) Tipus C",
+        "D) Tipus D"
+      ],
+      "correct": 1,
+      "explanation": "La persona que caça amb falconeria ha de disposar de llicència de caça de tipus B (altres mètodes).",
+      "sourceChunkId": "e3-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l07-q1",
+      "lessonId": "e3-l07",
+      "stem": "Com es classifiquen els terrenys a efectes cinegètics?",
+      "options": [
+        "A) En urbans i rurals",
+        "B) En aprofitament comú i règim especial",
+        "C) En públics i privats",
+        "D) En grans i petits"
+      ],
+      "correct": 1,
+      "explanation": "Els terrenys poden ser d'aprofitament comú o estar sotmesos a règim cinegètic especial (article vuitè de la Llei de caça).",
+      "sourceChunkId": "e3-c028",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l07-q2",
+      "lessonId": "e3-l07",
+      "stem": "Què és un terreny d'aprofitament comú?",
+      "options": [
+        "A) El no sotmès a règim especial",
+        "B) Un refugi de caça",
+        "C) Una zona de seguretat",
+        "D) Un parc nacional"
+      ],
+      "correct": 0,
+      "explanation": "Són terrenys d'aprofitament comú els que no estan sotmesos a règim cinegètic especial; la condició és independent de la propietat.",
+      "sourceChunkId": "e3-c028",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l07-q4",
+      "lessonId": "e3-l07",
+      "stem": "Què passa als refugis de caça?",
+      "options": [
+        "A) Es pot caçar lliurement",
+        "B) Hi és permanentment prohibit caçar, llevat d'autorització per raons biològiques o científiques",
+        "C) Només s'hi caça de nit",
+        "D) No existeixen"
+      ],
+      "correct": 1,
+      "explanation": "A tota classe de refugis de caça i de fauna salvatge hi és permanentment prohibit l'exercici de la caça, amb excepcions autoritzades per raons biològiques, tècniques o científiques.",
+      "sourceChunkId": "e3-c028",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l07-q3",
+      "lessonId": "e3-l07",
+      "stem": "Quina és la superfície mínima d'una àrea privada de caça per a caça menor (un titular)?",
+      "options": [
+        "A) 250 ha",
+        "B) 500 ha",
+        "C) 100 ha",
+        "D) 25 ha"
+      ],
+      "correct": 0,
+      "explanation": "Les superfícies mínimes són de 250 ha per a caça menor i 500 ha per a caça major (un titular); es dupliquen si són de diversos titulars.",
+      "sourceChunkId": "e3-c028",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l08-q1",
+      "lessonId": "e3-l08",
+      "stem": "On figuren les espècies objecte de caça?",
+      "options": [
+        "A) A l'annex 1 de la Resolució anual de vedes",
+        "B) Al Codi penal",
+        "C) A l'Estatut",
+        "D) Al Reglament d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Les espècies que poden ser objecte d'aprofitament cinegètic són les que figuren a l'annex 1 de la Resolució anual de vedes.",
+      "sourceChunkId": "e3-c033",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l08-q2",
+      "lessonId": "e3-l08",
+      "stem": "Qui fixa els períodes hàbils de caça?",
+      "options": [
+        "A) La Resolució anual de vedes",
+        "B) El Codi civil",
+        "C) Els ajuntaments",
+        "D) La Guàrdia Civil"
+      ],
+      "correct": 0,
+      "explanation": "Els períodes hàbils es determinen anualment a la Resolució anual de vedes de caça.",
+      "sourceChunkId": "e3-c033",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l08-q4",
+      "lessonId": "e3-l08",
+      "stem": "On es pot practicar la mitja veda?",
+      "options": [
+        "A) A qualsevol terreny",
+        "B) Només en terrenys de règim especial que ho tinguin aprovat al PTGC",
+        "C) Només als refugis",
+        "D) En cap terreny"
+      ],
+      "correct": 1,
+      "explanation": "La caça en mitja veda només es pot practicar en terrenys cinegètics de règim especial que ho tinguin aprovat en el seu PTGC.",
+      "sourceChunkId": "e3-c033",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l08-q3",
+      "lessonId": "e3-l08",
+      "stem": "Quan és, en general, el període hàbil de caça menor (2023-2024)?",
+      "options": [
+        "A) Del segon diumenge d'octubre al primer diumenge de febrer",
+        "B) Tot l'any",
+        "C) Només a l'estiu",
+        "D) De gener a març"
+      ],
+      "correct": 0,
+      "explanation": "A la temporada 2023-2024, la caça menor en general va del segon diumenge d'octubre al primer diumenge de febrer, ambdós inclosos.",
+      "sourceChunkId": "e3-c033",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l09-q1",
+      "lessonId": "e3-l09",
+      "stem": "Com es classifiquen les infraccions de caça?",
+      "options": [
+        "A) Només greus i lleus",
+        "B) Molt greus, greus, menys greus i lleus",
+        "C) Greus i molt greus",
+        "D) Lleus només"
+      ],
+      "correct": 1,
+      "explanation": "Les infraccions es classifiquen en molt greus, greus, menys greus i lleus.",
+      "sourceChunkId": "e3-c042",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l09-q2",
+      "lessonId": "e3-l09",
+      "stem": "Quina és una infracció molt greu?",
+      "options": [
+        "A) Emprar esquers enverinats",
+        "B) Omplir malament un carnet",
+        "C) Arribar tard a la cacera",
+        "D) Tenir la llicència al dia"
+      ],
+      "correct": 0,
+      "explanation": "Emprar esquers enverinats sense autorització és una infracció molt greu (art. 3.5.1.1).",
+      "sourceChunkId": "e3-c042",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l09-q4",
+      "lessonId": "e3-l09",
+      "stem": "Quina és una infracció greu?",
+      "options": [
+        "A) Caçar en un refugi de caça sense autorització",
+        "B) Omplir malament un carnet",
+        "C) Arribar tard",
+        "D) Tenir gos"
+      ],
+      "correct": 0,
+      "explanation": "Caçar en un refugi de caça sense tenir l'autorització del departament és una infracció greu (art. 3.5.1.2).",
+      "sourceChunkId": "e3-c042",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e3-l09-q3",
+      "lessonId": "e3-l09",
+      "stem": "Quines sancions pot comportar una infracció?",
+      "options": [
+        "A) Multes, suspensió o retirada de llicència i confiscació",
+        "B) Només una advertència",
+        "C) Cap sanció",
+        "D) Presó sempre"
+      ],
+      "correct": 0,
+      "explanation": "Les sancions inclouen multes, suspensió o retirada de la llicència i confiscació de les armes i peces, segons la gravetat.",
+      "sourceChunkId": "e3-c042",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
