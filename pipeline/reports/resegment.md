@@ -1,7 +1,7 @@
 # Informe de re-segmentació de targetes
 
-- Classes revisades: 80
-- Targetes abans: 287 · després: 130
+- Classes revisades: 84
+- Targetes abans: 299 · després: 134
 - Classes amb casos sospitosos: 0
 
 ## Casos sospitosos

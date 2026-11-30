@@ -1,0 +1,448 @@
+{
+  "unit": {
+    "id": "e8",
+    "block": "especific",
+    "title": "Marc normatiu i definicions",
+    "officialTopics": [],
+    "lessonIds": [
+      "e8-l01",
+      "e8-l02",
+      "e8-l03",
+      "e8-l04"
+    ],
+    "reviewQuestionIds": [
+      "e8-l01-q1",
+      "e8-l02-q1",
+      "e8-l03-q1",
+      "e8-l04-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e8-l01",
+      "unitId": "e8",
+      "order": 0,
+      "title": "Marc normatiu i definicions",
+      "minutes": 4,
+      "cards": [
+        "**Les espècies exòtiques invasores (EEI) són una**\n\nLes **espècies exòtiques invasores (EEI)** són una de les principals causes de pèrdua de biodiversitat. Es distribueixen **fora del seu hàbitat natural**, arriben de la mà de l'home (voluntària o involuntària), s'estableixen i causen efectes negatius (ecològics, econòmics i socials o de salut).\n**Espècie exòtica o al·lòctona:** la introduïda fora de la seva àrea de distribució natural. **Espècie exòtica invasora:** l'exòtica que s'introdueix o estableix en un ecosistema i és un agent de canvi i amenaça per a la diversitat biològica nativa.\nLes dues normatives específiques són l'estatal (**Reial decret 630/2013**, que regula el Catàleg espanyol d'espècies exòtiques invasores, depenent de la Llei 42/2007) i la comunitària (**Reglament UE 1143/2014**, sobre prevenció i gestió de la introducció i propagació d'EEI)."
+      ],
+      "keyPoints": [
+        "Les espècies exòtiques invasores (EEI) són una de les principals causes de pèrdua de biodiversitat.",
+        "EEI: espècies fora del seu hàbitat natural, introduïdes per l'home, que causen efectes negatius.",
+        "Normativa: RD 630/2013 (Catàleg espanyol) i Reglament UE 1143/2014.",
+        "Efectes negatius: ecològics, econòmics i socials/salut."
+      ],
+      "examTraps": [
+        "No confondre espècie exòtica (fora de l'àrea natural) amb exòtica invasora (que causa efectes negatius).",
+        "El RD 630/2013 depèn de la Llei 42/2007; el Reglament 1143/2014 és europeu."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e8-c001",
+          "heading": "8.1. Espècies exòtiques invasores de flora i fauna: Catàleg espanyol d’espècies invasores"
+        },
+        {
+          "chunkId": "e8-c002",
+          "heading": "8.1.2. Definicions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e8-l01-q1",
+        "e8-l01-q2",
+        "e8-l01-q4",
+        "e8-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e8-l02",
+      "unitId": "e8",
+      "order": 1,
+      "title": "Catàleg espanyol i procediments",
+      "minutes": 4,
+      "cards": [
+        "**El Catàleg espanyol d'espècies exòtiques invasores (Reial**\n\nEl **Catàleg espanyol d'espècies exòtiques invasores** (Reial decret 630/2013) recull les espècies exòtiques invasores prohibits. Inclou espècies de flora i fauna (mamífers, rèptils, amfibis, peixos, plantes, etc.).\nLa **inclusió o exclusió** d'una espècie al Catàleg l'ha de fer el **ministeri competent** en matèria de biodiversitat, a iniciativa de les comunitats autònomes, del mateix ministeri o de **qualsevol persona o organització**, amb una sol·licitud motivada i informació tècnica o científica.\nLa resolució es notifica en un termini màxim de **sis mesos** (silenci desestimatori). Les **comunitats autònomes** poden establir catàlegs propis d'espècies exòtiques invasores i determinar prohibicions i actuacions suplementàries."
+      ],
+      "keyPoints": [
+        "El Catàleg espanyol (RD 630/2013) inclou les EEI prohibits.",
+        "La inclusió/exclusió la fa el ministeri competent, a iniciativa de les CCAA o de qualsevol persona.",
+        "El termini de resolució és de 6 mesos (silenci desestimatori).",
+        "Les CCAA poden establir catàlegs propis i prohibicions suplementàries."
+      ],
+      "examTraps": [
+        "No confondre el Catàleg espanyol (estatal) amb els catàlegs autonòmics.",
+        "Qualsevol persona pot sol·licitar la inclusió/exclusió, motivadament."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e8-c003",
+          "heading": "8.1.4. Procediments d’inclusió o exclusió d’espècies"
+        },
+        {
+          "chunkId": "e8-c005",
+          "heading": "8.1.6. Relació d’espècies exòtiques invasores"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e8-l02-q1",
+        "e8-l02-q2",
+        "e8-l02-q4",
+        "e8-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e8-l03",
+      "unitId": "e8",
+      "order": 2,
+      "title": "Xarxa d'alerta i EXOCAT/EXOAQUA",
+      "minutes": 3,
+      "cards": [
+        "**La xarxa d'alerta per a la vigilància**\n\nLa **xarxa d'alerta** per a la vigilància d'espècies exòtiques invasores té una **oficina de coordinació** i **punts focals** que han de crear xarxes d'alerta precoç, informar de la presència de nous focus i informar de la resposta precoç (erradicació i control).\nL'**EXOCAT**, desenvolupat pel CREAF i la direcció general competent, és el **Sistema d'Informació d'Espècies Exòtiques de Catalunya**: conté informació descriptiva, mapes de distribució i documentació tècnica.\nL'**EXOAQUA** (SI-ExoAqua), de l'Agència Catalana de l'Aigua, recull les espècies exòtiques dels **ecosistemes aquàtics** de Catalunya, en coordinació amb l'EXOCAT."
+      ],
+      "keyPoints": [
+        "La xarxa d'alerta té una oficina de coordinació i punts focals per detectar precoçment les EEI.",
+        "Els punts focals informen de nous focus i de la resposta (erradicació i control).",
+        "EXOCAT és la base de dades d'espècies exòtiques de Catalunya (CREAF i Generalitat).",
+        "EXOAQUA recull les espècies exòtiques dels ecosistemes aquàtics (ACA)."
+      ],
+      "examTraps": [
+        "No confondre EXOCAT (general) amb EXOAQUA (aquàtic).",
+        "La xarxa d'alerta és per a detecció precoç i resposta ràpida."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e8-c004",
+          "heading": "8.1.5. Xarxa d’alerta per a la vigilància d’espècies exòtiques invasores"
+        },
+        {
+          "chunkId": "e8-c007",
+          "heading": "8.1.7. EXOCAT i EXOAQUA"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e8-l03-q1",
+        "e8-l03-q2",
+        "e8-l03-q4",
+        "e8-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e8-l04",
+      "unitId": "e8",
+      "order": 3,
+      "title": "Prohibicions i autoritzacions",
+      "minutes": 4,
+      "cards": [
+        "**Es prohibeix la introducció, tinença, transport**\n\nEs prohibeix la **introducció, tinença, transport i comerç** d'espècies exòtiques invasores catalogades. Les EEI objecte d'aprofitament piscícola o cinegètic es poden capturar en el marc de campanyes de control, i en cas de captura (inclosa l'accidental) s'han de **sacrificar en el moment**, sense retornar-les al medi.\nEs prohibeix la **repoblació i l'alliberament** d'espècies exòtiques invasores (per exemple, la guatlla japonesa i el faisà, amb excepcions). Les espècies com la carpa, la truita irisada, la perca americana, el salvelí, el silur i la sandra han de sacrificar-se en capturar-se.\nLa **tinença excepcional** d'EEI adquirides abans de la seva incorporació al Catàleg es pot declarar sota condicions (identificació amb microxip, esterilització, no comercialitzar-les ni reproduir-les). Els propietaris han d'informar de l'alliberament accidental."
+      ],
+      "keyPoints": [
+        "Es prohibeix la introducció, tinença, transport i comerç d'EEI catalogades.",
+        "Les EEI objecte de caça o pesca es poden capturar i s'han de sacrificar en el moment.",
+        "Es prohibeix la repoblació i alliberament d'espècies exòtiques invasores.",
+        "La tinença excepcional d'EEI adquirides abans de la catalogació requereix declaració i condicions."
+      ],
+      "examTraps": [
+        "No confondre les EEI catalogades (prohibides) amb les espècies cinegètiques permeses.",
+        "Les EEI capturades accidentalment també s'han de sacrificar, no retornar al medi."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e8-c008",
+          "heading": "8.2.3. Caça i pesca d’espècies invasores"
+        },
+        {
+          "chunkId": "e8-c009",
+          "heading": "8.2.3.2. Pel que fa a la pesca:"
+        },
+        {
+          "chunkId": "e8-c010",
+          "heading": "8.2.3.2. Pel que fa a la pesca:"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e8-l04-q1",
+        "e8-l04-q2",
+        "e8-l04-q4",
+        "e8-l04-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e8-l01-q1",
+      "lessonId": "e8-l01",
+      "stem": "Què és una espècie exòtica invasora?",
+      "options": [
+        "A) Una espècie exòtica que causa efectes negatius en l'ecosistema",
+        "B) Una espècie autòctona",
+        "C) Una espècie en perill",
+        "D) Una espècie domèstica"
+      ],
+      "correct": 0,
+      "explanation": "És una espècie exòtica que s'introdueix o estableix en un ecosistema i és un agent de canvi i amenaça per a la diversitat biològica nativa.",
+      "sourceChunkId": "e8-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l01-q2",
+      "lessonId": "e8-l01",
+      "stem": "Quina és la normativa estatal del Catàleg espanyol d'EEI?",
+      "options": [
+        "A) El Reial decret 630/2013",
+        "B) La Llei 39/2015",
+        "C) El Decret 266/2007",
+        "D) La Llei 1/1970"
+      ],
+      "correct": 0,
+      "explanation": "El Reial decret 630/2013, de 2 d'agost, regula el Catàleg espanyol d'espècies exòtiques invasores.",
+      "sourceChunkId": "e8-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l01-q4",
+      "lessonId": "e8-l01",
+      "stem": "Quins efectes negatius poden causar les EEI?",
+      "options": [
+        "A) Ecològics, econòmics i socials/salut",
+        "B) Només econòmics",
+        "C) Cap",
+        "D) Només estètics"
+      ],
+      "correct": 0,
+      "explanation": "Els efectes negatius s'agrupen en ecològics, econòmics i socials-efectes sobre la salut humana.",
+      "sourceChunkId": "e8-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l01-q3",
+      "lessonId": "e8-l01",
+      "stem": "Quin reglament europeu regula les EEI?",
+      "options": [
+        "A) El Reglament UE 1143/2014",
+        "B) La Directiva 2009/147/CE",
+        "C) El Conveni de Berna",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "El Reglament (UE) 1143/2014 regula la prevenció i gestió de la introducció i propagació d'espècies exòtiques invasores.",
+      "sourceChunkId": "e8-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l02-q1",
+      "lessonId": "e8-l02",
+      "stem": "Qui inclou o exclou una espècie del Catàleg espanyol?",
+      "options": [
+        "A) El ministeri competent en biodiversitat",
+        "B) Els ajuntaments",
+        "C) La Unió Europea",
+        "D) Els particulars"
+      ],
+      "correct": 0,
+      "explanation": "La inclusió o exclusió l'ha de fer el ministeri competent en matèria de biodiversitat, a iniciativa de les CCAA, del ministeri o de qualsevol persona.",
+      "sourceChunkId": "e8-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l02-q2",
+      "lessonId": "e8-l02",
+      "stem": "Quin és el termini de resolució de la sol·licitud?",
+      "options": [
+        "A) Sis mesos (silenci desestimatori)",
+        "B) Un mes",
+        "C) Un any",
+        "D) No hi ha termini"
+      ],
+      "correct": 0,
+      "explanation": "La decisió es notifica en un termini màxim de sis mesos; si no es notifica, s'entén desestimada.",
+      "sourceChunkId": "e8-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l02-q4",
+      "lessonId": "e8-l02",
+      "stem": "Què poden fer les comunitats autònomes?",
+      "options": [
+        "A) Establir catàlegs propis i prohibicions suplementàries",
+        "B) Reduir el Catàleg espanyol",
+        "C) Res",
+        "D) Eliminar el Catàleg"
+      ],
+      "correct": 0,
+      "explanation": "Les comunitats autònomes poden establir catàlegs d'espècies exòtiques invasores i determinar prohibicions i actuacions suplementàries.",
+      "sourceChunkId": "e8-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l02-q3",
+      "lessonId": "e8-l02",
+      "stem": "Qui pot sol·licitar la inclusió o exclusió d'una espècie?",
+      "options": [
+        "A) Qualsevol persona o organització, motivadament",
+        "B) Només el ministeri",
+        "C) Només les CCAA",
+        "D) Ningú"
+      ],
+      "correct": 0,
+      "explanation": "Qualsevol persona o organització pot sol·licitar a la direcció general competent la iniciació del procediment, amb una sol·licitud motivada i informació tècnica.",
+      "sourceChunkId": "e8-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l03-q1",
+      "lessonId": "e8-l03",
+      "stem": "Què és la xarxa d'alerta?",
+      "options": [
+        "A) Un sistema de detecció precoç i resposta ràpida a les EEI",
+        "B) Un catàleg",
+        "C) Una llicència",
+        "D) Un registre civil"
+      ],
+      "correct": 0,
+      "explanation": "La xarxa d'alerta, amb oficina de coordinació i punts focals, serveix per a la detecció precoç i la resposta ràpida (erradicació i control) de les EEI.",
+      "sourceChunkId": "e8-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l03-q2",
+      "lessonId": "e8-l03",
+      "stem": "Què és l'EXOCAT?",
+      "options": [
+        "A) La base de dades d'espècies exòtiques de Catalunya",
+        "B) Un permís d'armes",
+        "C) Una llei",
+        "D) Un centre de cria"
+      ],
+      "correct": 0,
+      "explanation": "L'EXOCAT és el Sistema d'Informació d'Espècies Exòtiques de Catalunya, desenvolupat pel CREAF i la direcció general competent.",
+      "sourceChunkId": "e8-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l03-q4",
+      "lessonId": "e8-l03",
+      "stem": "Què recull l'EXOAQUA?",
+      "options": [
+        "A) Les espècies exòtiques dels ecosistemes aquàtics",
+        "B) Les aus",
+        "C) Els mamífers terrestres",
+        "D) La flora urbana"
+      ],
+      "correct": 0,
+      "explanation": "L'EXOAQUA (de l'Agència Catalana de l'Aigua) recull les espècies exòtiques lligades al medi aquàtic de Catalunya.",
+      "sourceChunkId": "e8-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l03-q3",
+      "lessonId": "e8-l03",
+      "stem": "Qui desenvolupa l'EXOCAT?",
+      "options": [
+        "A) El CREAF i la direcció general competent",
+        "B) La Unió Europea",
+        "C) Els ajuntaments",
+        "D) El ministeri de Defensa"
+      ],
+      "correct": 0,
+      "explanation": "L'EXOCAT ha estat desenvolupat pel Centre de Recerca Ecològica i Aplicacions Forestals (CREAF) i la direcció general competent en biodiversitat de la Generalitat.",
+      "sourceChunkId": "e8-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l04-q1",
+      "lessonId": "e8-l04",
+      "stem": "Què es prohibeix respecte a les EEI catalogades?",
+      "options": [
+        "A) Introducció, tinença, transport i comerç",
+        "B) Només la venda",
+        "C) Res",
+        "D) La captura controlada"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix la introducció, tinença, transport i comerç d'espècies exòtiques invasores catalogades.",
+      "sourceChunkId": "e8-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l04-q2",
+      "lessonId": "e8-l04",
+      "stem": "Què es fa amb una EEI capturada (inclosa accidentalment)?",
+      "options": [
+        "A) Sacrificar-la en el moment",
+        "B) Retornar-la al medi",
+        "C) Tenir-la en un sac",
+        "D) Vendre-la"
+      ],
+      "correct": 0,
+      "explanation": "Les EEI capturades, fins i tot accidentalment, han de sacrificar-se en el moment de la captura i no poden retornar-se al medi natural.",
+      "sourceChunkId": "e8-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l04-q4",
+      "lessonId": "e8-l04",
+      "stem": "Què es prohibeix amb les espècies exòtiques invasores?",
+      "options": [
+        "A) La repoblació i l'alliberament",
+        "B) La captura controlada",
+        "C) El sacrifici",
+        "D) La declaració de tinença"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix la repoblació i l'alliberament d'espècies exòtiques invasores (amb excepcions molt concretes).",
+      "sourceChunkId": "e8-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e8-l04-q3",
+      "lessonId": "e8-l04",
+      "stem": "Què cal per a la tinença excepcional d'una EEI adquirida abans de la catalogació?",
+      "options": [
+        "A) Declaració i condicions (identificació, esterilització, no comercialitzar)",
+        "B) Res",
+        "C) Una llicència de caça",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "La tinença excepcional es pot declarar sota condicions: identificació amb microxip, esterilització i compromís de no comercialitzar, reproduir ni cedir els exemplars.",
+      "sourceChunkId": "e8-c008",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
