@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T09:22:44.631Z",
+  "generatedAt": "2026-11-30T09:26:32.577Z",
   "units": [
     {
       "id": "e1",
@@ -57,6 +57,14 @@
       "lessons": 5,
       "questions": 20,
       "sha256": "dc78812f7c5b3be1"
+    },
+    {
+      "id": "e16",
+      "title": "Patrimoni cultural: normativa i competències",
+      "block": "especific",
+      "lessons": 6,
+      "questions": 24,
+      "sha256": "46ff22ecd65edbd7"
     },
     {
       "id": "e2",
@@ -156,8 +164,8 @@
     }
   ],
   "totals": {
-    "units": 19,
-    "lessons": 122,
-    "questions": 496
+    "units": 20,
+    "lessons": 128,
+    "questions": 520
   }
 }
