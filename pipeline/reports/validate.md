@@ -1,16 +1,18 @@
 # P6 · Validació de contingut
 
-Fitxers: e4.json, g1.json, g3.json
+Fitxers: e4.json, g1.json, g2.json, g3.json, g4.json
 
 ## Resum per unitat
 - e4: 10 lliçons, 40 preguntes, epígrafs coberts []
 - g1: 8 lliçons, 34 preguntes, epígrafs coberts [0,1,2,3]
+- g2: 6 lliçons, 25 preguntes, epígrafs coberts [0,1,2,3,4]
 - g3: 8 lliçons, 37 preguntes, epígrafs coberts []
+- g4: 7 lliçons, 28 preguntes, epígrafs coberts [0,1,2,3,4,5,6,7]
 
 ## Errors (0)
 Cap.
 
-## Avisos (111)
+## Avisos (164)
 - e4.json: e4-l01-q1 encara draft
 - e4.json: e4-l01-q2 encara draft
 - e4.json: e4-l01-q3 encara draft
@@ -85,6 +87,31 @@ Cap.
 - g1.json: g1-l08-q3 encara draft
 - g1.json: g1-l08-q4 encara draft
 - g1.json: g1-l08-q5 encara draft
+- g2.json: g2-l01-q1 encara draft
+- g2.json: g2-l01-q2 encara draft
+- g2.json: g2-l01-q3 encara draft
+- g2.json: g2-l01-q4 encara draft
+- g2.json: g2-l02-q1 encara draft
+- g2.json: g2-l02-q2 encara draft
+- g2.json: g2-l02-q3 encara draft
+- g2.json: g2-l02-q4 encara draft
+- g2.json: g2-l03-q1 encara draft
+- g2.json: g2-l03-q2 encara draft
+- g2.json: g2-l03-q3 encara draft
+- g2.json: g2-l03-q4 encara draft
+- g2.json: g2-l04-q1 encara draft
+- g2.json: g2-l04-q2 encara draft
+- g2.json: g2-l04-q3 encara draft
+- g2.json: g2-l04-q4 encara draft
+- g2.json: g2-l05-q1 encara draft
+- g2.json: g2-l05-q2 encara draft
+- g2.json: g2-l05-q3 encara draft
+- g2.json: g2-l05-q4 encara draft
+- g2.json: g2-l06-q1 encara draft
+- g2.json: g2-l06-q2 encara draft
+- g2.json: g2-l06-q3 encara draft
+- g2.json: g2-l06-q4 encara draft
+- g2.json: g2-l06-q5 encara draft
 - g3.json: g3-l01-q1 encara draft
 - g3.json: g3-l01-q2 encara draft
 - g3.json: g3-l01-q3 encara draft
@@ -122,3 +149,31 @@ Cap.
 - g3.json: g3-l08-q2 encara draft
 - g3.json: g3-l08-q3 encara draft
 - g3.json: g3-l08-q4 encara draft
+- g4.json: g4-l01-q1 encara draft
+- g4.json: g4-l01-q2 encara draft
+- g4.json: g4-l01-q4 encara draft
+- g4.json: g4-l01-q3 encara draft
+- g4.json: g4-l02-q1 encara draft
+- g4.json: g4-l02-q2 encara draft
+- g4.json: g4-l02-q3 encara draft
+- g4.json: g4-l02-q4 encara draft
+- g4.json: g4-l03-q1 encara draft
+- g4.json: g4-l03-q2 encara draft
+- g4.json: g4-l03-q4 encara draft
+- g4.json: g4-l03-q3 encara draft
+- g4.json: g4-l04-q1 encara draft
+- g4.json: g4-l04-q2 encara draft
+- g4.json: g4-l04-q4 encara draft
+- g4.json: g4-l04-q3 encara draft
+- g4.json: g4-l05-q1 encara draft
+- g4.json: g4-l05-q2 encara draft
+- g4.json: g4-l05-q4 encara draft
+- g4.json: g4-l05-q3 encara draft
+- g4.json: g4-l06-q1 encara draft
+- g4.json: g4-l06-q2 encara draft
+- g4.json: g4-l06-q4 encara draft
+- g4.json: g4-l06-q3 encara draft
+- g4.json: g4-l07-q1 encara draft
+- g4.json: g4-l07-q2 encara draft
+- g4.json: g4-l07-q4 encara draft
+- g4.json: g4-l07-q3 encara draft

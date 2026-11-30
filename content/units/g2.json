@@ -1,0 +1,676 @@
+{
+  "unit": {
+    "id": "g2",
+    "block": "general",
+    "title": "L'organització de l'Administració catalana",
+    "officialTopics": [],
+    "lessonIds": [
+      "g2-l01",
+      "g2-l02",
+      "g2-l03",
+      "g2-l04",
+      "g2-l05",
+      "g2-l06"
+    ],
+    "reviewQuestionIds": [
+      "g2-l01-q1",
+      "g2-l02-q1",
+      "g2-l03-q1",
+      "g2-l04-q1",
+      "g2-l05-q1",
+      "g2-l06-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "g2-l01",
+      "unitId": "g2",
+      "order": 0,
+      "title": "L'organització de l'Administració catalana",
+      "minutes": 4,
+      "cards": [
+        "**L'article 152.1 de la Constitució predetermina l'esquema**\n\nL'**article 152.1 de la Constitució** predetermina l'esquema institucional bàsic de les comunitats autònomes com Catalunya: una **assemblea legislativa** escollida per sufragi universal, un **consell de govern** amb funcions executives i administratives i un **president** escollit per l'assemblea, que dirigeix el consell i té la representació suprema de la comunitat i l'ordinària de l'Estat.\nL'**article 148.1.1** de la Constitució deixa un ampli marge a la capacitat d'**autoorganització** de les comunitats autònomes, que poden assumir competències en l'organització de les seves institucions d'autogovern.\nAvui, la **Generalitat** és el complex institucional que comprèn el **Parlament**, la **Presidència de la Generalitat** i el **Govern**, a més d'altres òrgans de rellevància estatutària: el **Consell de Garanties Estatutàries**, el **Síndic de Greuges**, la **Sindicatura de Comptes** i el **Consell de l'Audiovisual de Catalunya**.",
+        "**L'Estatut inclou dins el sistema institucional de**\n\nL'Estatut inclou dins el sistema institucional de la Generalitat els **ens locals** (municipis, vegueries, comarques), respectant-ne l'**autonomia local**. Preveu la creació del **Consell de Governs Locals** i una organització institucional local amb els consells de vegueries i una organització pròpia de l'Aran."
+      ],
+      "keyPoints": [
+        "L'article 152.1 CE predetermina l'esquema institucional de les comunitats autònomes.",
+        "La Generalitat comprèn el Parlament, la Presidència i el Govern.",
+        "També inclou el Consell de Garanties, el Síndic de Greuges, la Sindicatura de Comptes i el Consell de l'Audiovisual.",
+        "L'Estatut inclou els ens locals dins el sistema institucional, respectant l'autonomia local."
+      ],
+      "examTraps": [
+        "No confondre l'esquema institucional (Parlament, Presidència, Govern) amb els altres òrgans de rellevància estatutària.",
+        "Els ens locals es respecten amb autonomia local, no s'integren com a òrgans superiors."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "g2-c001",
+          "heading": "2.1. Organització de l’Administració catalana"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g2-l01-q1",
+        "g2-l01-q2",
+        "g2-l01-q3",
+        "g2-l01-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g2-l02",
+      "unitId": "g2",
+      "order": 1,
+      "title": "El Parlament i la Presidència de la Generalitat",
+      "minutes": 4,
+      "cards": [
+        "**El Parlament representa el poble de Catalunya**\n\nEl **Parlament** representa el poble de Catalunya i exerceix la **potestat legislativa**, aprova els **pressupostos** de la Generalitat i **controla i impulsa** l'acció del Govern.\nLa **Presidència de la Generalitat** és una de les institucions bàsiques del poder de la Generalitat, té la **més alta representació** de la Generalitat, dirigeix l'acció del Govern i té la **representació ordinària de l'Estat a Catalunya**. El president o presidenta és **escollit pel Parlament d'entre els seus membres i nomenat pel rei** (article 67 EAC).\nCom a representant ordinari de l'Estat a Catalunya, correspon al president **promulgar, en nom del rei**, les lleis, decrets llei i decrets legislatius de Catalunya i ordenar-ne la publicació, així com ordenar la publicació dels nomenaments dels càrrecs institucionals de l'Estat a Catalunya.",
+        "**El president de la Generalitat cessa per**\n\nEl president de la Generalitat **cessa** per renovació del Parlament després d'eleccions, per aprovació d'una **moció de censura** o denegació d'una **qüestió de confiança**, per defunció, dimissió, incapacitat permanent reconeguda pel Parlament o condemna penal ferma que comporti inhabilitació."
+      ],
+      "keyPoints": [
+        "El Parlament representa el poble de Catalunya i exerceix la potestat legislativa (art. 55 EAC).",
+        "Aprova els pressupostos i controla i impulsa l'acció del Govern.",
+        "El president de la Generalitat és escollit pel Parlament i nomenat pel rei (art. 67 EAC).",
+        "El president cessa per renovació, moció de censura, qüestió de confiança, defunció, dimissió o incapacitat."
+      ],
+      "examTraps": [
+        "No confondre qui escull el president (el Parlament) amb qui el nomena (el rei).",
+        "El president té la representació ordinària de l'Estat a Catalunya."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "g2-c001",
+          "heading": "2.2.1. El Parlament de Catalunya"
+        },
+        {
+          "chunkId": "g2-c002",
+          "heading": "2.2.2. La Presidència de la Generalitat de Catalunya"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g2-l02-q1",
+        "g2-l02-q2",
+        "g2-l02-q3",
+        "g2-l02-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g2-l03",
+      "unitId": "g2",
+      "order": 2,
+      "title": "El Consell de Garanties i altres institucions",
+      "minutes": 4,
+      "cards": [
+        "**El Consell de Garanties Estatutàries és un**\n\nEl **Consell de Garanties Estatutàries** és un **òrgan consultiu** que dictamina, sense perjudici del control del Tribunal Constitucional, sobre l'adequació a l'Estatut i a la Constitució de les disposicions de la Generalitat (article 76 EAC): projectes de reforma de l'Estatut, projectes i proposicions de llei, decrets llei i decrets legislatius.\nEl Consell de Garanties ha de dictaminar **abans** de la interposició del recurs d'inconstitucionalitat pel Parlament o el Govern, abans del conflicte de competència i abans del conflicte en defensa de l'autonomia local davant el Tribunal Constitucional.\nEl Consell de Garanties és format per membres nomenats pel president de la Generalitat d'entre **juristes de competència reconeguda**, dues terceres parts a proposta del Parlament i una tercera part a proposta del Govern (article 77 EAC).",
+        "**El Síndic de Greuges té la funció**\n\nEl **Síndic de Greuges** té la funció de **protegir i defensar els drets i les llibertats** que reconeixen la Constitució i l'Estatut i, amb aquesta finalitat, **supervisa l'activitat de l'Administració** de la Generalitat i dels organismes que en depenen. La **Sindicatura de Comptes** i el **Consell de l'Audiovisual de Catalunya** són altres institucions de rellevància estatutària."
+      ],
+      "keyPoints": [
+        "El Consell de Garanties Estatutàries dictamina sobre l'adequació a l'Estatut i la Constitució (art. 76 EAC).",
+        "És un òrgan consultiu, sense perjudici del control del Tribunal Constitucional.",
+        "El Síndic de Greuges protegeix i defensa els drets i llibertats i supervisa l'Administració.",
+        "La Sindicatura de Comptes i el Consell de l'Audiovisual són altres institucions."
+      ],
+      "examTraps": [
+        "No confondre el Consell de Garanties Estatutàries (dictamina sobre normes) amb el Síndic de Greuges (defensa drets).",
+        "El Consell de Garanties dictamina abans del recurs d'inconstitucionalitat."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "g2-c003",
+          "heading": "2.2.4. El Consell de Garanties Estatutàries"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g2-l03-q1",
+        "g2-l03-q2",
+        "g2-l03-q3",
+        "g2-l03-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g2-l04",
+      "unitId": "g2",
+      "order": 3,
+      "title": "La Generalitat: principis generals i òrgans",
+      "minutes": 4,
+      "cards": [
+        "**Els òrgans superiors de l'Administració de la**\n\nEls **òrgans superiors** de l'Administració de la Generalitat són el **president o presidenta**, el **Govern**, el **conseller primer o consellera primera**, el **vicepresident o vicepresidenta** i els **consellers**. Els secretaris generals i els directors generals són **alts càrrecs** de l'Administració (article 5 de la Llei 13/1989).\nEls òrgans administratius es classifiquen en **centrals i territorials o perifèrics** i en **consultius i actius** (article 7 de la Llei 13/1989). Els **òrgans centrals** són aquells la competència dels quals s'estén a **tot el territori de Catalunya** (article 8).\nLa direcció de cada **departament** correspon a un **conseller**, i a cada departament hi ha una **secretaria general** i les direccions generals imprescindibles. La creació, modificació o supressió de secretaries i direccions generals s'acorda per **decret del Govern** (article 11 de la Llei 13/1989).",
+        "**Cada conseller, com a cap del seu**\n\nCada **conseller**, com a cap del seu departament, representa el departament, en dirigeix i organitza els serveis, proposa els avantprojectes de llei, exerceix la potestat reglamentària en el seu àmbit i resol els recursos que no pertoquin a òrgans inferiors (article 12 de la Llei 13/1989)."
+      ],
+      "keyPoints": [
+        "Els òrgans superiors són el president, el Govern, el conseller primer, el vicepresident i els consellers (art. 5 Llei 13/1989).",
+        "Els òrgans es classifiquen en centrals i territorials, i en consultius i actius (art. 7).",
+        "Els òrgans centrals estenen la competència a tot Catalunya (art. 8).",
+        "El conseller és el cap del departament i en té les atribucions (art. 12)."
+      ],
+      "examTraps": [
+        "No confondre els òrgans superiors (president, Govern, consellers) amb els alts càrrecs (secretaris generals, directors generals).",
+        "Els òrgans centrals tenen competència a tot el territori; els territorials, no."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "g2-c004",
+          "heading": "2.3. La Generalitat de Catalunya: principis generals i òrgans"
+        },
+        {
+          "chunkId": "g2-c005",
+          "heading": "2.3. La Generalitat de Catalunya: principis generals i òrgans"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g2-l04-q1",
+        "g2-l04-q2",
+        "g2-l04-q3",
+        "g2-l04-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g2-l05",
+      "unitId": "g2",
+      "order": 4,
+      "title": "Els departaments: estructura i atribucions",
+      "minutes": 4,
+      "cards": [
+        "**El Govern s'organitza en departaments, que integren**\n\nEl Govern s'organitza en **departaments**, que integren l'Administració de la Generalitat, i la direcció superior de cadascun correspon a un **conseller o consellera** (article 23.1 de la Llei 13/2008, de la presidència de la Generalitat i del Govern).\nEl **president o presidenta** determina per **decret** el **nombre, la denominació i l'àmbit de competència** dels departaments en què s'organitza el Govern (article 23.2). L'**estructura orgànica** de cada departament s'estableix per un **decret del Govern** (article 23.4).\nEn tot cas, cada departament té una **secretaria general**. El **Decret 184/2022, de 10 d'octubre**, fixa la denominació i l'àmbit de competència dels departaments vigents en què s'organitza el Govern i l'Administració de la Generalitat.",
+        "**Els departaments tenen àmbits de competència concrets**\n\nEls departaments tenen àmbits de competència concrets (per exemple, Presidència, Economia i Hisenda, Territori, Salut, Cultura, Justícia, etc.), que poden variar amb cada reorganització del Govern; per això la seva denominació i les seves atribucions s'han de contrastar amb el decret vigent."
+      ],
+      "keyPoints": [
+        "El Govern s'organitza en departaments dirigits per un conseller (art. 23.1 Llei 13/2008).",
+        "El president determina per decret el nombre, denominació i àmbit dels departaments (art. 23.2).",
+        "Cada departament té una secretaria general (art. 23.4).",
+        "El Decret 184/2022 fixa la denominació i competències dels departaments vigents."
+      ],
+      "examTraps": [
+        "No confondre qui determina els departaments (el president, per decret) amb qui n'estableix l'estructura orgànica (decret del Govern).",
+        "Els departaments integren l'Administració de la Generalitat."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "g2-c007",
+          "heading": "2.4. Els departaments: estructura i atribucions"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Decret 184/2022, de 10 d'octubre (departaments del Govern)",
+          "issue": "anual",
+          "note": "La denominació i l'àmbit dels departaments canvien amb cada Govern; cal contrastar la vigència.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "g2-l05-q1",
+        "g2-l05-q2",
+        "g2-l05-q3",
+        "g2-l05-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g2-l06",
+      "unitId": "g2",
+      "order": 5,
+      "title": "Municipis, províncies, comarques i vegueries",
+      "minutes": 5,
+      "cards": [
+        "**El municipi és l'ens local bàsic de**\n\nEl **municipi** és l'**ens local bàsic** de l'organització territorial de Catalunya i el mitjà essencial de participació de la comunitat local; es garanteix la seva autonomia (article 86 EAC). El govern i l'administració corresponen a l'**ajuntament**, format per l'**alcalde o alcaldessa i els regidors**, escollits per sufragi universal.\nLa **província** és una entitat local amb personalitat jurídica pròpia, determinada per l'agrupació de municipis; qualsevol alteració dels límits provincials ha de ser aprovada per les Corts mitjançant **llei orgànica** (article 141 CE). El govern i l'administració s'encomanen a **diputacions** o altres corporacions representatives.",
+        "**La comarca és una entitat local de**\n\nLa **comarca** és una **entitat local de caràcter territorial formada per l'agrupació de municipis contigus**, amb personalitat jurídica pròpia i autonomia (article 3 del Decret legislatiu 4/2003). El govern i l'administració corresponen al **consell comarcal** (article 11).\nLes comarques exerceixen sobretot funcions d'**assistència i cooperació als municipis**: assistència tècnica, jurídica i econòmica, cooperació econòmica en obres i serveis, i garantia subsidiària dels serveis municipals obligatoris (article 28 del Decret legislatiu 4/2003).\nLes **vegueries** són circumscripcions territorials pròpies previstes per l'Estatut (article 152.3 CE) i regulades per la **Llei 30/2010, del 3 d'agost, de vegueries**, amb el propòsit de substituir les diputacions provincials."
+      ],
+      "keyPoints": [
+        "El municipi és l'ens local bàsic; el govern i l'administració corresponen a l'ajuntament (art. 86 EAC).",
+        "Les províncies tenen personalitat pròpia i es regeixen per diputacions (art. 141 CE).",
+        "La comarca és una entitat local formada per l'agrupació de municipis contigus (Decret legislatiu 4/2003).",
+        "Les vegueries són circumscripcions territorials pròpies (Llei 30/2010)."
+      ],
+      "examTraps": [
+        "No confondre el municipi (ens bàsic) amb la comarca (agrupació de municipis) ni la província (diputació).",
+        "Les vegueries pretenen substituir les diputacions provincials."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "g2-c013",
+          "heading": "2.5. Els municipis. Les províncies. Les comarques. Les vegueries"
+        },
+        {
+          "chunkId": "g2-c014",
+          "heading": "2.5.3. Les comarques"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g2-l06-q1",
+        "g2-l06-q2",
+        "g2-l06-q3",
+        "g2-l06-q4",
+        "g2-l06-q5"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g2-l01-q1",
+      "lessonId": "g2-l01",
+      "stem": "Quin article de la Constitució predetermina l'esquema institucional de les comunitats autònomes?",
+      "options": [
+        "A) L'article 137",
+        "B) L'article 152.1",
+        "C) L'article 140",
+        "D) L'article 143"
+      ],
+      "correct": 1,
+      "explanation": "L'article 152.1 predetermina l'esquema institucional (assemblea legislativa, consell de govern i president).",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l01-q2",
+      "lessonId": "g2-l01",
+      "stem": "Quins òrgans bàsics comprèn la Generalitat?",
+      "options": [
+        "A) El Parlament, la Presidència i el Govern",
+        "B) Només el Parlament",
+        "C) El Govern i els municipis",
+        "D) El president i el rei"
+      ],
+      "correct": 0,
+      "explanation": "La Generalitat comprèn el Parlament, la Presidència de la Generalitat i el Govern, més altres òrgans de rellevància estatutària.",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l01-q3",
+      "lessonId": "g2-l01",
+      "stem": "Quin d'aquests és un òrgan de rellevància estatutària de la Generalitat?",
+      "options": [
+        "A) El Consell de Garanties Estatutàries",
+        "B) La Diputació de Barcelona",
+        "C) El Tribunal Suprem",
+        "D) El Congrés dels Diputats"
+      ],
+      "correct": 0,
+      "explanation": "Són òrgans de rellevància estatutària el Consell de Garanties Estatutàries, el Síndic de Greuges, la Sindicatura de Comptes i el Consell de l'Audiovisual de Catalunya.",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l01-q4",
+      "lessonId": "g2-l01",
+      "stem": "Com tracta l'Estatut els ens locals dins el sistema institucional?",
+      "options": [
+        "A) Els suprimeix",
+        "B) Els inclou respectant-ne l'autonomia local",
+        "C) Els converteix en òrgans superiors",
+        "D) Els depèn del Parlament"
+      ],
+      "correct": 1,
+      "explanation": "L'Estatut inclou els ens locals (municipis, vegueries, comarques) dins el sistema institucional respectant-ne l'autonomia local.",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l02-q1",
+      "lessonId": "g2-l02",
+      "stem": "Qui exerceix la potestat legislativa a Catalunya?",
+      "options": [
+        "A) El Govern",
+        "B) El Parlament",
+        "C) El president",
+        "D) El Consell de Garanties"
+      ],
+      "correct": 1,
+      "explanation": "El Parlament representa el poble de Catalunya i exerceix la potestat legislativa, aprova els pressupostos i controla el Govern.",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l02-q2",
+      "lessonId": "g2-l02",
+      "stem": "Qui escull el president de la Generalitat?",
+      "options": [
+        "A) El rei",
+        "B) El Parlament d'entre els seus membres",
+        "C) Els ciutadans per elecció directa",
+        "D) El Govern"
+      ],
+      "correct": 1,
+      "explanation": "El president és escollit pel Parlament d'entre els seus membres i nomenat pel rei (article 67 EAC).",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l02-q3",
+      "lessonId": "g2-l02",
+      "stem": "Qui nomena el president de la Generalitat?",
+      "options": [
+        "A) El Parlament",
+        "B) El rei",
+        "C) El president del Tribunal Superior",
+        "D) El delegat del Govern"
+      ],
+      "correct": 1,
+      "explanation": "El president és escollit pel Parlament i nomenat pel rei (article 67 EAC).",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l02-q4",
+      "lessonId": "g2-l02",
+      "stem": "Quina d'aquestes és una causa de cessament del president de la Generalitat?",
+      "options": [
+        "A) La moció de censura aprovada",
+        "B) El canvi de Govern a Espanya",
+        "C) La fi de l'any natural",
+        "D) La publicació d'un decret"
+      ],
+      "correct": 0,
+      "explanation": "El president cessa, entre altres causes, per aprovació d'una moció de censura o denegació d'una qüestió de confiança.",
+      "sourceChunkId": "g2-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l03-q1",
+      "lessonId": "g2-l03",
+      "stem": "Quina és la funció del Consell de Garanties Estatutàries?",
+      "options": [
+        "A) Dictaminar sobre l'adequació a l'Estatut i la Constitució",
+        "B) Aprovar les lleis",
+        "C) Jutjar els delictes",
+        "D) Elegir el president"
+      ],
+      "correct": 0,
+      "explanation": "El Consell de Garanties Estatutàries és un òrgan consultiu que dictamina sobre l'adequació a l'Estatut i a la Constitució de les disposicions de la Generalitat (article 76 EAC).",
+      "sourceChunkId": "g2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l03-q2",
+      "lessonId": "g2-l03",
+      "stem": "Qui defensa els drets i llibertats i supervisa l'Administració de la Generalitat?",
+      "options": [
+        "A) El Síndic de Greuges",
+        "B) El Consell de Garanties",
+        "C) La Sindicatura de Comptes",
+        "D) El Parlament"
+      ],
+      "correct": 0,
+      "explanation": "El Síndic de Greuges protegeix i defensa els drets i llibertats i supervisa l'activitat de l'Administració de la Generalitat i dels organismes que en depenen.",
+      "sourceChunkId": "g2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l03-q3",
+      "lessonId": "g2-l03",
+      "stem": "Quan ha de dictaminar el Consell de Garanties abans del recurs d'inconstitucionalitat?",
+      "options": [
+        "A) Després de la sentència",
+        "B) Abans de la interposició del recurs",
+        "C) Només si ho demana el jutge",
+        "D) Mai"
+      ],
+      "correct": 1,
+      "explanation": "El Consell de Garanties ha de dictaminar abans de la interposició del recurs d'inconstitucionalitat pel Parlament o el Govern.",
+      "sourceChunkId": "g2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l03-q4",
+      "lessonId": "g2-l03",
+      "stem": "Qui nomena els membres del Consell de Garanties Estatutàries?",
+      "options": [
+        "A) El president de la Generalitat, d'entre juristes de competència reconeguda",
+        "B) El Tribunal Suprem",
+        "C) Els ajuntaments",
+        "D) El rei sol"
+      ],
+      "correct": 0,
+      "explanation": "Els membres els nomena el president de la Generalitat d'entre juristes de competència reconeguda, dues terceres parts a proposta del Parlament i una tercera part a proposta del Govern (article 77 EAC).",
+      "sourceChunkId": "g2-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l04-q1",
+      "lessonId": "g2-l04",
+      "stem": "Quins són òrgans superiors de l'Administració de la Generalitat?",
+      "options": [
+        "A) Els secretaris generals i directors generals",
+        "B) El president, el Govern, el conseller primer, el vicepresident i els consellers",
+        "C) Els ajuntaments",
+        "D) Les diputacions"
+      ],
+      "correct": 1,
+      "explanation": "L'article 5 de la Llei 13/1989 fixa com a òrgans superiors el president, el Govern, el conseller primer, el vicepresident i els consellers; secretaris generals i directors generals són alts càrrecs.",
+      "sourceChunkId": "g2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l04-q2",
+      "lessonId": "g2-l04",
+      "stem": "Com es classifiquen els òrgans administratius de la Generalitat?",
+      "options": [
+        "A) En superiors i inferiors",
+        "B) En centrals i territorials, i en consultius i actius",
+        "C) En estatals i locals",
+        "D) En permanents i temporals"
+      ],
+      "correct": 1,
+      "explanation": "L'article 7 de la Llei 13/1989 els classifica en centrals i territorials o perifèrics i en consultius i actius.",
+      "sourceChunkId": "g2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l04-q3",
+      "lessonId": "g2-l04",
+      "stem": "Quina és la competència territorial dels òrgans centrals?",
+      "options": [
+        "A) Tot el territori de Catalunya",
+        "B) Només una comarca",
+        "C) Només el municipi",
+        "D) Cap competència"
+      ],
+      "correct": 0,
+      "explanation": "Els òrgans centrals són aquells la competència dels quals s'estén a tot el territori de Catalunya (article 8 de la Llei 13/1989).",
+      "sourceChunkId": "g2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l04-q4",
+      "lessonId": "g2-l04",
+      "stem": "Qui dirigeix cada departament?",
+      "options": [
+        "A) Un secretari general",
+        "B) Un conseller",
+        "C) Un director general",
+        "D) El president del Parlament"
+      ],
+      "correct": 1,
+      "explanation": "La direcció de cada departament correspon a un conseller, que és el cap del departament (Llei 13/1989).",
+      "sourceChunkId": "g2-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l05-q1",
+      "lessonId": "g2-l05",
+      "stem": "Qui determina el nombre i la denominació dels departaments del Govern?",
+      "options": [
+        "A) El president de la Generalitat, per decret",
+        "B) El Parlament, per llei",
+        "C) El conseller primer",
+        "D) El rei"
+      ],
+      "correct": 0,
+      "explanation": "L'article 23.2 de la Llei 13/2008 estableix que el president determina per decret el nombre, la denominació i l'àmbit de competència dels departaments.",
+      "sourceChunkId": "g2-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l05-q2",
+      "lessonId": "g2-l05",
+      "stem": "Qui estableix l'estructura orgànica de cada departament?",
+      "options": [
+        "A) El decret del Govern",
+        "B) Una llei orgànica",
+        "C) El president del Parlament",
+        "D) L'Ajuntament"
+      ],
+      "correct": 0,
+      "explanation": "L'estructura orgànica de cada departament s'estableix per un decret del Govern (article 23.4 de la Llei 13/2008).",
+      "sourceChunkId": "g2-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l05-q3",
+      "lessonId": "g2-l05",
+      "stem": "Què té cada departament en tot cas?",
+      "options": [
+        "A) Una diputació",
+        "B) Una secretaria general",
+        "C) Un consell comarcal",
+        "D) Una veguería"
+      ],
+      "correct": 1,
+      "explanation": "En tot cas, cada departament té una secretaria general (article 23.4 de la Llei 13/2008).",
+      "sourceChunkId": "g2-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l05-q4",
+      "lessonId": "g2-l05",
+      "stem": "Quina norma fixa la denominació i l'àmbit dels departaments vigents?",
+      "options": [
+        "A) El Decret 184/2022, de 10 d'octubre",
+        "B) La Llei 39/2015",
+        "C) La Constitució",
+        "D) L'Estatut"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 184/2022, de 10 d'octubre, estableix la denominació i l'àmbit de competència dels departaments en què s'organitza el Govern i l'Administració de la Generalitat.",
+      "sourceChunkId": "g2-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l06-q1",
+      "lessonId": "g2-l06",
+      "stem": "Quin és l'ens local bàsic de l'organització territorial de Catalunya?",
+      "options": [
+        "A) La comarca",
+        "B) El municipi",
+        "C) La província",
+        "D) La veguería"
+      ],
+      "correct": 1,
+      "explanation": "El municipi és l'ens local bàsic de l'organització territorial de Catalunya (article 86 EAC).",
+      "sourceChunkId": "g2-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l06-q2",
+      "lessonId": "g2-l06",
+      "stem": "Qui governa i administra el municipi?",
+      "options": [
+        "A) L'ajuntament (alcalde i regidors)",
+        "B) El consell comarcal",
+        "C) La diputació",
+        "D) El Govern de la Generalitat"
+      ],
+      "correct": 0,
+      "explanation": "El govern i l'administració municipals corresponen a l'ajuntament, format per l'alcalde o alcaldessa i els regidors, escollits per sufragi universal.",
+      "sourceChunkId": "g2-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l06-q3",
+      "lessonId": "g2-l06",
+      "stem": "Com s'altera els límits provincials?",
+      "options": [
+        "A) Per un decret del Govern",
+        "B) Per llei orgànica de les Corts",
+        "C) Per acord municipal",
+        "D) No es poden alterar"
+      ],
+      "correct": 1,
+      "explanation": "Qualsevol alteració dels límits provincials ha de ser aprovada per les Corts mitjançant una llei orgànica (article 141 CE).",
+      "sourceChunkId": "g2-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l06-q4",
+      "lessonId": "g2-l06",
+      "stem": "Quina és la naturalesa de la comarca?",
+      "options": [
+        "A) Una agrupació de municipis contigus amb personalitat pròpia",
+        "B) Un òrgan de l'Estat",
+        "C) Una diputació provincial",
+        "D) Una veguería"
+      ],
+      "correct": 0,
+      "explanation": "La comarca és una entitat local de caràcter territorial formada per l'agrupació de municipis contigus, amb personalitat jurídica pròpia (Decret legislatiu 4/2003).",
+      "sourceChunkId": "g2-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g2-l06-q5",
+      "lessonId": "g2-l06",
+      "stem": "Quina norma regula les vegueries?",
+      "options": [
+        "A) La Llei 30/2010, del 3 d'agost, de vegueries",
+        "B) La Llei 39/2015",
+        "C) El Decret 184/2022",
+        "D) La Llei 13/1989"
+      ],
+      "correct": 0,
+      "explanation": "Les vegueries es regeixen per la Llei 30/2010, del 3 d'agost, de vegueries.",
+      "sourceChunkId": "g2-c013",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}

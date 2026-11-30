@@ -165,3 +165,17 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   res destructiu sense confirmació, tot en català.
 - **Tests**: `class_session_test.dart` (round-trip de sessió i progrés). Total 30 tests.
 - **Nota**: cada lliçó = una classe; `source/clases/` intacte (no es canvia el format).
+
+## Fase 5 · Contingut complet (en curs) (30/11/2026)
+
+- **Comiat del format**: cada tema es genera com a classes `.md` a `source/clases/`
+  (front-matter + `## Targeta` + `## Preguntes`), amb targetes tallades per sentit
+  (resegment.mjs) i títol curt.
+- **Bloque general completat (g1–g4)**:
+  - g1 (8 classes, 34 preguntes): Constitució, Estatut, organització/competències, medi ambient.
+  - g2 (6 classes, 25 preguntes): organització de l'Administració, institucions, òrgans, departaments, ens locals.
+  - g3 (8 classes, 37 preguntes): procediment administratiu (pilot previ).
+  - g4 (7 classes, 28 preguntes): personal, funció pública, drets/deures, situacions, mobilitat, incompatibilitats, règim disciplinari, igualtat.
+- **Pipeline**: `content:parse-md` (md→JSON) + `resegment.mjs` + `content:build` + `content:validate`.
+  Estat actual: **5 unitats, 39 classes, 164 preguntes, 0 errors**.
+- **Pendents**: bloc específic (e1–e21; e4 ja fet), revisió humana (P8) i contrast de normativa (P7) de la resta.

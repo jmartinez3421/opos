@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:39:47.607Z",
+  "generatedAt": "2026-11-30T08:45:24.254Z",
   "units": [
     {
       "id": "e4",
@@ -19,17 +19,33 @@
       "sha256": "f8a965fedb76a99c"
     },
     {
+      "id": "g2",
+      "title": "L'organització de l'Administració catalana",
+      "block": "general",
+      "lessons": 6,
+      "questions": 25,
+      "sha256": "535a07743a4c7723"
+    },
+    {
       "id": "g3",
       "title": "El procediment administratiu: inici i fi",
       "block": "general",
       "lessons": 8,
       "questions": 37,
       "sha256": "13cc2c14abd11986"
+    },
+    {
+      "id": "g4",
+      "title": "El personal al servei de les administracions públiques",
+      "block": "general",
+      "lessons": 7,
+      "questions": 28,
+      "sha256": "99ab51bf5d81e880"
     }
   ],
   "totals": {
-    "units": 3,
-    "lessons": 26,
-    "questions": 111
+    "units": 5,
+    "lessons": 39,
+    "questions": 164
   }
 }

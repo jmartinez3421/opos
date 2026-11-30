@@ -1,0 +1,785 @@
+{
+  "unit": {
+    "id": "g4",
+    "block": "general",
+    "title": "El personal al servei de les administracions públiques",
+    "officialTopics": [],
+    "lessonIds": [
+      "g4-l01",
+      "g4-l02",
+      "g4-l03",
+      "g4-l04",
+      "g4-l05",
+      "g4-l06",
+      "g4-l07"
+    ],
+    "reviewQuestionIds": [
+      "g4-l01-q1",
+      "g4-l02-q1",
+      "g4-l03-q1",
+      "g4-l04-q1",
+      "g4-l05-q1",
+      "g4-l06-q1",
+      "g4-l07-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "g4-l01",
+      "unitId": "g4",
+      "order": 0,
+      "title": "El personal al servei de les administracions públiques",
+      "minutes": 4,
+      "cards": [
+        "**L'article 103.3 de la Constitució estableix que**\n\nL'**article 103.3 de la Constitució** estableix que la llei ha de regular l'**estatut dels funcionaris públics**, l'accés a la funció pública d'acord amb els principis de **mèrit i capacitat**, les peculiaritats del dret de sindicació, el sistema d'**incompatibilitats** i les garanties per a la imparcialitat.\nLa **funció pública** és el conjunt de persones que treballen a l'Administració pública, d'acord amb els principis de mèrit i capacitat, mitjançant una relació professional retribuïda i de caràcter especial per raó del servei públic (article 1 del Decret legislatiu 1/1997, TRFP).\nEl personal al servei de l'Administració de la Generalitat es classifica (article 10 TRFP) en: **funcionaris** (nomenament i relació de dret públic, places pressupostades), **personal eventual** (lliure nomenament, càrrecs de confiança o assessorament, no permanent) i **personal laboral**.",
+        "**L'article 149.1.18 CE atribueix a l'Estat la**\n\nL'**article 149.1.18 CE** atribueix a l'Estat la competència exclusiva sobre les **bases** del règim dels funcionaris (TRLEBEP, Reial decret legislatiu 5/2015). L'**article 136 EAC** atribueix a la Generalitat el **desenvolupament legislatiu i l'execució** del règim jurídic dels seus funcionaris, sent el **TRFP** la norma fonamental."
+      ],
+      "keyPoints": [
+        "L'article 103.3 CE mana regular l'estatut dels funcionaris, l'accés per mèrit i capacitat i les incompatibilitats.",
+        "La funció pública és el conjunt de persones que treballen a l'Administració (art. 1 TRFP).",
+        "El personal es classifica en funcionaris, personal eventual i personal laboral (art. 10 TRFP).",
+        "L'Estat fixa les bases (art. 149.1.18 CE); la Generalitat les desplega (art. 136 EAC)."
+      ],
+      "examTraps": [
+        "No confondre el personal funcionari (relació de dret públic) amb l'eventual (lliure nomenament, no permanent).",
+        "Les bases del règim de funcionaris corresponen a l'Estat; el desplegament, a la Generalitat."
+      ],
+      "coversTopics": [
+        0,
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "g4-c001",
+          "heading": "4.1. El personal al servei de les administracions públiques"
+        },
+        {
+          "chunkId": "g4-c002",
+          "heading": "4.2. Regulació de la funció pública de l’Administració de la Generalitat de Catalunya"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g4-l01-q1",
+        "g4-l01-q2",
+        "g4-l01-q4",
+        "g4-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g4-l02",
+      "unitId": "g4",
+      "order": 1,
+      "title": "Drets i deures del personal funcionari",
+      "minutes": 5,
+      "cards": [
+        "**L'article 14 TRLEBEP reconeix als empleats públics**\n\nL'**article 14 TRLEBEP** reconeix als empleats públics drets individuals com la **inamovibilitat** en la condició de funcionari, el respecte a la intimitat i la dignitat, la **no-discriminació**, la **conciliació** de la vida personal, familiar i laboral, les vacances, descansos, permisos i llicències, la jubilació i la protecció en matèria de seguretat i salut.\nL'**article 15 TRLEBEP** reconeix drets individuals que es poden exercir de manera col·lectiva: la **llibertat sindical**, la **negociació col·lectiva**, l'exercici de la **vaga** (amb garantia dels serveis essencials), el plantejament de conflictes col·lectius i el dret de reunió.",
+        "**Els principis ètics (article 53 TRLEBEP) obliguen**\n\nEls **principis ètics** (article 53 TRLEBEP) obliguen els empleats públics a respectar la Constitució i l'ordenament, a perseguir els **interessos generals** amb imparcialitat, a actuar amb lleialtat i bona fe i a **abstenir-se** en els assumptes en què tinguin un interès personal o conflicte d'interessos.\nEls **deures** (article 54 TRLEBEP) inclouen **obeir les instruccions** dels superiors llevat que constitueixin una infracció manifesta de l'ordenament, **informar els ciutadans**, administrar els recursos amb austeritat, **rebutjar regals** més enllà dels usos de cortesia, mantenir la formació i observar les normes de seguretat i salut."
+      ],
+      "keyPoints": [
+        "Els drets individuals inclouen la inamovibilitat, la intimitat, la no-discriminació i la conciliació (art. 14 TRLEBEP).",
+        "Els drets col·lectius inclouen la llibertat sindical, la negociació col·lectiva i la vaga (art. 15).",
+        "Els principis ètics obliguen a actuar amb imparcialitat i a abstenir-se en conflictes d'interessos (art. 53).",
+        "Els deures inclouen obeir instruccions, informar el ciutadà i rebutjar regals (art. 54)."
+      ],
+      "examTraps": [
+        "No confondre drets individuals (art. 14) amb drets col·lectius (art. 15).",
+        "L'objecció a una ordre només procedeix si és una infracció manifesta de l'ordenament."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "g4-c003",
+          "heading": "4.2. Regulació de la funció pública de l’Administració de la Generalitat de Catalunya"
+        },
+        {
+          "chunkId": "g4-c004",
+          "heading": "4.2. Regulació de la funció pública de l’Administració de la Generalitat de Catalunya"
+        },
+        {
+          "chunkId": "g4-c005",
+          "heading": "4.2. Regulació de la funció pública de l’Administració de la Generalitat de Catalunya"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g4-l02-q1",
+        "g4-l02-q2",
+        "g4-l02-q3",
+        "g4-l02-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g4-l03",
+      "unitId": "g4",
+      "order": 2,
+      "title": "Les situacions administratives",
+      "minutes": 5,
+      "cards": [
+        "**Les situacions administratives són els diferents estats**\n\nLes **situacions administratives** són els diferents estats de la relació de servei del personal funcionari amb l'Administració. L'**article 85 TRLEBEP** i l'**article 84 TRFP** reconeixen les situacions dels funcionaris de carrera.\nEstan en **servei actiu** els funcionaris que ocupen una plaça dotada pressupostàriament i desenvolupen un lloc de treball, o que estan en disponibilitat, comissió de servei, llicència o permisos amb reserva del lloc (article 85 TRFP).\nEstan en **serveis especials** (article 88 TRFP), entre altres, els funcionaris que adquireixen la condició de funcionaris d'organitzacions internacionals, els autoritzats a col·laborar amb ONG, els nomenats per ocupar **càrrecs polítics**, els diputats o senadors i els que ocupen càrrecs electius retribuïts. Aquesta situació computa per a la consolidació del grau i els triennis.",
+        "**El servei en altres administracions (article 87**\n\nEl **servei en altres administracions** (article 87 TRFP) és la situació dels funcionaris que passen a ocupar llocs permanents en altres administracions; conserven la condició de funcionaris de la Generalitat **sense reserva de plaça**.\nLes **excedències** inclouen la voluntària, la per cura d'un **fill** (fins a tres anys), la per cura d'un **familiar** (fins al segon grau), la per **convivència** (de dos a quinze anys) i la per **violència de gènere** o violència terrorista."
+      ],
+      "keyPoints": [
+        "Les situacions administratives són els estats de la relació de servei (art. 85 TRLEBEP, 84 TRFP).",
+        "El servei actiu és la situació normal de qui ocupa plaça dotada.",
+        "Els serveis especials inclouen càrrecs polítics, organitzacions internacionals, diputats, etc. (art. 88 TRFP).",
+        "Les excedències inclouen la voluntària, per cura de fill/familiar, per convivència i per violència de gènere."
+      ],
+      "examTraps": [
+        "No confondre servei actiu (reserva de lloc) amb servei en altres administracions (sense reserva).",
+        "L'excedència per cura de fill és de fins a tres anys; la per convivència, de 2 a 15 anys."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "g4-c006",
+          "heading": "4.4. Situacions administratives"
+        },
+        {
+          "chunkId": "g4-c007",
+          "heading": "4.4. Situacions administratives"
+        },
+        {
+          "chunkId": "g4-c008",
+          "heading": "4.4. Situacions administratives"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g4-l03-q1",
+        "g4-l03-q2",
+        "g4-l03-q4",
+        "g4-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g4-l04",
+      "unitId": "g4",
+      "order": 3,
+      "title": "Mobilitat i sistemes de provisió de llocs de treball",
+      "minutes": 4,
+      "cards": [
+        "**L'article 16 TRLEBEP reconeix el dret a**\n\nL'**article 16 TRLEBEP** reconeix el dret a la **promoció professional** i defineix la **carrera professional** com el conjunt ordenat d'oportunitats d'ascens i expectatives de progrés, d'acord amb els principis d'**igualtat, mèrit i capacitat**.\nLes modalitats de carrera són: la **carrera horitzontal** (progressió de grau sense canviar de lloc), la **carrera vertical** (ascens en l'estructura de llocs), la **promoció interna vertical** (ascens a un altre cos o escala) i la **promoció interna horitzontal** (accés a cossos del mateix subgrup).\nEl **Decret 123/1997, de 13 de maig**, aprova el **Reglament general de provisió de llocs de treball i promoció professional** dels funcionaris de l'Administració de la Generalitat, amb excepció dels cossos amb normativa específica, per als quals és supletori.",
+        "**La provisió ordinària es fa pel sistema**\n\nLa provisió ordinària es fa pel sistema de **concurs de mèrits i capacitats**. Els **sistemes extraordinaris** (article 6) inclouen la **comissió de serveis**, l'**encàrrec de funcions**, l'**acumulació de tasques**, la **redistribució d'efectius**, la **reassignació d'efectius**, la **mobilitat per trasllat** i l'**adscripció provisional**."
+      ],
+      "keyPoints": [
+        "La carrera professional (art. 16 TRLEBEP) es defineix per igualtat, mèrit i capacitat.",
+        "Modalitats: carrera horitzontal, vertical i promoció interna.",
+        "El Decret 123/1997 regula la provisió de llocs i la promoció a la Generalitat.",
+        "Els sistemes ordinaris són el concurs de mèrits; els extraordinaris, comissió de serveis, encàrrec de funcions, etc."
+      ],
+      "examTraps": [
+        "No confondre la carrera horitzontal (canvi de grau sense canviar de lloc) amb la vertical (ascens en l'estructura de llocs).",
+        "La provisió ordinària és el concurs de mèrits i capacitats."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "g4-c009",
+          "heading": "4.5. Mobilitat i sistemes de provisió de llocs de treball"
+        },
+        {
+          "chunkId": "g4-c010",
+          "heading": "4.5. Mobilitat i sistemes de provisió de llocs de treball"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g4-l04-q1",
+        "g4-l04-q2",
+        "g4-l04-q4",
+        "g4-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g4-l05",
+      "unitId": "g4",
+      "order": 4,
+      "title": "Les incompatibilitats",
+      "minutes": 4,
+      "cards": [
+        "**L'article 103.3 de la Constitució estableix que**\n\nL'**article 103.3 de la Constitució** estableix que s'han de regular per llei el sistema d'**incompatibilitats** i les garanties per assegurar la imparcialitat dels funcionaris. Aquesta reserva es va dur a terme amb la **Llei 53/1984, de 26 de desembre, d'incompatibilitats del personal al servei de les administracions públiques (LIPSAP)**.\nEl règim d'incompatibilitats és aplicable a **tot el personal al servei del sector públic**, amb independència de la naturalesa del vincle (estatutari o laboral). Es considera sector públic qualsevol Administració i qualsevol ens o empresa amb participació majoritària de capital o ingressos públics.",
+        "**La regla general és que tot el**\n\nLa regla general és que tot el personal del sector públic té prohibit exercir cap altra **activitat professional o lucrativa**, al sector públic o privat, **llevat dels casos en què la llei expressament ho permeti**. Dins el sector públic no es pot ocupar un segon lloc llevat que ho exigeixi l'interès del servei, amb excepcions (professor associat, tasques docents, etc.).\nEn relació amb les **activitats privades**, el sistema és més flexible i només regeix el principi d'imparcialitat i independència. El **reconeixement de la compatibilitat** és un requisit previ i imprescindible per exercir activitats privades, llevat de les activitats prohibides (relacionades amb la seva activitat a l'Administració, pertinença a consells d'administració, etc.)."
+      ],
+      "keyPoints": [
+        "L'article 103.3 CE mana regular les incompatibilitats per garantir la imparcialitat.",
+        "La Llei 53/1984 (LIPSAP) regula el règim d'incompatibilitats del personal del sector públic.",
+        "És aplicable a tot el personal del sector públic, funcionari o laboral.",
+        "La regla general és la prohibició d'una altra activitat lucrativa, llevat dels casos permesos."
+      ],
+      "examTraps": [
+        "No confondre el règim del sector públic (més restrictiu) amb el del sector privat (més flexible, amb reconeixement de compatibilitat).",
+        "El reconeixement de compatibilitat és requisit previ per a activitats privades."
+      ],
+      "coversTopics": [
+        5
+      ],
+      "sources": [
+        {
+          "chunkId": "g4-c012",
+          "heading": "4.6. Incompatibilitats"
+        },
+        {
+          "chunkId": "g4-c013",
+          "heading": "4.6. Incompatibilitats"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g4-l05-q1",
+        "g4-l05-q2",
+        "g4-l05-q4",
+        "g4-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g4-l06",
+      "unitId": "g4",
+      "order": 5,
+      "title": "El règim disciplinari",
+      "minutes": 5,
+      "cards": [
+        "**L'article 109 TRFP estableix que els funcionaris**\n\nL'**article 109 TRFP** estableix que els funcionaris han de ser responsables de la bona gestió dels serveis encomanats. L'incompliment de les seves obligacions, si constitueix falta, dona lloc a les **sancions** corresponents, independentment de les responsabilitats civils o criminals (article 113 TRFP).\nEl **Decret 243/1995, de 27 de juny**, aprova el **Reglament de règim disciplinari** de la funció pública de l'Administració de la Generalitat, que estableix el dret a la **presumpció d'innocència** i que els procediments han de garantir els principis de legalitat, contradicció, audiència i proporcionalitat.\nLes faltes es classifiquen (article 114 TRFP) en **molt greus** (que poden comportar la separació del servei), **greus** i **lleus**. Les molt greus inclouen l'incompliment del deure de fidelitat a la Constitució o a l'Estatut i la discriminació per raó de raça, sexe, religió, etc.",
+        "**Les sancions (article 117) inclouen la separació**\n\nLes **sancions** (article 117) inclouen la **separació del servei** (faltes molt greus), la **suspensió de funcions** amb pèrdua de retribucions (lleus d'1 a 15 dies; greus de 16 dies a 1 any; molt greus d'1 a 6 anys), el trasllat, la destitució del càrrec i les amonestacions.\nEls terminis de **prescripció** de les infraccions són de **tres anys** per a les molt greus, **dos anys** per a les greus i **sis mesos** per a les lleus."
+      ],
+      "keyPoints": [
+        "L'article 109 TRFP estableix la responsabilitat dels funcionaris per la bona gestió.",
+        "El Decret 243/1995 aprova el Reglament de règim disciplinari de la Generalitat.",
+        "Les faltes es classifiquen en molt greus, greus i lleus (art. 114 TRFP).",
+        "Les sancions inclouen la separació del servei i la suspensió de funcions (art. 117)."
+      ],
+      "examTraps": [
+        "No confondre els terminis de prescripció: molt greus 3 anys, greus 2 anys, lleus 6 mesos.",
+        "La suspensió de funcions té durada segons la gravetat (lleus 1-15 dies; greus 16 dies-1 any; molt greus 1-6 anys)."
+      ],
+      "coversTopics": [
+        6
+      ],
+      "sources": [
+        {
+          "chunkId": "g4-c014",
+          "heading": "4.7. Règim disciplinari"
+        },
+        {
+          "chunkId": "g4-c015",
+          "heading": "4.7. Règim disciplinari"
+        },
+        {
+          "chunkId": "g4-c016",
+          "heading": "4.7. Règim disciplinari"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g4-l06-q1",
+        "g4-l06-q2",
+        "g4-l06-q4",
+        "g4-l06-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g4-l07",
+      "unitId": "g4",
+      "order": 6,
+      "title": "Mesures d'igualtat per raó de gènere",
+      "minutes": 4,
+      "cards": [
+        "**L'article 14 de la Constitució proclama el**\n\nL'**article 14 de la Constitució** proclama el dret a la igualtat i a la no-discriminació per raó de sexe, i l'**article 9.2** consagra l'obligació dels poders públics de promoure condicions perquè la igualtat sigui **real i efectiva**.\nLa **Llei orgànica 3/2007, de 22 de març**, per a la **igualtat efectiva de dones i homes** té per objecte fer efectiu el dret d'igualtat de tracte i d'oportunitats, mitjançant l'eliminació de la discriminació de la dona en tots els àmbits de la vida.\nL'**article 3** estableix que el principi d'igualtat de tracte suposa l'**absència de qualsevol discriminació, directa o indirecta, per raó de sexe**, i especialment les derivades de la maternitat, l'assumpció d'obligacions familiars i l'estat civil.",
+        "**Els plans d'igualtat (article 46) són un**\n\nEls **plans d'igualtat** (article 46) són un conjunt ordenat de mesures, adoptades després d'un **diagnòstic de situació**, per assolir la igualtat de tracte i oportunitats i eliminar la discriminació per raó de sexe, amb objectius, estratègies i sistemes de seguiment i avaluació. A Catalunya, la **Llei 17/2015, del 21 de juliol**, d'igualtat efectiva de dones i homes estableix els mecanismes per fer efectiu aquest dret."
+      ],
+      "keyPoints": [
+        "L'article 14 CE proclama la igualtat i no-discriminació; l'article 9.2, la igualtat real i efectiva.",
+        "La Llei orgànica 3/2007 vol fer efectiu el dret d'igualtat de tracte i oportunitats entre dones i homes.",
+        "El principi d'igualtat de tracte suposa l'absència de discriminació directa o indirecta per raó de sexe (art. 3).",
+        "Els plans d'igualtat són un conjunt ordenat de mesures després d'un diagnòstic (art. 46)."
+      ],
+      "examTraps": [
+        "No confondre la Llei orgànica 3/2007 (estatal) amb la Llei 17/2015 (catalana).",
+        "Els plans d'igualtat requereixen un diagnòstic previ i sistemes de seguiment."
+      ],
+      "coversTopics": [
+        7
+      ],
+      "sources": [
+        {
+          "chunkId": "g4-c017",
+          "heading": "4.8. Mesures d’igualtat per raó de gènere"
+        },
+        {
+          "chunkId": "g4-c018",
+          "heading": "4.8. Mesures d’igualtat per raó de gènere"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g4-l07-q1",
+        "g4-l07-q2",
+        "g4-l07-q4",
+        "g4-l07-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g4-l01-q1",
+      "lessonId": "g4-l01",
+      "stem": "Quin article de la Constitució mana regular l'estatut dels funcionaris?",
+      "options": [
+        "A) L'article 103.3",
+        "B) L'article 14",
+        "C) L'article 149.1.18",
+        "D) L'article 136 EAC"
+      ],
+      "correct": 0,
+      "explanation": "L'article 103.3 CE estableix que la llei ha de regular l'estatut dels funcionaris, l'accés per mèrit i capacitat i les incompatibilitats.",
+      "sourceChunkId": "g4-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l01-q2",
+      "lessonId": "g4-l01",
+      "stem": "Com es classifica el personal al servei de l'Administració de la Generalitat?",
+      "options": [
+        "A) Només funcionaris",
+        "B) Funcionaris, personal eventual i personal laboral",
+        "C) Funcionaris i interins",
+        "D) Laborals i eventuals"
+      ],
+      "correct": 1,
+      "explanation": "L'article 10 TRFP classifica el personal en funcionaris, personal eventual i personal laboral.",
+      "sourceChunkId": "g4-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l01-q4",
+      "lessonId": "g4-l01",
+      "stem": "Qui desplega legislativament el règim jurídic dels funcionaris de la Generalitat?",
+      "options": [
+        "A) L'Estat",
+        "B) La Generalitat (article 136 EAC)",
+        "C) Els municipis",
+        "D) La Unió Europea"
+      ],
+      "correct": 1,
+      "explanation": "L'article 136 EAC atribueix a la Generalitat el desenvolupament legislatiu i l'execució del règim jurídic dels seus funcionaris, en el marc de les bases estatals.",
+      "sourceChunkId": "g4-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l01-q3",
+      "lessonId": "g4-l01",
+      "stem": "Quin és el caràcter de la relació del personal eventual?",
+      "options": [
+        "A) Permanent i de dret públic",
+        "B) No permanent, per lliure nomenament",
+        "C) Laboral fix",
+        "D) De carrera"
+      ],
+      "correct": 1,
+      "explanation": "El personal eventual ocupa llocs de confiança o assessorament en règim no permanent, per lliure nomenament del president o dels consellers.",
+      "sourceChunkId": "g4-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l02-q1",
+      "lessonId": "g4-l02",
+      "stem": "Quin d'aquests és un dret individual dels empleats públics (art. 14 TRLEBEP)?",
+      "options": [
+        "A) La inamovibilitat en la condició de funcionari",
+        "B) Elegir el president",
+        "C) Aprovar les lleis",
+        "D) Jutjar els recursos"
+      ],
+      "correct": 0,
+      "explanation": "L'article 14 TRLEBEP reconeix, entre d'altres, el dret a la inamovibilitat en la condició de funcionari.",
+      "sourceChunkId": "g4-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l02-q2",
+      "lessonId": "g4-l02",
+      "stem": "Quin d'aquests és un dret col·lectiu (art. 15 TRLEBEP)?",
+      "options": [
+        "A) La llibertat sindical",
+        "B) La inamovibilitat",
+        "C) La jubilació",
+        "D) La intimitat"
+      ],
+      "correct": 0,
+      "explanation": "L'article 15 reconeix drets col·lectius com la llibertat sindical, la negociació col·lectiva i la vaga.",
+      "sourceChunkId": "g4-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l02-q3",
+      "lessonId": "g4-l02",
+      "stem": "Què han de fer els empleats públics davant una ordre que és una infracció manifesta de l'ordenament?",
+      "options": [
+        "A) Complir-la sense dubtar",
+        "B) Posar-la en coneixement dels òrgans d'inspecció",
+        "C) Ignorar-la sempre",
+        "D) Renunciar al càrrec"
+      ],
+      "correct": 1,
+      "explanation": "Han d'obeir les instruccions llevat que constitueixin una infracció manifesta de l'ordenament, cas en què les han de posar en coneixement dels òrgans d'inspecció (article 54 TRLEBEP).",
+      "sourceChunkId": "g4-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l02-q4",
+      "lessonId": "g4-l02",
+      "stem": "Què obliga el principi ètic d'abstenció (art. 53)?",
+      "options": [
+        "A) A abstenir-se en assumptes amb interès personal o conflicte d'interessos",
+        "B) A votar sempre",
+        "C) A acceptar regals",
+        "D) A no formar col·legis"
+      ],
+      "correct": 0,
+      "explanation": "Els empleats públics s'han d'abstenir en els assumptes en què tinguin un interès personal o qualsevol activitat que pugui representar un conflicte d'interessos.",
+      "sourceChunkId": "g4-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l03-q1",
+      "lessonId": "g4-l03",
+      "stem": "Quina és la situació normal del funcionari que ocupa plaça dotada?",
+      "options": [
+        "A) Servei actiu",
+        "B) Excedència",
+        "C) Serveis especials",
+        "D) Suspensió"
+      ],
+      "correct": 0,
+      "explanation": "Estan en servei actiu els funcionaris que ocupen una plaça dotada pressupostàriament i desenvolupen un lloc de treball (article 85 TRFP).",
+      "sourceChunkId": "g4-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l03-q2",
+      "lessonId": "g4-l03",
+      "stem": "Quina d'aquestes és una situació de serveis especials?",
+      "options": [
+        "A) Ocupar un càrrec polític",
+        "B) Estar en excedència voluntària",
+        "C) Estar en servei actiu",
+        "D) Estar en suspensió"
+      ],
+      "correct": 0,
+      "explanation": "Els nomenats per ocupar càrrecs polítics a la Generalitat, a l'Estat o en altres comunitats estan en situació de serveis especials (article 88 TRFP).",
+      "sourceChunkId": "g4-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l03-q4",
+      "lessonId": "g4-l03",
+      "stem": "Quina és la durada màxima de l'excedència per cura d'un fill?",
+      "options": [
+        "A) Un any",
+        "B) Tres anys",
+        "C) Cinc anys",
+        "D) Quinze anys"
+      ],
+      "correct": 1,
+      "explanation": "Els funcionaris tenen dret a una excedència no superior a tres anys per tenir cura de cada fill (article 4).",
+      "sourceChunkId": "g4-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l03-q3",
+      "lessonId": "g4-l03",
+      "stem": "Què passa amb la reserva de plaça en servei en altres administracions?",
+      "options": [
+        "A) Es manté la reserva",
+        "B) No hi ha reserva de plaça",
+        "C) Es perd la condició de funcionari",
+        "D) Es depèn de l'Ajuntament"
+      ],
+      "correct": 1,
+      "explanation": "En servei en altres administracions es conserva la condició de funcionari de la Generalitat però sense reserva de plaça i destinació (article 87 TRFP).",
+      "sourceChunkId": "g4-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l04-q1",
+      "lessonId": "g4-l04",
+      "stem": "Quin és el sistema ordinari de provisió de llocs a la Generalitat?",
+      "options": [
+        "A) La lliure designació",
+        "B) El concurs de mèrits i capacitats",
+        "C) L'atzar",
+        "D) La antiguitat exclusiva"
+      ],
+      "correct": 1,
+      "explanation": "La provisió ordinària es fa pel sistema de concurs de mèrits i capacitats.",
+      "sourceChunkId": "g4-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l04-q2",
+      "lessonId": "g4-l04",
+      "stem": "Què és la carrera horitzontal?",
+      "options": [
+        "A) L'ascens en l'estructura de llocs",
+        "B) La progressió de grau sense canviar de lloc de treball",
+        "C) El canvi d'administració",
+        "D) La promoció interna"
+      ],
+      "correct": 1,
+      "explanation": "La carrera horitzontal consisteix en la progressió de grau, categoria o esglaó sense necessitat de canviar de lloc de treball (article 16 TRLEBEP).",
+      "sourceChunkId": "g4-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l04-q4",
+      "lessonId": "g4-l04",
+      "stem": "Quina norma regula la provisió de llocs i la promoció a la Generalitat?",
+      "options": [
+        "A) El Decret 123/1997, de 13 de maig",
+        "B) La Llei 39/2015",
+        "C) El Decret 184/2022",
+        "D) La Llei 53/1984"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 123/1997 aprova el Reglament general de provisió de llocs de treball i promoció professional dels funcionaris de l'Administració de la Generalitat.",
+      "sourceChunkId": "g4-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l04-q3",
+      "lessonId": "g4-l04",
+      "stem": "Quin d'aquests és un sistema extraordinari de provisió?",
+      "options": [
+        "A) La comissió de serveis",
+        "B) El concurs de mèrits",
+        "C) La oposició",
+        "D) La lliure designació política"
+      ],
+      "correct": 0,
+      "explanation": "La comissió de serveis és un sistema extraordinari de provisió (article 6), juntament amb l'encàrrec de funcions, l'acumulació de tasques, etc.",
+      "sourceChunkId": "g4-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l05-q1",
+      "lessonId": "g4-l05",
+      "stem": "Quina llei regula les incompatibilitats del personal al servei de les administracions públiques?",
+      "options": [
+        "A) La Llei 53/1984 (LIPSAP)",
+        "B) La Llei 39/2015",
+        "C) La Llei 30/1984",
+        "D) El Decret 123/1997"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 53/1984, de 26 de desembre, d'incompatibilitats del personal al servei de les administracions públiques (LIPSAP) conté el règim d'incompatibilitats.",
+      "sourceChunkId": "g4-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l05-q2",
+      "lessonId": "g4-l05",
+      "stem": "A qui s'aplica el règim d'incompatibilitats?",
+      "options": [
+        "A) Només als funcionaris de carrera",
+        "B) A tot el personal del sector públic, funcionari o laboral",
+        "C) Només als alts càrrecs",
+        "D) Només al personal eventual"
+      ],
+      "correct": 1,
+      "explanation": "El règim és aplicable a tot el personal al servei del sector públic, amb independència de la naturalesa del vincle (estatutari o laboral).",
+      "sourceChunkId": "g4-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l05-q4",
+      "lessonId": "g4-l05",
+      "stem": "Què és requisit previ per exercir activitats privades?",
+      "options": [
+        "A) Cap requisit",
+        "B) El reconeixement de la compatibilitat",
+        "C) L'autorització del jutge",
+        "D) La baixa de l'Administració"
+      ],
+      "correct": 1,
+      "explanation": "El reconeixement de la compatibilitat és un requisit previ i imprescindible per exercir activitats privades, llevat de les activitats prohibides.",
+      "sourceChunkId": "g4-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l05-q3",
+      "lessonId": "g4-l05",
+      "stem": "Quina és la regla general en matèria d'incompatibilitats?",
+      "options": [
+        "A) Es pot exercir qualsevol altra activitat",
+        "B) Es prohibeix una altra activitat lucrativa, llevat dels casos permesos",
+        "C) Només es permet treballar al sector privat",
+        "D) No hi ha cap limitació"
+      ],
+      "correct": 1,
+      "explanation": "La regla general és la prohibició d'exercir cap altra activitat professional o lucrativa, llevat dels casos en què la llei expressament ho permeti.",
+      "sourceChunkId": "g4-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l06-q1",
+      "lessonId": "g4-l06",
+      "stem": "Quina és la sanció més greu prevista per faltes molt greus?",
+      "options": [
+        "A) L'amonestació",
+        "B) La separació del servei",
+        "C) El trasllat dins la localitat",
+        "D) La pèrdua d'un grau"
+      ],
+      "correct": 1,
+      "explanation": "La separació del servei és la sanció per la comissió de faltes molt greus i significa la separació definitiva del servei per a totes les administracions (article 117 TRFP).",
+      "sourceChunkId": "g4-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l06-q2",
+      "lessonId": "g4-l06",
+      "stem": "En què es classifiquen les faltes (art. 114 TRFP)?",
+      "options": [
+        "A) Només greus i lleus",
+        "B) Molt greus, greus i lleus",
+        "C) Lleus i molt greus",
+        "D) Greus i penals"
+      ],
+      "correct": 1,
+      "explanation": "Les faltes es classifiquen en molt greus, greus i lleus (article 114 TRFP).",
+      "sourceChunkId": "g4-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l06-q4",
+      "lessonId": "g4-l06",
+      "stem": "Quin és el termini de prescripció de les faltes molt greus?",
+      "options": [
+        "A) Sis mesos",
+        "B) Dos anys",
+        "C) Tres anys",
+        "D) Cinc anys"
+      ],
+      "correct": 2,
+      "explanation": "Les infraccions molt greus prescriuen al cap de tres anys; les greus, al cap de dos anys; i les lleus, al cap de sis mesos.",
+      "sourceChunkId": "g4-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l06-q3",
+      "lessonId": "g4-l06",
+      "stem": "Què garanteix el procediment disciplinari (Decret 243/1995)?",
+      "options": [
+        "A) La presumpció d'innocència i els principis de legalitat, contradicció, audiència i proporcionalitat",
+        "B) Només la decisió del superior",
+        "C) La manca de proves",
+        "D) La presumpció de culpabilitat"
+      ],
+      "correct": 0,
+      "explanation": "El Reglament de règim disciplinari estableix el dret a la presumpció d'innocència i que els procediments han de garantir legalitat, contradicció, audiència i proporcionalitat.",
+      "sourceChunkId": "g4-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l07-q1",
+      "lessonId": "g4-l07",
+      "stem": "Quin article de la Constitució proclama la igualtat i no-discriminació per raó de sexe?",
+      "options": [
+        "A) L'article 14",
+        "B) L'article 103.3",
+        "C) L'article 149.1.18",
+        "D) L'article 9.2"
+      ],
+      "correct": 0,
+      "explanation": "L'article 14 CE proclama el dret a la igualtat i a la no-discriminació per raó de sexe; l'article 9.2 consagra la igualtat real i efectiva.",
+      "sourceChunkId": "g4-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l07-q2",
+      "lessonId": "g4-l07",
+      "stem": "Quina llei aprova la igualtat efectiva de dones i homes a l'Estat?",
+      "options": [
+        "A) La Llei orgànica 3/2007, de 22 de març",
+        "B) La Llei 17/2015",
+        "C) La Llei 53/1984",
+        "D) La Llei 39/2015"
+      ],
+      "correct": 0,
+      "explanation": "La Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes és la norma estatal; la Llei 17/2015 és la catalana.",
+      "sourceChunkId": "g4-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l07-q4",
+      "lessonId": "g4-l07",
+      "stem": "Què és un pla d'igualtat (art. 46)?",
+      "options": [
+        "A) Un conjunt ordenat de mesures després d'un diagnòstic de situació",
+        "B) Una sanció",
+        "C) Un registre",
+        "D) Una excedència"
+      ],
+      "correct": 0,
+      "explanation": "Els plans d'igualtat són un conjunt ordenat de mesures, adoptades després de fer un diagnòstic de situació, per assolir la igualtat de tracte i oportunitats.",
+      "sourceChunkId": "g4-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g4-l07-q3",
+      "lessonId": "g4-l07",
+      "stem": "Què suposa el principi d'igualtat de tracte (art. 3)?",
+      "options": [
+        "A) L'absència de discriminació directa o indirecta per raó de sexe",
+        "B) La preferència per les dones",
+        "C) La igualtat només en el treball",
+        "D) La discriminació positiva obligatòria"
+      ],
+      "correct": 0,
+      "explanation": "El principi d'igualtat de tracte suposa l'absència de qualsevol discriminació, directa o indirecta, per raó de sexe (article 3).",
+      "sourceChunkId": "g4-c017",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
