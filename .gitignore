@@ -20,3 +20,8 @@ app/ios/.symlinks/
 .DS_Store
 .idea/
 *.iml
+
+# Artefactos de tooling local (skills, índexos)
+.agents/
+.codegraph/
+skills-lock.json
