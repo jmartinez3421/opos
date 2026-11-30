@@ -1,0 +1,664 @@
+{
+  "unit": {
+    "id": "e7",
+    "block": "especific",
+    "title": "Normativa de protecció de la fauna salvatge",
+    "officialTopics": [],
+    "lessonIds": [
+      "e7-l01",
+      "e7-l02",
+      "e7-l03",
+      "e7-l04",
+      "e7-l05",
+      "e7-l06"
+    ],
+    "reviewQuestionIds": [
+      "e7-l01-q1",
+      "e7-l02-q1",
+      "e7-l03-q1",
+      "e7-l04-q1",
+      "e7-l05-q1",
+      "e7-l06-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e7-l01",
+      "unitId": "e7",
+      "order": 0,
+      "title": "Normativa de protecció de la fauna salvatge",
+      "minutes": 4,
+      "cards": [
+        "**Hi ha quatre marcs normatius: els tractats**\n\nHi ha **quatre marcs normatius**: els **tractats i convenis internacionals** ratificats per l'Estat, la **normativa comunitària** (europea), la **normativa estatal** (Llei 42/2007) i la **normativa autonòmica** (Llei de protecció dels animals i Decret 172/2022).\n**Convenis internacionals:** **Ramsar** (aiguamolls d'importància internacional), **Washington (CITES)** (comerç internacional d'espècies amenaçades), **Berna** (conservació de la vida silvestre i el medi natural d'Europa) i **Bonn** (espècies migratòries).\n**Normativa comunitària:** la **Directiva d'aus** (2009/147/CE) per a la conservació de les aus silvestres i la **Directiva d'hàbitats** (92/43/CEE) per a la conservació dels hàbitats naturals i de la fauna i flora silvestres. La **Llei estatal 42/2007** és el marc bàsic estatal."
+      ],
+      "keyPoints": [
+        "Hi ha quatre marcs normatius: tractats internacionals, normativa comunitària, estatal i autonòmica.",
+        "Convenis clau: Ramsar (aiguamolls), Washington/CITES (comerç), Berna (vida silvestre) i Bonn (migratòries).",
+        "Directiva d'aus (2009/147/CE) i Directiva d'hàbitats (92/43/CEE).",
+        "La Llei estatal 42/2007 és el marc bàsic del patrimoni natural i la biodiversitat."
+      ],
+      "examTraps": [
+        "No confondre el Conveni de Washington (CITES, comerç) amb el de Berna (conservació vida silvestre).",
+        "La Directiva d'aus protegeix aus, ous, nius i hàbitats; la d'hàbitats, hàbitats i espècies excepte aus."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e7-c001",
+          "heading": "7.1. Protecció de la fauna salvatge: normativa i regulació d’aplicació a"
+        },
+        {
+          "chunkId": "e7-c002",
+          "heading": "7.1.1.2. Normativa comunitària"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e7-l01-q1",
+        "e7-l01-q2",
+        "e7-l01-q4",
+        "e7-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e7-l02",
+      "unitId": "e7",
+      "order": 1,
+      "title": "Catàleg espanyol d'espècies amenaçades",
+      "minutes": 4,
+      "cards": [
+        "**Dins la Llista d'espècies silvestres en règim**\n\nDins la **Llista d'espècies silvestres en règim de protecció especial** hi ha el **Catàleg espanyol d'espècies amenaçades**, que recull els tàxons o poblacions amenaçades quan hi hagi informació tècnica o científica que ho aconselli.\nLes categories són: **en perill d'extinció** (la supervivència és poc probable si els factors causals continuen) i **vulnerable** (corre el risc de passar a en perill d'extinció en un futur immediat si no es corregeixen els factors adversos).\nLa **catalogació, descatalogació o canvi de categoria** l'ha de fer el ministeri competent, a proposta de la Comissió Estatal del Patrimoni Natural i de la Biodiversitat. Les **comunitats autònomes** poden establir catàlegs propis i **incrementar** el grau de protecció de les espècies."
+      ],
+      "keyPoints": [
+        "El Catàleg espanyol d'espècies amenaçades inclou tàxons en perill d'extinció i vulnerables.",
+        "Les categories són \"en perill d'extinció\" i \"vulnerable\".",
+        "La catalogació la fa el ministeri competent a proposta de la Comissió Estatal.",
+        "Les comunitats autònomes poden establir catàlegs propis i incrementar el grau de protecció."
+      ],
+      "examTraps": [
+        "No confondre \"en perill d'extinció\" (supervivència poc probable) amb \"vulnerable\" (risc futur).",
+        "Les comunitats poden incrementar el grau de protecció, no reduir-lo."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e7-c016",
+          "heading": "7.2.1. Introducció"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e7-l02-q1",
+        "e7-l02-q2",
+        "e7-l02-q4",
+        "e7-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e7-l03",
+      "unitId": "e7",
+      "order": 2,
+      "title": "Catàleg de fauna amenaçada de Catalunya",
+      "minutes": 4,
+      "cards": [
+        "**El Decret 172/2022, de 20 de setembre**\n\nEl **Decret 172/2022, de 20 de setembre**, aprova el **Catàleg de fauna salvatge autòctona amenaçada** de Catalunya, amb l'objecte de regular el catàleg, establir el llistat d'espècies en règim de protecció especial i regular els plans de recuperació i conservació.\nLes espècies es classifiquen en: **en perill d'extinció** (supervivència poc probable), **vulnerable** (risc de passar a en perill) i **extintes com a reproductores a Catalunya** (han deixat de reproduir-s'hi).\nPer a les espècies incloses s'han d'aprovar **plans de recuperació** (en perill d'extinció) i **plans de conservació** (vulnerables), en un termini màxim de **tres i cinc anys** respectivament des de la inclusió."
+      ],
+      "keyPoints": [
+        "El Decret 172/2022 aprova el Catàleg de fauna salvatge autòctona amenaçada de Catalunya.",
+        "Categories: en perill d'extinció, vulnerable i extintes com a reproductores a Catalunya.",
+        "Cal pla de recuperació (en perill) i pla de conservació (vulnerable).",
+        "Els plans s'aproven en 3 anys (recuperació) i 5 anys (conservació)."
+      ],
+      "examTraps": [
+        "No confondre el Catàleg espanyol (estatal) amb el Catàleg de Catalunya (Decret 172/2022).",
+        "Els plans de recuperació (en perill) s'aproven en 3 anys; els de conservació (vulnerable), en 5."
+      ],
+      "coversTopics": [
+        0,
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e7-c012",
+          "heading": "7.1.3.3. Catàleg de Fauna Amenaçada de Catalunya"
+        },
+        {
+          "chunkId": "e7-c013",
+          "heading": "7.1.3.3. Catàleg de Fauna Amenaçada de Catalunya"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Decret 172/2022 (Catàleg de fauna salvatge autòctona amenaçada)",
+          "issue": "modificada",
+          "note": "Cal contrastar la vigència i les categories.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e7-l03-q1",
+        "e7-l03-q2",
+        "e7-l03-q4",
+        "e7-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e7-l04",
+      "unitId": "e7",
+      "order": 3,
+      "title": "Prohibicions de fauna salvatge",
+      "minutes": 4,
+      "cards": [
+        "**L'article 54 de la Llei 42/2007 prohibeix**\n\nL'**article 54 de la Llei 42/2007** prohibeix donar mort, danyar, molestar o inquietar intencionadament els animals silvestres, així com la seva captura en viu, la destrucció o recol·lecció de nius, cries o ous, i la possessió, transport, trànsit i comerç d'exemplars vius o morts o de les seves restes.\nEs prohibeixen els **procediments massius o no selectius** per a la captura o mort d'animals (annex VII de la Llei 42/2007): armes automàtiques, verins i esquers enverinats, vesc, explosius, xarxes, paranys, etc. També es prohibeix l'**alliberament no autoritzat** d'espècies al·lòctones o domèstiques al medi natural.",
+        "**Respecte de les espècies protegides, es prohibeix**\n\nRespecte de les **espècies protegides**, es prohibeix matar-les, capturar-les, perseguir-les o molestar-les, i pertorbar els espais de concentració, cria, muda, hivernada i descans de les espècies migratòries."
+      ],
+      "keyPoints": [
+        "Es prohibeix matar, danyar, molestar o capturar animals silvestres (art. 54 Llei 42/2007).",
+        "Prohibició de destruir nius, cries o ous, i de posseir, transportar o comerciar exemplars.",
+        "Es prohibeixen els procediments massius o no selectius (annex VII).",
+        "Es prohibeix l'alliberament no autoritzat d'espècies al·lòctones o domèstiques al medi natural."
+      ],
+      "examTraps": [
+        "No confondre les prohibicions genèriques (totes les espècies) amb les específiques de fauna protegida.",
+        "Els procediments prohibits inclouen armes automàtiques, verins, vesc i mitjans de transport."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e7-c017",
+          "heading": "7.3.1.1. Prohibicions genèriques, relacionades amb totes les espècies silvestres autòctones"
+        },
+        {
+          "chunkId": "e7-c018",
+          "heading": "7.3.1.4. Procediments de caça i de pesca prohibits"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e7-l04-q1",
+        "e7-l04-q2",
+        "e7-l04-q4",
+        "e7-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e7-l05",
+      "unitId": "e7",
+      "order": 4,
+      "title": "Autoritzacions de fauna salvatge",
+      "minutes": 4,
+      "cards": [
+        "**Es poden fer controls de poblacions d'animals**\n\nEs poden fer **controls de poblacions** d'animals considerats perjudicials o nocius, sempre que no siguin espècies protegides. El departament competent pot autoritzar motivadament i de manera excepcional la captura o control d'espècies protegides quan no hi hagi cap altre mètode per evitar-ne els danys.\nLa **captura en viu** s'autoritza, en condicions controlades, amb finalitats científiques, culturals, de reproducció en captivitat, de repoblació o reintroducció. La **filmació d'escenes fictícies de crueltat** requereix autorització prèvia per garantir que el dany sigui simulat.\nLa **caça selectiva temporal** només es pot autoritzar si cal reduir la població d'una espècie protegida en interès de la protecció d'altres espècies o per prevenir danys importants, amb caràcter extraordinari i informe que garanteixi que no es perjudica l'espècie."
+      ],
+      "keyPoints": [
+        "Es poden autoritzar controls de poblacions d'animals perjudicials (no protegides).",
+        "La captura en viu s'autoritza per a finalitats científiques, culturals, cria o reintroducció.",
+        "La filmació d'escenes fictícies de crueltat requereix autorització prèvia.",
+        "La caça selectiva temporal només per protegir altres espècies o prevenir danys."
+      ],
+      "examTraps": [
+        "No confondre control de poblacions (perjudicials) amb captura d'espècies protegides (excepcional i motivada).",
+        "La possessió de fauna no autòctona requereix autorització prèvia."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e7-c021",
+          "heading": "7.3.2.2. Autoritzacions"
+        },
+        {
+          "chunkId": "e7-c022",
+          "heading": "7.3.2.2. Autoritzacions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e7-l05-q1",
+        "e7-l05-q2",
+        "e7-l05-q4",
+        "e7-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e7-l06",
+      "unitId": "e7",
+      "order": 5,
+      "title": "Fauna salvatge autòctona i no autòctona",
+      "minutes": 4,
+      "cards": [
+        "**La regulació de la fauna salvatge autòctona**\n\nLa regulació de la fauna salvatge autòctona i no autòctona es troba al **títol V del text refós** de la Llei de protecció dels animals. Diverses activitats es regeixen per normes que despleguen aquest text: **taxidèrmia, falconeria, certàmens i concentracions, manteniment en captivitat i activitats fotogràfiques, científiques i esportives**.\n**Taxidèrmia:** el departament competent pot autoritzar la dissecació i la permanència en centres científics, culturals o educatius. Als particulars només es permet si es demostra la **mort natural** i amb autorització prèvia. Tots els tallers han d'inscriure's al **Registre de tallers de taxidermistes**.",
+        "**La possessió de fauna salvatge no autòctona**\n\nLa **possessió de fauna salvatge no autòctona** perillosa requereix **autorització prèvia** del departament competent. La **falconeria** i altres activitats tenen la seva pròpia regulació (per exemple, llicència de tipus B per a la caça amb falcons)."
+      ],
+      "keyPoints": [
+        "La fauna salvatge autòctona i no autòctona es regula al títol V del text refós.",
+        "Activitats regulades: taxidèrmia, falconeria, certàmens, captiveri i activitats fotogràfiques/científiques/esportives.",
+        "La taxidèrmia requereix autorització i inscripció al Registre de tallers.",
+        "La possessió de fauna no autòctona perillosa requereix autorització prèvia."
+      ],
+      "examTraps": [
+        "No confondre fauna salvatge autòctona (originària) amb no autòctona (originària de fora).",
+        "La taxidèrmia de particulars només es permet amb mort natural demostrada i autorització."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e7-c023",
+          "heading": "7.4. Fauna salvatge autòctona i no autòctona"
+        },
+        {
+          "chunkId": "e7-c024",
+          "heading": "7.4.3. Falconeria"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e7-l06-q1",
+        "e7-l06-q2",
+        "e7-l06-q4",
+        "e7-l06-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e7-l01-q1",
+      "lessonId": "e7-l01",
+      "stem": "Quin conveni protegeix els aiguamolls d'importància internacional?",
+      "options": [
+        "A) El Conveni de Ramsar",
+        "B) El Conveni de Washington",
+        "C) El Conveni de Berna",
+        "D) El Conveni de Bonn"
+      ],
+      "correct": 0,
+      "explanation": "El Conveni de Ramsar (1971) se centra en la protecció dels aiguamolls d'importància internacional com a hàbitat d'ocells aquàtics.",
+      "sourceChunkId": "e7-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l01-q2",
+      "lessonId": "e7-l01",
+      "stem": "Quin conveni regula el comerç internacional d'espècies amenaçades?",
+      "options": [
+        "A) El Conveni de Washington (CITES)",
+        "B) El de Ramsar",
+        "C) El de Berna",
+        "D) El de Bonn"
+      ],
+      "correct": 0,
+      "explanation": "El Conveni de Washington (CITES, 1973) és el conveni sobre el comerç internacional d'espècies amenaçades de fauna i flora.",
+      "sourceChunkId": "e7-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l01-q4",
+      "lessonId": "e7-l01",
+      "stem": "Quina directiva protegeix les aus silvestres?",
+      "options": [
+        "A) La Directiva d'aus (2009/147/CE)",
+        "B) La Directiva d'hàbitats",
+        "C) La Llei 42/2007",
+        "D) El Conveni de Bonn"
+      ],
+      "correct": 0,
+      "explanation": "La Directiva 2009/147/CE, relativa a la conservació de les aus, estableix un règim general de protecció i gestió de les aus silvestres.",
+      "sourceChunkId": "e7-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l01-q3",
+      "lessonId": "e7-l01",
+      "stem": "Quina és la llei estatal bàsica del patrimoni natural i la biodiversitat?",
+      "options": [
+        "A) La Llei 42/2007",
+        "B) La Llei 39/2015",
+        "C) La Llei 7/2023",
+        "D) La Llei 12/1985"
+      ],
+      "correct": 0,
+      "explanation": "La Llei estatal 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat és el marc bàsic estatal.",
+      "sourceChunkId": "e7-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l02-q1",
+      "lessonId": "e7-l02",
+      "stem": "Quines categories té el Catàleg espanyol d'espècies amenaçades?",
+      "options": [
+        "A) En perill d'extinció i vulnerable",
+        "B) Greu i lleu",
+        "C) Protegida i lliure",
+        "D) Autòctona i introduïda"
+      ],
+      "correct": 0,
+      "explanation": "Les categories són \"en perill d'extinció\" i \"vulnerable\".",
+      "sourceChunkId": "e7-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l02-q2",
+      "lessonId": "e7-l02",
+      "stem": "Què significa \"vulnerable\"?",
+      "options": [
+        "A) Que corre el risc de passar a en perill d'extinció si no es corregeixen els factors",
+        "B) Que ja és extinta",
+        "C) Que no té protecció",
+        "D) Que és introduïda"
+      ],
+      "correct": 0,
+      "explanation": "\"Vulnerable\" és el tàxon o població que corre el risc de passar a la categoria d'en perill d'extinció en un futur immediat si els factors adversos no són corregits.",
+      "sourceChunkId": "e7-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l02-q4",
+      "lessonId": "e7-l02",
+      "stem": "Què poden fer les comunitats autònomes respecte del Catàleg espanyol?",
+      "options": [
+        "A) Incrementar el grau de protecció",
+        "B) Reduir-lo",
+        "C) Eliminar-lo",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Les comunitats autònomes poden establir catàlegs propis i incrementar el grau de protecció de les espècies del Catàleg espanyol, incloent-les en una categoria superior.",
+      "sourceChunkId": "e7-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l02-q3",
+      "lessonId": "e7-l02",
+      "stem": "Qui cataloga les espècies al Catàleg espanyol?",
+      "options": [
+        "A) El ministeri competent, a proposta de la Comissió Estatal",
+        "B) Els ajuntaments",
+        "C) La Unió Europea",
+        "D) Els particulars"
+      ],
+      "correct": 0,
+      "explanation": "La catalogació, descatalogació o canvi de categoria l'ha de fer el ministeri competent, a proposta de la Comissió Estatal del Patrimoni Natural i de la Biodiversitat.",
+      "sourceChunkId": "e7-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l03-q1",
+      "lessonId": "e7-l03",
+      "stem": "Quina norma aprova el Catàleg de fauna amenaçada de Catalunya?",
+      "options": [
+        "A) El Decret 172/2022",
+        "B) La Llei 39/2015",
+        "C) El Decret 266/2007",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 172/2022, de 20 de setembre, aprova el Catàleg de fauna salvatge autòctona amenaçada de Catalunya.",
+      "sourceChunkId": "e7-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l03-q2",
+      "lessonId": "e7-l03",
+      "stem": "Quines categories té el Catàleg de Catalunya?",
+      "options": [
+        "A) En perill d'extinció, vulnerable i extintes com a reproductores",
+        "B) Greu i lleu",
+        "C) Protegida i lliure",
+        "D) Autòctona i introduïda"
+      ],
+      "correct": 0,
+      "explanation": "Les categories són en perill d'extinció, vulnerable i extintes com a reproductores a Catalunya.",
+      "sourceChunkId": "e7-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l03-q4",
+      "lessonId": "e7-l03",
+      "stem": "Quin pla correspon a una espècie en perill d'extinció?",
+      "options": [
+        "A) Pla de recuperació",
+        "B) Pla de conservació",
+        "C) Cap pla",
+        "D) Pla de caça"
+      ],
+      "correct": 0,
+      "explanation": "Per a les espècies en perill d'extinció s'ha d'aprovar un pla de recuperació (en 3 anys); per a les vulnerables, un pla de conservació (en 5 anys).",
+      "sourceChunkId": "e7-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l03-q3",
+      "lessonId": "e7-l03",
+      "stem": "Quan s'ha d'aprovar el pla de recuperació des de la inclusió?",
+      "options": [
+        "A) En 3 anys",
+        "B) En 5 anys",
+        "C) En 10 anys",
+        "D) No hi ha termini"
+      ],
+      "correct": 0,
+      "explanation": "Els plans de recuperació s'han d'aprovar en un termini màxim de tres anys des de la inclusió (els de conservació, en cinc).",
+      "sourceChunkId": "e7-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l04-q1",
+      "lessonId": "e7-l04",
+      "stem": "Què prohibeix l'art. 54 de la Llei 42/2007?",
+      "options": [
+        "A) Matar, danyar, molestar o capturar animals silvestres",
+        "B) Protegir la fauna",
+        "C) Observació d'aus",
+        "D) La caça autoritzada"
+      ],
+      "correct": 0,
+      "explanation": "L'art. 54 prohibeix donar mort, danyar, molestar o capturar els animals silvestres, i la recol·lecció de nius, cries o ous.",
+      "sourceChunkId": "e7-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l04-q2",
+      "lessonId": "e7-l04",
+      "stem": "Què es prohibeix utilitzar per capturar animals?",
+      "options": [
+        "A) Procediments massius o no selectius (verins, armes automàtiques, etc.)",
+        "B) Pràctiques selectives autoritzades",
+        "C) La pesca amb canya",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeixen els procediments massius o no selectius (annex VII): armes automàtiques, verins, vesc, explosius, xarxes, paranys, etc.",
+      "sourceChunkId": "e7-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l04-q4",
+      "lessonId": "e7-l04",
+      "stem": "Què es prohibeix respecte a l'alliberament d'espècies?",
+      "options": [
+        "A) L'alliberament no autoritzat d'espècies al·lòctones o domèstiques",
+        "B) Tot alliberament",
+        "C) Només el d'aus",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Queda prohibit l'alliberament no autoritzat d'exemplars d'espècies al·lòctones i autòctones de fauna, o d'animals domèstics, al medi natural.",
+      "sourceChunkId": "e7-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l04-q3",
+      "lessonId": "e7-l04",
+      "stem": "Què es prohibeix respecte als nius i cries?",
+      "options": [
+        "A) La seva destrucció, dany, recol·lecció i retenció",
+        "B) Protegir-los",
+        "C) Res",
+        "D) Només tocar-los"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix la destrucció, el dany, la recol·lecció i la retenció dels nius, cries o ous (encara buits).",
+      "sourceChunkId": "e7-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l05-q1",
+      "lessonId": "e7-l05",
+      "stem": "Què es pot autoritzar respecte als animals perjudicials?",
+      "options": [
+        "A) Controls de poblacions (no protegides)",
+        "B) La seva protecció estricta",
+        "C) Res",
+        "D) La venda"
+      ],
+      "correct": 0,
+      "explanation": "Es poden fer controls específics de poblacions d'animals perjudicials o nocius, sempre que no siguin exemplars d'espècies protegides.",
+      "sourceChunkId": "e7-c021",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l05-q2",
+      "lessonId": "e7-l05",
+      "stem": "Per què es pot autoritzar la captura en viu?",
+      "options": [
+        "A) Per a finalitats científiques, culturals, cria o reintroducció",
+        "B) Per vendre",
+        "C) Per menjar",
+        "D) No es pot"
+      ],
+      "correct": 0,
+      "explanation": "La captura en viu s'autoritza en condicions controlades amb finalitats científiques, culturals, de reproducció en captivitat, de repoblació o reintroducció.",
+      "sourceChunkId": "e7-c021",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l05-q4",
+      "lessonId": "e7-l05",
+      "stem": "Què requereix la filmació d'escenes fictícies de crueltat?",
+      "options": [
+        "A) Autorització prèvia per garantir que el dany sigui simulat",
+        "B) Res",
+        "C) Un permís d'armes",
+        "D) Una llicència de caça"
+      ],
+      "correct": 0,
+      "explanation": "La filmació d'escenes fictícies de crueltat, maltractament o sofriment d'animals requereix l'autorització prèvia de l'Administració per garantir que el dany sigui simulat.",
+      "sourceChunkId": "e7-c021",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l05-q3",
+      "lessonId": "e7-l05",
+      "stem": "Quan es pot autoritzar la caça selectiva temporal?",
+      "options": [
+        "A) Només per protegir altres espècies o prevenir danys importants",
+        "B) Sempre",
+        "C) Mai",
+        "D) Per vendre"
+      ],
+      "correct": 0,
+      "explanation": "La caça selectiva temporal només es pot autoritzar si cal reduir la població d'una espècie protegida en interès de la protecció d'altres espècies o per prevenir danys importants a conreus, ramats o forests.",
+      "sourceChunkId": "e7-c021",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l06-q1",
+      "lessonId": "e7-l06",
+      "stem": "Quines activitats es regulen a la fauna salvatge autòctona i no autòctona?",
+      "options": [
+        "A) Taxidèrmia, falconeria, certàmens, captiveri i activitats fotogràfiques",
+        "B) Només la caça",
+        "C) Només la pesca",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Es regulen la taxidèrmia, la falconeria, els certàmens i concentracions, el manteniment en captivitat i les activitats fotogràfiques, científiques i esportives.",
+      "sourceChunkId": "e7-c023",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l06-q2",
+      "lessonId": "e7-l06",
+      "stem": "Què cal per a la taxidèrmia a particulars?",
+      "options": [
+        "A) Demostrar la mort natural i autorització prèvia",
+        "B) Res",
+        "C) Només DNI",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Als particulars només es permet la dissecació si es demostra la mort natural de l'animal i amb autorització prèvia del departament competent.",
+      "sourceChunkId": "e7-c023",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l06-q4",
+      "lessonId": "e7-l06",
+      "stem": "Què requereix la possessió de fauna salvatge no autòctona perillosa?",
+      "options": [
+        "A) Autorització prèvia",
+        "B) Res",
+        "C) Una llicència de caça",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Les persones propietàries de fauna salvatge no autòctona que es determinin per reglament han de tenir l'autorització prèvia del departament competent.",
+      "sourceChunkId": "e7-c023",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e7-l06-q3",
+      "lessonId": "e7-l06",
+      "stem": "On s'inscriuen els tallers de taxidèrmia?",
+      "options": [
+        "A) Al Registre de tallers de taxidermistes",
+        "B) Al Registre civil",
+        "C) A l'Ajuntament",
+        "D) No cal inscripció"
+      ],
+      "correct": 0,
+      "explanation": "Totes les institucions, tallers i persones que practiquen taxidèrmia han d'inscriure's obligatòriament al Registre de tallers de taxidermistes.",
+      "sourceChunkId": "e7-c023",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
