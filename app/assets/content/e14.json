@@ -1,0 +1,540 @@
+{
+  "unit": {
+    "id": "e14",
+    "block": "especific",
+    "title": "Normativa i categories d'espais naturals",
+    "officialTopics": [],
+    "lessonIds": [
+      "e14-l01",
+      "e14-l02",
+      "e14-l03",
+      "e14-l04",
+      "e14-l05"
+    ],
+    "reviewQuestionIds": [
+      "e14-l01-q1",
+      "e14-l02-q1",
+      "e14-l03-q1",
+      "e14-l04-q1",
+      "e14-l05-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e14-l01",
+      "unitId": "e14",
+      "order": 0,
+      "title": "Normativa i categories d'espais naturals",
+      "minutes": 3,
+      "cards": [
+        "**La Llei estatal 42/2007, del patrimoni natural**\n\nLa **Llei estatal 42/2007**, del patrimoni natural i de la biodiversitat, estableix **cinc categories** d'espais naturals: **parcs naturals, reserves naturals, àrees marines protegides, monuments naturals i paisatges protegits**. Inclou també els espais protegits de Natura 2000 i les àrees protegides per instruments internacionals.\nPel que fa a l'àmbit marí, la **Llei estatal 41/2010, de protecció del medi marí**, transposa la Directiva 2008/56/CE i crea formalment la xarxa d'**àrees marines protegides**.\nLa **Directiva d'hàbitats** crea la **Xarxa Natura 2000** per conservar els hàbitats naturals i les espècies. La Directiva marc (2008/56/CE) promou el bon estat ambiental del medi marí."
+      ],
+      "keyPoints": [
+        "La Llei 42/2007 estableix cinc categories d'espais naturals protegits.",
+        "Categories: parcs naturals, reserves naturals, àrees marines protegides, monuments naturals i paisatges protegits.",
+        "Inclou els espais Natura 2000 i les àrees protegides per instruments internacionals.",
+        "La Llei 41/2010 protegeix el medi marí i crea la xarxa d'àrees marines protegides."
+      ],
+      "examTraps": [
+        "No oblidar les àrees marines protegides com a categoria.",
+        "La Llei 42/2007 inclou també els espais Natura 2000."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e14-c001",
+          "heading": "14.1. Protecció dels espais naturals terrestres i marítims: normativa i regulació d’aplicació a Catalunya"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e14-l01-q1",
+        "e14-l01-q2",
+        "e14-l01-q4",
+        "e14-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e14-l02",
+      "unitId": "e14",
+      "order": 1,
+      "title": "Sistema d'Espais Naturals Protegits i ENPE",
+      "minutes": 4,
+      "cards": [
+        "**El Sistema d'Espais Naturals Protegits de Catalunya**\n\nEl **Sistema d'Espais Naturals Protegits de Catalunya** té origen a la **Llei 12/1985, d'espais naturals**, que definia figures de protecció especial (parc nacional, paratges naturals d'interès nacional, reserves naturals i parcs naturals), anomenades **espais naturals de protecció especial (ENPE)**.\nEls **ENPE** són: **parcs nacionals**, **paratges naturals d'interès nacional**, **reserves naturals** i **parcs naturals**. Actualment a Catalunya hi ha **86 ENPE**: 1 parc nacional, 14 parcs naturals, 64 reserves naturals i 7 paratges naturals d'interès nacional.\nTots els espais naturals d'especial protecció declarats formen part del **PEIN** (Pla d'espais d'interès natural). El Sistema és una peça cabdal per a la conservació de la biodiversitat."
+      ],
+      "keyPoints": [
+        "El Sistema d'Espais Naturals Protegits de Catalunya té origen a la Llei 12/1985.",
+        "Els ENPE són: parcs nacionals, paratges naturals d'interès nacional, reserves naturals i parcs naturals.",
+        "A Catalunya hi ha 86 ENPE (1 parc nacional, 14 parcs naturals, 64 reserves, 7 paratges).",
+        "Tots els ENPE declarats formen part del PEIN."
+      ],
+      "examTraps": [
+        "No confondre parc nacional (declarat per llei de les Corts) amb parc natural (decret del Govern).",
+        "Tots els ENPE formen part del PEIN."
+      ],
+      "coversTopics": [
+        1,
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e14-c002",
+          "heading": "14.1.2. Els espais naturals protegits: el Sistema d’Espais Naturals Protegits de Catalunya"
+        },
+        {
+          "chunkId": "e14-c003",
+          "heading": "14.1.3. Espais naturals de protecció especial (ENPE)"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e14-l02-q1",
+        "e14-l02-q2",
+        "e14-l02-q4",
+        "e14-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e14-l03",
+      "unitId": "e14",
+      "order": 2,
+      "title": "Reserves naturals i parcs nacionals",
+      "minutes": 3,
+      "cards": [
+        "**Les reserves naturals són espais d'extensió reduïda**\n\nLes **reserves naturals** són espais d'**extensió reduïda** i interès científic, declarades per preservar íntegrament els ecosistemes. Es declaren per **llei** (reserva integral) o per **decret del Consell Executiu** (reserva parcial).\nLes **reserves naturals integrals** preserven tots els sistemes naturals de qualsevol intervenció humana; només s'hi permeten activitats de recerca i divulgació, amb accés rigorosament controlat. A Catalunya hi ha **6 reserves naturals integrals**.\nEls **parcs nacionals** es declaren per **llei de les Corts Generals** (Llei 30/2014). S'hi prohibeix la caça, la captura, les activitats extractives i qualsevol obra, llevat de les necessàries per al parc o autoritzades extraordinàriament pel Consell Executiu."
+      ],
+      "keyPoints": [
+        "Les reserves naturals són d'extensió reduïda i interès científic; es declaren per llei (integrals) o decret (parcials).",
+        "Les reserves integrals preserven els sistemes naturals de qualsevol intervenció (només recerca i divulgació).",
+        "A Catalunya hi ha 6 reserves naturals integrals.",
+        "Els parcs nacionals es declaren per llei de les Corts Generals."
+      ],
+      "examTraps": [
+        "No confondre reserva integral (llei) amb parcial (decret).",
+        "Als parcs nacionals es prohibeix la caça i l'extracció."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e14-c004",
+          "heading": "14.1.3.3. Reserves naturals"
+        },
+        {
+          "chunkId": "e14-c003",
+          "heading": "14.1.3. Espais naturals de protecció especial (ENPE)"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e14-l03-q1",
+        "e14-l03-q2",
+        "e14-l03-q4",
+        "e14-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e14-l04",
+      "unitId": "e14",
+      "order": 3,
+      "title": "Pla d'espais d'interès natural (PEIN)",
+      "minutes": 3,
+      "cards": [
+        "**El PEIN es va aprovar pel Decret**\n\nEl **PEIN** es va aprovar pel **Decret 328/1992, de 14 de desembre**. És un **pla territorial sectorial** que es vincula amb altres instruments derivats de la Llei de política territorial i esdevé un instrument de desplegament del Pla territorial general de Catalunya.\nLes seves determinacions tenen **caràcter vinculant** per a tots els altres instruments de planificació física del territori. Estableix un **règim de protecció bàsic** aplicable a la totalitat del seu àmbit.\nAquest règim es completa per dues vies: la **formulació de plans especials de protecció** del medi natural i del paisatge, i la **declaració d'espais de protecció especial** (parcs, reserves, etc.), que passen a tenir regulació i gestió pròpies."
+      ],
+      "keyPoints": [
+        "El PEIN es va aprovar pel Decret 328/1992.",
+        "És un pla territorial sectorial amb caràcter vinculant.",
+        "Estableix un règim de protecció bàsic a tot el seu àmbit.",
+        "Es completa amb plans especials de protecció i amb la declaració d'ENPE."
+      ],
+      "examTraps": [
+        "No confondre el PEIN (pla territorial) amb els ENPE (figures de protecció).",
+        "Les determinacions del PEIN són vinculants per a altres instruments."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e14-c008",
+          "heading": "14.1.4. Pla d’espais d’interès natural (PEIN)"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e14-l04-q1",
+        "e14-l04-q2",
+        "e14-l04-q4",
+        "e14-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e14-l05",
+      "unitId": "e14",
+      "order": 4,
+      "title": "Xarxa Natura 2000 (LIC, ZEC, ZEPA)",
+      "minutes": 3,
+      "cards": [
+        "**La Xarxa Natura 2000 és la xarxa**\n\nLa **Xarxa Natura 2000** és la xarxa ecològica europea de zones d'especial conservació, creada per la **Directiva d'hàbitats**, amb hàbitats i espècies d'interès comunitari (annexos I i II) que requereixen **ZEC**.\nLes **ZEC** es designen a partir dels **llocs d'importància comunitària (LIC)**, de protecció temporal, que es converteixen en ZEC de protecció definitiva. Les **ZEPA** es designen per la **Directiva d'aus**.\nLes **comunitats autònomes** són competents en el desplegament de la Xarxa Natura 2000 i, en declarar les ZEC, han de fixar les **mesures de conservació** necessàries (plans o instruments de gestió) per mantenir els espais en estat de conservació favorable."
+      ],
+      "keyPoints": [
+        "La Xarxa Natura 2000 la formen les ZEC i les ZEPA.",
+        "Les ZEC es designen a partir dels LIC (annex I i II de la Directiva d'hàbitats).",
+        "Les ZEPA es designen per la Directiva d'aus.",
+        "Les CCAA són competents en el desplegament i fixen les mesures de conservació."
+      ],
+      "examTraps": [
+        "No confondre LIC (temporal) amb ZEC (definitiva); els LIC es converteixen en ZEC.",
+        "La Xarxa Natura 2000 = ZEC + ZEPA."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "e14-c010",
+          "heading": "14.1.5. Xarxa Natura 2000"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e14-l05-q1",
+        "e14-l05-q2",
+        "e14-l05-q4",
+        "e14-l05-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e14-l01-q1",
+      "lessonId": "e14-l01",
+      "stem": "Quina llei estableix les categories d'espais naturals?",
+      "options": [
+        "A) La Llei 42/2007",
+        "B) La Llei 39/2015",
+        "C) La Llei 12/1985",
+        "D) El RD 137/1993"
+      ],
+      "correct": 0,
+      "explanation": "La Llei estatal 42/2007 estableix cinc categories d'espais naturals (parcs naturals, reserves naturals, àrees marines protegides, monuments naturals i paisatges protegits).",
+      "sourceChunkId": "e14-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l01-q2",
+      "lessonId": "e14-l01",
+      "stem": "Quina llei crea les àrees marines protegides?",
+      "options": [
+        "A) La Llei 41/2010 de protecció del medi marí",
+        "B) La Llei 42/2007",
+        "C) La Llei 12/1985",
+        "D) La Llei 39/2015"
+      ],
+      "correct": 0,
+      "explanation": "La Llei estatal 41/2010, de 29 de desembre, de protecció del medi marí crea formalment la xarxa d'àrees marines protegides.",
+      "sourceChunkId": "e14-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l01-q4",
+      "lessonId": "e14-l01",
+      "stem": "Què crea la Directiva d'hàbitats?",
+      "options": [
+        "A) La Xarxa Natura 2000",
+        "B) Les ZEPA només",
+        "C) Els PORN",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La Directiva d'hàbitats crea la Xarxa Natura 2000 per conservar els hàbitats naturals i les espècies.",
+      "sourceChunkId": "e14-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l01-q3",
+      "lessonId": "e14-l01",
+      "stem": "Quines categories inclou la Llei 42/2007?",
+      "options": [
+        "A) Parcs naturals, reserves naturals, àrees marines, monuments naturals i paisatges protegits",
+        "B) Només parcs",
+        "C) Només reserves",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Les cinc categories són parcs naturals, reserves naturals, àrees marines protegides, monuments naturals i paisatges protegits.",
+      "sourceChunkId": "e14-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l02-q1",
+      "lessonId": "e14-l02",
+      "stem": "Quina llei origina el Sistema d'Espais Naturals Protegits?",
+      "options": [
+        "A) La Llei 12/1985 d'espais naturals",
+        "B) La Llei 42/2007",
+        "C) La Llei 39/2015",
+        "D) El RD 137/1993"
+      ],
+      "correct": 0,
+      "explanation": "El Sistema d'Espais Naturals Protegits de Catalunya té origen a la Llei 12/1985, d'espais naturals.",
+      "sourceChunkId": "e14-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l02-q2",
+      "lessonId": "e14-l02",
+      "stem": "Quins són els ENPE?",
+      "options": [
+        "A) Parcs nacionals, paratges, reserves i parcs naturals",
+        "B) Només parcs",
+        "C) Només reserves",
+        "D) ZEPA i LIC"
+      ],
+      "correct": 0,
+      "explanation": "Els ENPE són parcs nacionals, paratges naturals d'interès nacional, reserves naturals i parcs naturals.",
+      "sourceChunkId": "e14-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l02-q4",
+      "lessonId": "e14-l02",
+      "stem": "Quants ENPE hi ha a Catalunya?",
+      "options": [
+        "A) 86",
+        "B) 25",
+        "C) 14",
+        "D) 200"
+      ],
+      "correct": 0,
+      "explanation": "Hi ha 86 ENPE: 1 parc nacional, 14 parcs naturals, 64 reserves naturals i 7 paratges naturals d'interès nacional.",
+      "sourceChunkId": "e14-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l02-q3",
+      "lessonId": "e14-l02",
+      "stem": "Els ENPE formen part de:",
+      "options": [
+        "A) El PEIN",
+        "B) La Xarxa Natura 2000 només",
+        "C) Cap pla",
+        "D) El PORN"
+      ],
+      "correct": 0,
+      "explanation": "Tots els espais naturals d'especial protecció declarats formen part del PEIN (Pla d'espais d'interès natural).",
+      "sourceChunkId": "e14-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l03-q1",
+      "lessonId": "e14-l03",
+      "stem": "Com es declara una reserva natural integral?",
+      "options": [
+        "A) Per llei",
+        "B) Per decret",
+        "C) Per ordre",
+        "D) Per acord municipal"
+      ],
+      "correct": 0,
+      "explanation": "La declaració de reserves naturals es fa per llei quan és reserva integral i per decret del Consell Executiu quan és reserva parcial.",
+      "sourceChunkId": "e14-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l03-q2",
+      "lessonId": "e14-l03",
+      "stem": "Què es permet a les reserves naturals integrals?",
+      "options": [
+        "A) Només recerca i divulgació",
+        "B) La caça",
+        "C) L'extracció",
+        "D) Qualsevol activitat"
+      ],
+      "correct": 0,
+      "explanation": "A les reserves integrals només s'hi permeten activitats d'investigació científica i de divulgació; l'accessibilitat està rigorosament controlada.",
+      "sourceChunkId": "e14-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l03-q4",
+      "lessonId": "e14-l03",
+      "stem": "Com es declaren els parcs nacionals?",
+      "options": [
+        "A) Per llei de les Corts Generals",
+        "B) Per decret",
+        "C) Per ordre",
+        "D) Per acord municipal"
+      ],
+      "correct": 0,
+      "explanation": "La declaració de parc nacional s'ha de fer per una llei de les Corts Generals (Llei 30/2014).",
+      "sourceChunkId": "e14-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l03-q3",
+      "lessonId": "e14-l03",
+      "stem": "Quantes reserves naturals integrals hi ha a Catalunya?",
+      "options": [
+        "A) 6",
+        "B) 14",
+        "C) 1",
+        "D) 64"
+      ],
+      "correct": 0,
+      "explanation": "A Catalunya hi ha 6 reserves naturals integrals (Cap de Creus, Cap de Norfeu, 3 als Aiguamolls de l'Empordà i les Illes Medes).",
+      "sourceChunkId": "e14-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l04-q1",
+      "lessonId": "e14-l04",
+      "stem": "Quina norma aprova el PEIN?",
+      "options": [
+        "A) El Decret 328/1992",
+        "B) La Llei 12/1985",
+        "C) La Llei 42/2007",
+        "D) El RD 137/1993"
+      ],
+      "correct": 0,
+      "explanation": "El PEIN va ser aprovat pel Decret 328/1992, de 14 de desembre.",
+      "sourceChunkId": "e14-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l04-q2",
+      "lessonId": "e14-l04",
+      "stem": "Quin caràcter tenen les determinacions del PEIN?",
+      "options": [
+        "A) Vinculant per a altres instruments",
+        "B) Orientatiu",
+        "C) Cap",
+        "D) Només per a l'Estat"
+      ],
+      "correct": 0,
+      "explanation": "Les determinacions del PEIN tenen caràcter vinculant per a tots els altres instruments de planificació física del territori.",
+      "sourceChunkId": "e14-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l04-q4",
+      "lessonId": "e14-l04",
+      "stem": "Què estableix el PEIN a tot el seu àmbit?",
+      "options": [
+        "A) Un règim de protecció bàsic",
+        "B) Res",
+        "C) Una zona urbanitzable",
+        "D) Un PERI"
+      ],
+      "correct": 0,
+      "explanation": "Les normes del PEIN estableixen un règim de protecció bàsic aplicable a la totalitat del seu àmbit.",
+      "sourceChunkId": "e14-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l04-q3",
+      "lessonId": "e14-l04",
+      "stem": "Com es completa el règim del PEIN?",
+      "options": [
+        "A) Amb plans especials i declaració d'ENPE",
+        "B) Amb res",
+        "C) Amb una llei estatal",
+        "D) Amb un registre"
+      ],
+      "correct": 0,
+      "explanation": "El règim es completa amb plans especials de protecció del medi natural i del paisatge i amb la declaració d'espais de protecció especial.",
+      "sourceChunkId": "e14-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l05-q1",
+      "lessonId": "e14-l05",
+      "stem": "Qui forma la Xarxa Natura 2000?",
+      "options": [
+        "A) ZEC i ZEPA",
+        "B) Només LIC",
+        "C) Només ENPE",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La Xarxa Natura 2000 és formada per les zones d'especial conservació (ZEC) i les zones d'especial protecció per a les aus (ZEPA).",
+      "sourceChunkId": "e14-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l05-q2",
+      "lessonId": "e14-l05",
+      "stem": "D'on provenen les ZEC?",
+      "options": [
+        "A) Dels LIC",
+        "B) De les ZEPA",
+        "C) Dels PORN",
+        "D) De res"
+      ],
+      "correct": 0,
+      "explanation": "Les ZEC es designen a partir dels llocs d'importància comunitària (LIC), que es converteixen en ZEC.",
+      "sourceChunkId": "e14-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l05-q4",
+      "lessonId": "e14-l05",
+      "stem": "Qui desplega la Xarxa Natura 2000?",
+      "options": [
+        "A) Les comunitats autònomes",
+        "B) L'Estat sol",
+        "C) La Unió Europea",
+        "D) Els ajuntaments"
+      ],
+      "correct": 0,
+      "explanation": "Són les comunitats autònomes les competents en el desplegament de la Xarxa Natura 2000 i fixen les mesures de conservació.",
+      "sourceChunkId": "e14-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e14-l05-q3",
+      "lessonId": "e14-l05",
+      "stem": "Què crea les ZEPA?",
+      "options": [
+        "A) La Directiva d'aus",
+        "B) La Directiva d'hàbitats",
+        "C) La Llei 42/2007",
+        "D) El PEIN"
+      ],
+      "correct": 0,
+      "explanation": "Les ZEPA es designen en virtut de la Directiva d'aus (2009/147/CE).",
+      "sourceChunkId": "e14-c010",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
