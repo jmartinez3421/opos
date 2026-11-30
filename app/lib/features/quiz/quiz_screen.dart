@@ -3,8 +3,9 @@ import 'package:flutter_animate/flutter_animate.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/models.dart';
+import '../../core/progress_policy.dart';
 
-typedef FinishCallback = Future<({int stars, bool passed})> Function(int correct, int total);
+typedef FinishCallback = Future<QuizOutcome> Function(List<bool> results);
 
 /// Minitest genèric: una pregunta per pantalla, resposta immediata amb explicació.
 class QuizScreen extends StatefulWidget {
@@ -14,11 +15,13 @@ class QuizScreen extends StatefulWidget {
     required this.questions,
     required this.onFinish,
     this.isReview = false,
+    this.resultMessage,
   });
   final String title;
   final List<Question> questions;
   final FinishCallback onFinish;
   final bool isReview;
+  final String? resultMessage;
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
@@ -29,6 +32,7 @@ class _QuizScreenState extends State<QuizScreen> {
   int? _selected;
   bool _answered = false;
   int _correct = 0;
+  final List<bool> _results = [];
 
   Question get _q => widget.questions[_index];
 
@@ -37,7 +41,9 @@ class _QuizScreenState extends State<QuizScreen> {
     setState(() {
       _selected = i;
       _answered = true;
-      if (i == _q.correct) {
+      final ok = i == _q.correct;
+      _results.add(ok);
+      if (ok) {
         _correct++;
         HapticFeedback.mediumImpact();
       } else {
@@ -48,7 +54,7 @@ class _QuizScreenState extends State<QuizScreen> {
 
   Future<void> _next() async {
     if (_index + 1 >= widget.questions.length) {
-      final res = await widget.onFinish(_correct, widget.questions.length);
+      final res = await widget.onFinish(List.unmodifiable(_results));
       if (!mounted) return;
       Navigator.of(context).pushReplacement(
         MaterialPageRoute<void>(
@@ -58,6 +64,7 @@ class _QuizScreenState extends State<QuizScreen> {
             stars: res.stars,
             passed: res.passed,
             isReview: widget.isReview,
+            message: widget.resultMessage,
           ),
         ),
       );
@@ -181,12 +188,14 @@ class ResultScreen extends StatelessWidget {
     required this.stars,
     required this.passed,
     required this.isReview,
+    this.message,
   });
   final int correct;
   final int total;
   final int stars;
   final bool passed;
   final bool isReview;
+  final String? message;
 
   @override
   Widget build(BuildContext context) {
@@ -212,9 +221,10 @@ class ResultScreen extends StatelessWidget {
             Text('$correct / $total', style: Theme.of(context).textTheme.displaySmall),
             const SizedBox(height: 8),
             Text(
-              isReview
-                  ? (passed ? 'Repàs superat! Tema següent desbloquejat.' : 'Repàs no superat (cal 80%).')
-                  : (passed ? 'Minitest superat!' : 'Ara a provar-ho un altre cop'),
+              message ??
+                  (isReview
+                      ? (passed ? 'Repàs superat! Tema següent desbloquejat.' : 'Repàs no superat (cal 80%).')
+                      : (passed ? 'Minitest superat!' : 'Ara a provar-ho un altre cop')),
               style: Theme.of(context).textTheme.titleMedium,
             ),
             const SizedBox(height: 32),

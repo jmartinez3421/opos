@@ -1,9 +1,9 @@
-// Estat global de l'app (fase 3): combina el contingut carregat i el progrés,
-// i exposa les operacions de gamificació. ChangeNotifier senzill; Riverpod
-// s'incorporarà més endavant sense canviar la lògica.
+// Estat global de l'app (fases 3–4): contingut + progrés + gamificació.
+// ChangeNotifier senzill; Riverpod s'incorporarà més endavant.
 
 import 'package:flutter/foundation.dart';
 import 'content_repository.dart';
+import 'leitner.dart';
 import 'models.dart';
 import 'progress.dart';
 import 'progress_policy.dart';
@@ -14,12 +14,10 @@ class AppState extends ChangeNotifier {
   Progress progress;
   final ProgressStore? store;
 
-  Future<void> _persist() async {
-    await store?.save(progress);
-  }
-
   bool loaded = false;
   bool loading = false;
+
+  Future<void> _persist() async => store?.save(progress);
 
   Future<void> load() async {
     if (loaded || loading) return;
@@ -34,30 +32,57 @@ class AppState extends ChangeNotifier {
   List<Unit> get units => repo.units;
 
   LessonProgress lp(String lessonId) => progress.lesson(lessonId);
-
   bool lessonPassed(String lessonId) => lp(lessonId).passed;
-
   int stars(String lessonId) => lp(lessonId).stars;
 
-  /// Índex de desbloqueig de les lliçons d'un tema.
   bool lessonUnlocked(Unit u, int index) {
-    final prev = u.lessons
-        .take(index)
-        .map((l) => progress.lessons[l.id]?.passed ?? false)
-        .toList();
+    final prev = u.lessons.take(index).map((l) => progress.lessons[l.id]?.passed ?? false).toList();
     return isLessonUnlocked(index, prev);
   }
 
   bool unitUnlocked(int unitIndex) {
-    final prev = units
-        .take(unitIndex)
-        .map((u) => progress.units[u.id]?.reviewPassed ?? false)
-        .toList();
+    final prev = units.take(unitIndex).map((u) => progress.units[u.id]?.reviewPassed ?? false).toList();
     return isUnitUnlocked(unitIndex, prev);
   }
 
-  /// Registra el resultat d'una lliçó i retorna les estrelles obtingudes.
-  Future<int> completeLesson(Lesson lesson, int correct, int total) async {
+  // ---- Gamificació ----
+
+  void _applyLeitner(String questionId, bool ok) {
+    final qp = progress.question(questionId);
+    qp.seen++;
+    if (!ok) qp.wrong++;
+    qp.box = nextBox(qp.box, ok);
+    qp.due = nextDue(qp.box, DateTime.now()).toIso8601String();
+  }
+
+  int _dayDiff(DateTime a, DateTime b) {
+    final da = DateTime(a.year, a.month, a.day);
+    final db = DateTime(b.year, b.month, b.day);
+    return db.difference(da).inDays;
+  }
+
+  void _touchStreak() {
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day).toIso8601String();
+    if (progress.streakLastDay != null) {
+      final last = DateTime.tryParse(progress.streakLastDay!);
+      if (last != null && DateTime(last.year, last.month, last.day).toIso8601String() == today) return;
+      final gap = _dayDiff(last!, now);
+      // 1 = dia seguit; 2 = dia de gràcia; altre = es trenca.
+      progress.streakCurrent = (gap == 1 || gap == 2) ? progress.streakCurrent + 1 : 1;
+    } else {
+      progress.streakCurrent = 1;
+    }
+    progress.streakLastDay = now.toIso8601String();
+    if (progress.streakCurrent > progress.streakBest) progress.streakBest = progress.streakCurrent;
+  }
+
+  int _count(List<bool> r) => r.where((e) => e).length;
+
+  /// Completa una lliçó: actualitza lliçó, caixes, racha i XP. Retorna l'estat del minitest.
+  Future<QuizOutcome> completeLesson(Lesson lesson, List<Question> questions, List<bool> results) async {
+    final correct = _count(results);
+    final total = results.length;
     final lp = progress.lesson(lesson.id);
     lp.attempts++;
     if (correct > lp.bestCorrect || lp.bestTotal == 0) {
@@ -67,21 +92,121 @@ class AppState extends ChangeNotifier {
     final stars = starsFor(correct, total);
     if (stars > lp.stars) lp.stars = stars;
     lp.completedAt ??= DateTime.now().toIso8601String();
+    for (var i = 0; i < questions.length && i < results.length; i++) {
+      _applyLeitner(questions[i].id, results[i]);
+    }
+    _touchStreak();
     progress.xp += correct * 10 + stars * 5;
     notifyListeners();
     await _persist();
-    return stars;
+    return QuizOutcome(stars: stars, passed: isPassed(correct, total), correct: correct, total: total);
   }
 
-  /// Registra el resultat del repàs de fi de tema; desbloqueja el tema següent.
-  Future<bool> completeReview(Unit unit, int correct, int total) async {
+  /// Completa el repàs de fi de tema: desbloqueja el tema següent si s'aprova.
+  Future<QuizOutcome> completeReview(Unit unit, List<Question> questions, List<bool> results) async {
+    final correct = _count(results);
+    final total = results.length;
     final up = progress.unit(unit.id);
     up.reviewBest = correct;
     final passed = isPassed(correct, total);
     if (passed) up.reviewPassed = true;
+    for (var i = 0; i < questions.length && i < results.length; i++) {
+      _applyLeitner(questions[i].id, results[i]);
+    }
+    _touchStreak();
     progress.xp += correct * 10;
     notifyListeners();
     await _persist();
-    return passed;
+    return QuizOutcome(stars: 0, passed: passed, correct: correct, total: total);
+  }
+
+  /// Completa una sessió de repàs espaciat (actualitza caixes, racha i XP).
+  Future<QuizOutcome> completeReviewSession(List<Question> questions, List<bool> results) async {
+    final correct = _count(results);
+    final total = results.length;
+    for (var i = 0; i < questions.length && i < results.length; i++) {
+      _applyLeitner(questions[i].id, results[i]);
+    }
+    _touchStreak();
+    progress.xp += correct * 10;
+    notifyListeners();
+    await _persist();
+    return QuizOutcome(stars: 0, passed: isPassed(correct, total), correct: correct, total: total);
+  }
+
+  // ---- Repàs espaciat ----
+
+  /// Preguntes que vencen avui (o abans), ordenades per caixa i venciment.
+  List<Question> dueQuestions(DateTime now, {int limit = 20}) {
+    final all = <Question>[];
+    for (final u in units) {
+      all.addAll(u.questions);
+    }
+    final due = all.where((q) {
+      final qp = progress.questions[q.id];
+      return qp != null && qp.seen > 0 && isDue(DateTime.tryParse(qp.due) ?? now, now);
+    }).toList();
+    due.sort((a, b) {
+      final qa = progress.questions[a.id]!;
+      final qb = progress.questions[b.id]!;
+      final byBox = qa.box.compareTo(qb.box);
+      if (byBox != 0) return byBox;
+      return qa.due.compareTo(qb.due);
+    });
+    return due.take(limit).toList();
+  }
+
+  int get dueCount => dueQuestions(DateTime.now(), limit: 1000).length;
+
+  // ---- Estadístiques ----
+
+  /// Domini d'un tema: % de lliçons superades.
+  double unitMastery(Unit u) {
+    if (u.lessons.isEmpty) return 0;
+    final passed = u.lessons.where((l) => lessonPassed(l.id)).length;
+    return passed / u.lessons.length;
+  }
+
+  /// Preguntes fallides (wrong > 0) d'un tema, per punts febles.
+  List<(Question, int)> weakQuestions(Unit u) {
+    final out = <(Question, int)>[];
+    for (final q in u.questions) {
+      final w = progress.questions[q.id]?.wrong ?? 0;
+      if (w > 0) out.add((q, w));
+    }
+    out.sort((a, b) => b.$2.compareTo(a.$2));
+    return out;
+  }
+
+  // ---- Ajustos ----
+
+  void setThemeMode(String mode) {
+    progress.themeMode = mode;
+    notifyListeners();
+    _persist();
+  }
+
+  void setReduceAnimations(bool v) {
+    progress.reduceAnimations = v;
+    notifyListeners();
+    _persist();
+  }
+
+  void setDailyGoal(int n) {
+    progress.dailyGoalLessons = n;
+    notifyListeners();
+    _persist();
+  }
+
+  void setReminder(String? hhmm) {
+    progress.reminderTime = hhmm;
+    notifyListeners();
+    _persist();
+  }
+
+  Future<void> resetProgress() async {
+    progress = Progress();
+    notifyListeners();
+    await _persist();
   }
 }

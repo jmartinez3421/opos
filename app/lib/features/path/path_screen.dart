@@ -3,7 +3,10 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/app_state.dart';
 import '../../core/models.dart';
 import '../lesson/lesson_screen.dart';
+import '../review/repaso_screen.dart';
 import '../review/review_screen.dart';
+import '../settings/settings_screen.dart';
+import '../stats/stats_screen.dart';
 
 /// Camí d'aprenentatge: temes (unitats) amb les seves lliçons.
 class PathScreen extends StatelessWidget {
@@ -17,8 +20,18 @@ class PathScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('El teu camí'),
         actions: [
+          if (appState.progress.streakCurrent > 0)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: Center(
+                child: Row(children: [
+                  const Icon(Icons.local_fire_department, color: Colors.deepOrange, size: 20),
+                  Text('${appState.progress.streakCurrent}'),
+                ]),
+              ),
+            ),
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 12),
+            padding: const EdgeInsets.symmetric(horizontal: 4),
             child: Center(
               child: Chip(
                 avatar: const Icon(Icons.bolt, size: 18),
@@ -27,11 +40,27 @@ class PathScreen extends StatelessWidget {
               ),
             ),
           ),
+          IconButton(
+            tooltip: 'Estadístiques',
+            icon: const Icon(Icons.bar_chart),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => StatsScreen(appState: appState)),
+            ),
+          ),
+          IconButton(
+            tooltip: 'Ajustos',
+            icon: const Icon(Icons.settings),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => SettingsScreen(appState: appState)),
+            ),
+          ),
         ],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          _RepasoBanner(appState: appState),
+          const SizedBox(height: 8),
           for (var i = 0; i < units.length; i++) ...[
             if (i == 0 || units[i].block != units[i - 1].block)
               _BlockHeader(block: units[i].block),
@@ -39,6 +68,29 @@ class PathScreen extends StatelessWidget {
             const SizedBox(height: 8),
           ],
         ],
+      ),
+    );
+  }
+}
+
+class _RepasoBanner extends StatelessWidget {
+  const _RepasoBanner({required this.appState});
+  final AppState appState;
+
+  @override
+  Widget build(BuildContext context) {
+    final due = appState.dueCount;
+    final scheme = Theme.of(context).colorScheme;
+    return Card(
+      color: scheme.primaryContainer,
+      child: ListTile(
+        leading: Icon(Icons.replay_circle_filled, color: scheme.onPrimaryContainer),
+        title: Text(due > 0 ? 'Repàs: $due preguntes per avui' : 'Repàs al dia'),
+        subtitle: Text(due > 0 ? 'Repassa el que ja has après' : 'No hi ha res per repassar avui'),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => RepasoScreen(appState: appState)),
+        ),
       ),
     );
   }

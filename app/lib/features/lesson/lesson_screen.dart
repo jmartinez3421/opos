@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_state.dart';
 import '../../core/models.dart';
-import '../../core/progress_policy.dart';
 import '../quiz/quiz_screen.dart';
 
 /// Lector d'una lliçó: resum, idees clau, trampes, fonts i avisos de normativa.
@@ -48,10 +47,7 @@ class LessonScreen extends StatelessWidget {
                         builder: (_) => QuizScreen(
                           title: 'Minitest',
                           questions: _questions,
-                          onFinish: (correct, total) async => (
-                            stars: await appState.completeLesson(lesson, correct, total),
-                            passed: isPassed(correct, total),
-                          ),
+                          onFinish: (results) => appState.completeLesson(lesson, _questions, results),
                         ),
                       ),
                     ),

@@ -104,3 +104,25 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   `flutter test` (19) en verd.
 - **Pendents**: Riverpod/go_router (ara ChangeNotifier + Navigator), Drift, i la resta
   de pantalles (stats, settings, notificacions) a fases 4+.
+
+## Fase 4 · Gamificació i repàs (30/11/2026)
+
+- **Repàs espaciat (Leitner)** a `lib/core/leitner.dart` (lògica pura) + `QuestionProgress`
+  (caixa 1–5, `due`, `seen`, `wrong`) al `Progress`. Intervals 1/3/7/14/30 dies; encertar
+  puja caixa, fallar torna a 1. **Tests** a `test/leitner_test.dart`.
+- **Racha diària**: `_touchStreak()` amb dia de gràcia (gap 1 o 2 dies manté; altre trenca).
+  Es mostra la llama al capçal del camí.
+- **XP**: per encert, per estrelles i per repàs (ja a `completeLesson/Review/Session`).
+- **Estadístiques** (`features/stats`): domini per tema (% lliçons superades), estrelles i
+  punts febles (preguntes més fallades).
+- **Pantalla de repàs** (`features/review/repaso_screen.dart`): sessió amb les preguntes
+  que vencen avui (fins a 20), amb banner al camí que mostra quantes queden.
+- **Ajustos** (`features/settings`): tema (auto/clar/fosc), reduir animacions, objectiu
+  diari i reinici del progrés (amb confirmació). El tema s'aplica via `themeMode`.
+- **Animacions**: encert/fallada (ja), estrelles animades al resultat, celebració de tema
+  (repàs superat) i racha.
+- **Verificació**: APK debug instal·lat i arrencat a l'emulador Pixel (`topResumedActivity`,
+  sense excepcions); contingut empaquetat a `assets/flutter_assets/assets/content/`.
+  `flutter analyze` net; `flutter test` 28/28 (política + Leitner).
+- **Pendents**: notificació diària (flutter_local_notifications), Drift, export/import
+  (còpia de seguretat) i Riverpod/go_router.

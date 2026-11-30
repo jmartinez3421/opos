@@ -15,6 +15,12 @@ Future<void> main() async {
   runApp(OposApp(appState: appState));
 }
 
+ThemeMode _themeMode(String m) => switch (m) {
+      'dark' => ThemeMode.dark,
+      'light' => ThemeMode.light,
+      _ => ThemeMode.system,
+    };
+
 /// Arrel de l'aplicació. Tot el text de la interfície en català.
 class OposApp extends StatelessWidget {
   const OposApp({super.key, required this.appState});
@@ -22,14 +28,22 @@ class OposApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Opos · Agent Rural',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
-        useMaterial3: true,
+    return ListenableBuilder(
+      listenable: appState,
+      builder: (context, _) => MaterialApp(
+        title: 'Opos · Agent Rural',
+        debugShowCheckedModeBanner: false,
+        themeMode: _themeMode(appState.progress.themeMode),
+        theme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.green, brightness: Brightness.light),
+          useMaterial3: true,
+        ),
+        darkTheme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.green, brightness: Brightness.dark),
+          useMaterial3: true,
+        ),
+        home: PathScreen(appState: appState),
       ),
-      home: PathScreen(appState: appState),
     );
   }
 }

@@ -52,40 +52,73 @@ class UnitProgress {
   Map<String, dynamic> toJson() => {'reviewPassed': reviewPassed, 'reviewBest': reviewBest};
 }
 
+/// Estat d'una pregunta al repàs espaciat (Leitner).
+class QuestionProgress {
+  int box; // 1..5
+  String due; // ISO-8601
+  int seen;
+  int wrong;
+
+  QuestionProgress({this.box = 1, String? due, this.seen = 0, this.wrong = 0})
+      : due = due ?? DateTime.now().toIso8601String();
+
+  factory QuestionProgress.fromJson(Map<String, dynamic> j) => QuestionProgress(
+        box: j['box'] as int? ?? 1,
+        due: j['due'] as String?,
+        seen: j['seen'] as int? ?? 0,
+        wrong: j['wrong'] as int? ?? 0,
+      );
+  Map<String, dynamic> toJson() => {'box': box, 'due': due, 'seen': seen, 'wrong': wrong};
+}
+
 class Progress {
   int schemaVersion;
   Map<String, LessonProgress> lessons;
   Map<String, UnitProgress> units;
+  Map<String, QuestionProgress> questions;
   int xp;
   int streakCurrent;
   int streakBest;
   String? streakLastDay;
   int dailyGoalLessons;
+  String themeMode; // 'auto' | 'light' | 'dark'
+  bool reduceAnimations;
+  String? reminderTime; // 'HH:mm' o null
 
   Progress({
     this.schemaVersion = progressSchemaVersion,
     Map<String, LessonProgress>? lessons,
     Map<String, UnitProgress>? units,
+    Map<String, QuestionProgress>? questions,
     this.xp = 0,
     this.streakCurrent = 0,
     this.streakBest = 0,
     this.streakLastDay,
     this.dailyGoalLessons = 2,
+    this.themeMode = 'auto',
+    this.reduceAnimations = false,
+    this.reminderTime,
   })  : lessons = lessons ?? {},
-        units = units ?? {};
+        units = units ?? {},
+        questions = questions ?? {};
 
   factory Progress.fromJson(Map<String, dynamic> j) {
     final lessons = (j['lessons'] as Map?) ?? {};
     final units = (j['units'] as Map?) ?? {};
+    final questions = (j['questions'] as Map?) ?? {};
     return Progress(
       schemaVersion: j['schemaVersion'] as int? ?? progressSchemaVersion,
       lessons: lessons.map((k, v) => MapEntry(k as String, LessonProgress.fromJson(v as Map<String, dynamic>))),
       units: units.map((k, v) => MapEntry(k as String, UnitProgress.fromJson(v as Map<String, dynamic>))),
+      questions: questions.map((k, v) => MapEntry(k as String, QuestionProgress.fromJson(v as Map<String, dynamic>))),
       xp: j['xp'] as int? ?? 0,
       streakCurrent: j['streakCurrent'] as int? ?? 0,
       streakBest: j['streakBest'] as int? ?? 0,
       streakLastDay: j['streakLastDay'] as String?,
       dailyGoalLessons: j['dailyGoalLessons'] as int? ?? 2,
+      themeMode: j['themeMode'] as String? ?? 'auto',
+      reduceAnimations: j['reduceAnimations'] as bool? ?? false,
+      reminderTime: j['reminderTime'] as String?,
     );
   }
 
@@ -93,15 +126,20 @@ class Progress {
         'schemaVersion': schemaVersion,
         'lessons': lessons.map((k, v) => MapEntry(k, v.toJson())),
         'units': units.map((k, v) => MapEntry(k, v.toJson())),
+        'questions': questions.map((k, v) => MapEntry(k, v.toJson())),
         'xp': xp,
         'streakCurrent': streakCurrent,
         'streakBest': streakBest,
         'streakLastDay': streakLastDay,
         'dailyGoalLessons': dailyGoalLessons,
+        'themeMode': themeMode,
+        'reduceAnimations': reduceAnimations,
+        'reminderTime': reminderTime,
       };
 
   LessonProgress lesson(String id) => lessons.putIfAbsent(id, () => LessonProgress());
   UnitProgress unit(String id) => units.putIfAbsent(id, () => UnitProgress());
+  QuestionProgress question(String id) => questions.putIfAbsent(id, () => QuestionProgress());
 }
 
 /// Càrrega i desament del progrés amb shared_preferences.

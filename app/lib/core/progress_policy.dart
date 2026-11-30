@@ -4,6 +4,15 @@
 /// Aprova un minitest amb el 80% o més d'encerts.
 const double passThreshold = 0.8;
 
+/// Resultat d'un minitest o repàs.
+class QuizOutcome {
+  const QuizOutcome({required this.stars, required this.passed, required this.correct, required this.total});
+  final int stars;
+  final bool passed;
+  final int correct;
+  final int total;
+}
+
 bool isPassed(int correct, int total) {
   if (total <= 0) return false;
   return correct / total >= passThreshold;

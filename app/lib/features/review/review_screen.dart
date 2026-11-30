@@ -18,10 +18,7 @@ class ReviewScreen extends StatelessWidget {
       title: 'Repàs de fi',
       isReview: true,
       questions: questions,
-      onFinish: (correct, total) async {
-        final passed = await appState.completeReview(unit, correct, total);
-        return (stars: 0, passed: passed);
-      },
+      onFinish: (results) => appState.completeReview(unit, questions, results),
     );
   }
 }
