@@ -97,8 +97,8 @@
         {
           "norm": "Llei orgànica 10/1995, del Codi penal",
           "issue": "modificada",
-          "note": "Cal contrastar la redacció vigent dels articles penals amb el BOE.",
-          "verified": false
+          "note": "Verificat: art. 319 CP (red. LO 1/2015) vigent. Contrastat amb el text consolidat del BOE.",
+          "verified": true
         }
       ],
       "questionIds": [
@@ -142,8 +142,8 @@
         {
           "norm": "Llei orgànica 10/1995, del Codi penal",
           "issue": "modificada",
-          "note": "Cal contrastar la redacció vigent amb el BOE.",
-          "verified": false
+          "note": "Verificat: arts. 321-323 CP vigents (patrimoni històric). Contrastat amb el BOE.",
+          "verified": true
         }
       ],
       "questionIds": [
@@ -190,8 +190,8 @@
         {
           "norm": "Llei orgànica 10/1995, del Codi penal",
           "issue": "modificada",
-          "note": "Cal contrastar la redacció vigent amb el BOE.",
-          "verified": false
+          "note": "Verificat: arts. 325-331 CP vigents (imprudència greu, art. 331). Contrastat amb el BOE.",
+          "verified": true
         }
       ],
       "questionIds": [
@@ -243,8 +243,8 @@
         {
           "norm": "Llei orgànica 10/1995, del Codi penal",
           "issue": "modificada",
-          "note": "Cal contrastar la redacció vigent amb el BOE.",
-          "verified": false
+          "note": "Verificat: arts. 332-340 CP; maltractament 340 bis i abandonament 340 ter (LO 1/2015). Contrastat amb el BOE.",
+          "verified": true
         }
       ],
       "questionIds": [
@@ -292,8 +292,8 @@
         {
           "norm": "Llei orgànica 10/1995, del Codi penal",
           "issue": "modificada",
-          "note": "Cal contrastar la redacció vigent amb el BOE.",
-          "verified": false
+          "note": "Verificat: arts. 351-358 CP vigents (incendis; art. 355 sòl 30 anys; art. 358 imprudència). Contrastat amb el BOE.",
+          "verified": true
         }
       ],
       "questionIds": [

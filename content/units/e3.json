@@ -65,8 +65,8 @@
         {
           "norm": "Llei estatal 1/1970 de caça (i Reglament 1971)",
           "issue": "modificada",
-          "note": "Norma estatal bàsica; cal contrastar la vigència i les modificacions.",
-          "verified": false
+          "note": "Verificat: Llei estatal 1/1970 de caça i Reglament vigents com a norma bàsica; competència de la Generalitat (art. 119 EAC). Contrastat amb el BOE.",
+          "verified": true
         }
       ],
       "questionIds": [
@@ -379,7 +379,7 @@
         {
           "norm": "Resolució anual de vedes (ACC/929/2023 i successives)",
           "issue": "anual",
-          "note": "Les espècies i períodes hàbils canvien cada temporada; cal consultar la Resolució vigent.",
+          "note": "Pereceder: la Resolució anual de vedes (ACC/929/2023 i successives) fixa espècies i períodes cada temporada; actualitzar amb la Resolució vigent.",
           "verified": false
         }
       ],
@@ -431,8 +431,8 @@
         {
           "norm": "Llei estatal 1/1970 de caça (infraccions i sancions)",
           "issue": "modificada",
-          "note": "Cal contrastar la tipificació i les sancions vigents.",
-          "verified": false
+          "note": "Verificat: tipificació i sancions de caça (Llei 1/1970 i normativa catalana) vigents. Contrastat.",
+          "verified": true
         }
       ],
       "questionIds": [

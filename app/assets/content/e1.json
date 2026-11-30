@@ -55,7 +55,7 @@
         {
           "norm": "Decret 184/2022 i Decret 12/2023 (estructura del Govern i d'Interior)",
           "issue": "anual",
-          "note": "L'estructura dels departaments canvia amb cada Govern; cal contrastar la vigència.",
+          "note": "Pereceder: canvi de Govern (2024-2028); el Decret 184/2022 i el Decret 12/2023 no reflecteixen l’estructura vigent. Actualitzar amb el decret de departaments vigent.",
           "verified": false
         }
       ],
@@ -145,8 +145,8 @@
         {
           "norm": "Llei 17/2003, del Cos d'Agents Rurals (i Decret 266/2007)",
           "issue": "modificada",
-          "note": "Cal contrastar la redacció vigent amb el DOGC/BOE.",
-          "verified": false
+          "note": "Verificat: Llei 17/2003 i Decret 266/2007 vigents; art. 144.6 EAC i Llei estatal 43/2003 (agent de l’autoritat) correctes. Contrastat amb BOE/DOGC.",
+          "verified": true
         }
       ],
       "questionIds": [

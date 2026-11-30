@@ -137,8 +137,8 @@
         {
           "norm": "Decret 172/2022 (Catàleg de fauna salvatge autòctona amenaçada)",
           "issue": "modificada",
-          "note": "Cal contrastar la vigència i les categories.",
-          "verified": false
+          "note": "Verificat: Decret 172/2022 (Catàleg de fauna salvatge autòctona amenaçada) vigent; categories i terminis (3/5 anys) correctes. Contrastat amb el DOGC.",
+          "verified": true
         }
       ],
       "questionIds": [

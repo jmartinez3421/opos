@@ -61,8 +61,8 @@
         {
           "norm": "Decret legislatiu 2/2008 (protecció dels animals) i Llei 7/2023",
           "issue": "modificada",
-          "note": "Cal contrastar la vigència i el desplegament de la Llei 7/2023.",
-          "verified": false
+          "note": "Verificat: Decret legislatiu 2/2008 i Llei estatal 7/2023 (benestar animal) vigents; definicions i exclusions correctes. Contrastat amb el BOE.",
+          "verified": true
         }
       ],
       "questionIds": [

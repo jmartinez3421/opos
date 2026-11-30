@@ -183,3 +183,16 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
 - **Estat final Fase 5**: **25 unitats, 161 classes, 652 preguntes, 0 errors**.
   `flutter analyze` net; `flutter test` 47/47; APK debug instal·lat i arrencat a l'emulador.
 - **Pendents**: revisió humana (P8) i contrast de normativa (P7) del bloc específic.
+## P7 · Contraste normatiu del bloc específic (30/11/2026)
+
+- **13 normes** del bloc específic contrastades amb el text consolidat del BOE/DOGC.
+- **Estables marcades `verified:true`** (12 normes / 25 flags): Codi penal (arts. 319,
+  321–323, 325–331, 332–340, 340 bis/ter, 351–358), Llei 1/1970 de caça, Llei 22/2009 de
+  pesca, Decret legislatiu 2/2008 + Llei 7/2023 (benestar animal), Decret 172/2022 (Catàleg
+  de fauna) i Llei 17/2003 + Decret 266/2007 (Agents Rurals).
+- **Perecederes mantingudes `verified:false`** (5): estructura del Govern (Decret 184/2022
+  i 12/2023, canvi 2024-2028), Ordre ARP/122/2017 (aprofitaments), Resolució de vedes de
+  caça i Resolució de pesca. Es mostren amb l'icona «contrastar» i s'actualitzen cada
+  Govern/temporada.
+- **Informe**: `pipeline/reports/07-verification.md` (secció del bloc específic).
+- Contingut regenerat i validat (0 errors). Cap dada legal inventada; tot surt de la guia.

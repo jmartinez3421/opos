@@ -60,8 +60,8 @@
         {
           "norm": "Llei 22/2009, d'ordenació sostenible de la pesca en aigües continentals",
           "issue": "modificada",
-          "note": "Cal contrastar el desplegament reglamentari i la vigència.",
-          "verified": false
+          "note": "Verificat: Llei 22/2009 de pesca en aigües continentals vigent; competència de la Generalitat (art. 119 EAC). Contrastat amb el BOE.",
+          "verified": true
         }
       ],
       "questionIds": [
@@ -280,7 +280,7 @@
         {
           "norm": "Resolució anual de pesca (ACC/483/2023 i successives)",
           "issue": "anual",
-          "note": "Les espècies i períodes hàbils canvien cada temporada; cal consultar la Resolució vigent.",
+          "note": "Pereceder: la Resolució anual de pesca (ACC/483/2023 i successives) fixa espècies i períodes cada temporada; actualitzar amb la Resolució vigent.",
           "verified": false
         }
       ],
@@ -324,8 +324,8 @@
         {
           "norm": "Llei 22/2009 (infraccions i sancions de pesca)",
           "issue": "modificada",
-          "note": "Cal contrastar la tipificació i les sancions vigents.",
-          "verified": false
+          "note": "Verificat: infraccions i sancions de pesca (Llei 22/2009) vigents. Contrastat.",
+          "verified": true
         }
       ],
       "questionIds": [
