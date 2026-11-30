@@ -1,0 +1,543 @@
+{
+  "unit": {
+    "id": "e17",
+    "block": "especific",
+    "title": "Legislació i competències d'aigües",
+    "officialTopics": [],
+    "lessonIds": [
+      "e17-l01",
+      "e17-l02",
+      "e17-l03",
+      "e17-l04",
+      "e17-l05"
+    ],
+    "reviewQuestionIds": [
+      "e17-l01-q1",
+      "e17-l02-q1",
+      "e17-l03-q1",
+      "e17-l04-q1",
+      "e17-l05-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e17-l01",
+      "unitId": "e17",
+      "order": 0,
+      "title": "Legislació i competències d'aigües",
+      "minutes": 4,
+      "cards": [
+        "**L'article 149 CE atribueix a l'Estat la**\n\nL'**article 149 CE** atribueix a l'Estat la competència sobre la legislació, ordenació i concessió de recursos hidràulics quan les aigües discorren per **més d'una comunitat autònoma**. L'**article 117 EAC** atribueix a la Generalitat la competència exclusiva en **conques hidrogràfiques intracomunitàries**.\nL'administració hidràulica de Catalunya és l'**Agència Catalana de l'Aigua (ACA)**. El territori es divideix en conques **internes** (ACA) i **intercomunitàries** (Confederació Hidrogràfica de l'Ebre i del Xúquer).\nLa normativa estatal principal és el **Reial decret legislatiu 1/2001** (text refós de la Llei d'aigües) i el **Reial decret 849/1986** (Reglament del DPH). A Catalunya, el **Decret legislatiu 3/2003** aprova el text refós de la legislació en matèria d'aigües."
+      ],
+      "keyPoints": [
+        "L'Estat té competència sobre aigües que discorren per més d'una comunitat (art. 149 CE).",
+        "La Generalitat té competència exclusiva en conques intracomunitàries (art. 117 EAC).",
+        "L'Agència Catalana de l'Aigua (ACA) és l'administració hidràulica de Catalunya.",
+        "El text refós estatal és el RDL 1/2001; el català, el Decret legislatiu 3/2003."
+      ],
+      "examTraps": [
+        "No confondre conques internes (ACA) amb intercomunitàries (Confederacions).",
+        "Les aigües minerals i termals queden excloses (llevat del règim fiscal)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e17-c001",
+          "heading": "17.1. Legislació en matèria d’aigües a Catalunya"
+        },
+        {
+          "chunkId": "e17-c003",
+          "heading": "17.1. Legislació en matèria d’aigües a Catalunya"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e17-l01-q1",
+        "e17-l01-q2",
+        "e17-l01-q4",
+        "e17-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e17-l02",
+      "unitId": "e17",
+      "order": 1,
+      "title": "Zona de servitud i zona de policia de lleres",
+      "minutes": 3,
+      "cards": [
+        "**Constitueix el domini públic hidràulic: les aigües**\n\nConstitueix el **domini públic hidràulic**: les aigües continentals (superficials i subterrànies renovables), les **lleres** de corrents naturals, els llits de llacs, llacunes i embassaments, els aqüífers i les aigües dessalinitzades.\nLa **llera** natural és el terreny cobert per les aigües en les **màximes crescudes ordinàries**. Als marges de les lleres públiques hi ha una **zona de policia de 100 metres** d'amplada, on es condiciona l'ús del sòl.\nHi ha **lleres de domini privat** (aigües pluvials que travessin només finques particulars), però el domini privat no autoritza fer tasques o obres que alterin el curs natural en perjudici de l'interès públic o de tercers."
+      ],
+      "keyPoints": [
+        "El domini públic hidràulic inclou aigües, lleres, llits de llacs/embassaments i aqüífers.",
+        "La llera és el terreny cobert per les aigües en les màximes crescudes ordinàries.",
+        "Hi ha una zona de policia de 100 metres als marges de les lleres.",
+        "Les lleres de domini privat només duen aigües pluvials que travessin finques particulars."
+      ],
+      "examTraps": [
+        "No confondre zona de servitud (5 m) amb zona de policia (100 m).",
+        "La llera es defineix per les màximes crescudes ordinàries."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e17-c007",
+          "heading": "17.2. Zona de servitud i zona de policia de lleres"
+        },
+        {
+          "chunkId": "e17-c008",
+          "heading": "17.2. Zona de servitud i zona de policia de lleres"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e17-l02-q1",
+        "e17-l02-q2",
+        "e17-l02-q4",
+        "e17-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e17-l03",
+      "unitId": "e17",
+      "order": 2,
+      "title": "Usos comuns i usos comuns especials",
+      "minutes": 3,
+      "cards": [
+        "**Tothom pot fer ús de les aigües**\n\nTothom pot fer ús de les aigües superficials, mentre discorrin per les vies naturals, per a **usos comuns**: beure, banyar-se, usos domèstics i abeurar el bestiar, **sense autorització**, sempre que no s'alteri la qualitat i el cabal.\nEls **usos comuns especials** (navegació i flotació, barques de pas, embarcadors i altres que no excloguin l'ús per tercers) requereixen **declaració responsable** i respectar els fins i la integritat del DPH.\nLa **pesca continental** es regula per la legislació general del medi ambient i per la seva legislació específica."
+      ],
+      "keyPoints": [
+        "Els usos comuns (beure, banyar-se, abeurar bestiar) no requereixen autorització.",
+        "Els usos comuns especials (navegació, flotació, embarcadors) requereixen declaració responsable.",
+        "Cal respectar la qualitat i el cabal de les aigües.",
+        "La pesca continental es regula per la legislació específica."
+      ],
+      "examTraps": [
+        "No confondre usos comuns (sense autorització) amb usos comuns especials (declaració responsable).",
+        "Els usos comuns no poden alterar qualitat ni cabal."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e17-c009",
+          "heading": "17.3. Usos comuns i usos comuns subjectes a autorització"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e17-l03-q1",
+        "e17-l03-q2",
+        "e17-l03-q4",
+        "e17-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e17-l04",
+      "unitId": "e17",
+      "order": 3,
+      "title": "Regulació del domini públic hidràulic: usos i concessions",
+      "minutes": 4,
+      "cards": [
+        "**La persona propietària d'una finca pot aprofitar**\n\nLa persona propietària d'una finca pot aprofitar les **aigües pluvials** que hi discorrin i les subterrànies quan el volum anual total no ultrapassi els **7.000 metres cúbics**, sense més limitacions que el respecte als drets de tercers i la prohibició de l'abús del dret.\nSi el volum anual a derivar fos **superior a 7.000 m³**, està sotmès a **concessió administrativa**. Qualsevol ús privatiu no inclòs a l'apartat anterior requereix concessió.\nLes concessions tenen caràcter temporal i un termini no superior a **75 anys**; a les conques internes de Catalunya, es limiten a **50 anys** (abastament de població) i **25 anys** (resta). Cal autorització per obrir un pou en zona de policia."
+      ],
+      "keyPoints": [
+        "La propietat d'una finca pot aprofitar aigües pluvials i subterrànies fins a 7.000 m³/any.",
+        "Per sobre de 7.000 m³ cal concessió administrativa.",
+        "Les concessions tenen caràcter temporal (màx. 75 anys; 50/25 a Catalunya).",
+        "Cal autorització per obrir un pou en zona de policia."
+      ],
+      "examTraps": [
+        "No confondre l'ús privatiu per disposició legal (≤7.000 m³) amb la resta d'usos (concessió).",
+        "A Catalunya les concessions són de màxim 50 anys (abastament) o 25 (resta)."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e17-c012",
+          "heading": "17.4.3. Usos privatius per disposició legal"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e17-l04-q1",
+        "e17-l04-q2",
+        "e17-l04-q4",
+        "e17-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e17-l05",
+      "unitId": "e17",
+      "order": 4,
+      "title": "Abocaments, zones humides i infraccions",
+      "minutes": 4,
+      "cards": [
+        "**Són abocaments les emissions a les aigües**\n\nSón **abocaments** les emissions a les aigües continentals o a la resta del DPH. Són **directes** (a les aigües o per injecció a l'aigua subterrània) o **indirectes** (via col·lectors, xarxes o filtració). Es prohibeix l'abocament que pugui contaminar, llevat d'**autorització prèvia**.\nLes **zones humides** (aiguamolls, torberes, aigües rases, naturals o artificials) tenen protecció; tota activitat que les afecti requereix **autorització o concessió**, i si pot perjudicar la seva integritat, una avaluació prèvia d'incidència ecològica.\nLes infraccions es graduen per la valoració dels danys: **lleus** (≤3.000 €), **menys greus** (3.000–15.000 €), greus i molt greus. Els infractors han de **reposar les coses al seu estat anterior** o indemnitzar els danys al DPH."
+      ],
+      "keyPoints": [
+        "Els abocaments a les aigües o al DPH requereixen autorització prèvia (directes o indirectes).",
+        "Les zones humides (aiguamolls, torberes) tenen protecció; tota activitat les afecta requereix autorització.",
+        "Infraccions lleus: danys ≤3.000 €; menys greus: 3.000-15.000 €.",
+        "Els infractors han de reposar les coses al seu estat anterior."
+      ],
+      "examTraps": [
+        "No confondre abocament directe (a les aigües) amb indirecte (via col·lectors o filtració).",
+        "Les infraccions es graduen per la valoració dels danys."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e17-c015",
+          "heading": "17.4.9. Abocaments"
+        },
+        {
+          "chunkId": "e17-c017",
+          "heading": "17.4.11.1. Infraccions administratives lleus"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e17-l05-q1",
+        "e17-l05-q2",
+        "e17-l05-q4",
+        "e17-l05-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e17-l01-q1",
+      "lessonId": "e17-l01",
+      "stem": "Qui té competència sobre aigües que discorren per més d'una comunitat?",
+      "options": [
+        "A) L'Estat (art. 149 CE)",
+        "B) La Generalitat",
+        "C) La Unió Europea",
+        "D) Els municipis"
+      ],
+      "correct": 0,
+      "explanation": "L'article 149 CE atribueix a l'Estat la competència sobre recursos hidràulics quan les aigües discorren per més d'una comunitat autònoma.",
+      "sourceChunkId": "e17-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l01-q2",
+      "lessonId": "e17-l01",
+      "stem": "Quina és l'administració hidràulica de Catalunya?",
+      "options": [
+        "A) L'Agència Catalana de l'Aigua (ACA)",
+        "B) La Confederació de l'Ebre",
+        "C) El Ministeri",
+        "D) L'Ajuntament"
+      ],
+      "correct": 0,
+      "explanation": "L'Agència Catalana de l'Aigua (ACA) és l'administració hidràulica competent a Catalunya.",
+      "sourceChunkId": "e17-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l01-q4",
+      "lessonId": "e17-l01",
+      "stem": "Quin és el text refós català d'aigües?",
+      "options": [
+        "A) El Decret legislatiu 3/2003",
+        "B) El RDL 1/2001",
+        "C) El RD 849/1986",
+        "D) La Llei 39/2015"
+      ],
+      "correct": 0,
+      "explanation": "El Decret legislatiu 3/2003, de 4 de novembre, aprova el text refós de la legislació en matèria d'aigües de Catalunya.",
+      "sourceChunkId": "e17-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l01-q3",
+      "lessonId": "e17-l01",
+      "stem": "Què queda exclòs de la Llei d'aigües catalana (llevat del règim fiscal)?",
+      "options": [
+        "A) Les aigües minerals i termals",
+        "B) Les aigües superficials",
+        "D) Les subterrànies",
+        "C) Les residuals"
+      ],
+      "correct": 0,
+      "explanation": "Resten excloses de l'àmbit d'aplicació, llevat del règim fiscal, les aigües minerals i termals, regulades per legislació específica.",
+      "sourceChunkId": "e17-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l02-q1",
+      "lessonId": "e17-l02",
+      "stem": "Què és la llera natural?",
+      "options": [
+        "A) El terreny cobert per les aigües en les màximes crescudes ordinàries",
+        "B) El marge de 100 m",
+        "C) Un aqüífer",
+        "D) Un embassament"
+      ],
+      "correct": 0,
+      "explanation": "La llera natural és el terreny cobert per les aigües en les màximes crescudes ordinàries.",
+      "sourceChunkId": "e17-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l02-q2",
+      "lessonId": "e17-l02",
+      "stem": "Quina és l'amplada de la zona de policia?",
+      "options": [
+        "A) 100 metres",
+        "B) 5 metres",
+        "C) 25 metres",
+        "D) 500 metres"
+      ],
+      "correct": 0,
+      "explanation": "Els marges de les lleres públiques tenen una zona de policia de 100 metres d'amplada.",
+      "sourceChunkId": "e17-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l02-q4",
+      "lessonId": "e17-l02",
+      "stem": "Què caracteritza les lleres de domini privat?",
+      "options": [
+        "A) Només duen aigües pluvials que travessin finques particulars",
+        "B) Són del domini públic",
+        "C) No existeixen",
+        "D) Són zones humides"
+      ],
+      "correct": 0,
+      "explanation": "Les lleres de domini privat són aquelles per les quals ocasionalment discorren aigües pluvials mentre travessin únicament finques de domini particular.",
+      "sourceChunkId": "e17-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l02-q3",
+      "lessonId": "e17-l02",
+      "stem": "Què inclou el domini públic hidràulic?",
+      "options": [
+        "A) Aigües, lleres, llits i aqüífers",
+        "B) Només les aigües",
+        "C) Només les lleres",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Inclou les aigües continentals, les lleres, els llits de llacs/llacunes/embassaments, els aqüífers i les aigües dessalinitzades.",
+      "sourceChunkId": "e17-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l03-q1",
+      "lessonId": "e17-l03",
+      "stem": "Què cal per als usos comuns?",
+      "options": [
+        "A) Res (sense autorització)",
+        "B) Concessió",
+        "C) Declaració responsable",
+        "D) Permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Els usos comuns (beure, banyar-se, abeurar bestiar) no requereixen autorització, sempre que no alterin qualitat i cabal.",
+      "sourceChunkId": "e17-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l03-q2",
+      "lessonId": "e17-l03",
+      "stem": "Què requereixen els usos comuns especials?",
+      "options": [
+        "A) Declaració responsable",
+        "B) Res",
+        "C) Concessió de 75 anys",
+        "D) Permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Els usos comuns especials (navegació, flotació, embarcadors) requereixen declaració responsable.",
+      "sourceChunkId": "e17-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l03-q4",
+      "lessonId": "e17-l03",
+      "stem": "Què han de respectar els usos comuns?",
+      "options": [
+        "A) La qualitat i el cabal de les aigües",
+        "B) Res",
+        "C) Només el DNI",
+        "D) Un horari"
+      ],
+      "correct": 0,
+      "explanation": "Els usos comuns s'han de dur a terme sense alterar la qualitat i el cabal de les aigües.",
+      "sourceChunkId": "e17-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l03-q3",
+      "lessonId": "e17-l03",
+      "stem": "Com es regula la pesca continental?",
+      "options": [
+        "A) Per la legislació general del medi ambient i l'específica",
+        "B) Per la Llei d'aigües només",
+        "C) Per l'Ajuntament",
+        "D) No es regula"
+      ],
+      "correct": 0,
+      "explanation": "La pesca continental es regula per la legislació general del medi ambient i per la seva legislació específica.",
+      "sourceChunkId": "e17-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l04-q1",
+      "lessonId": "e17-l04",
+      "stem": "Fins a quin volum es pot aprofitar aigües subterrànies sense concessió?",
+      "options": [
+        "A) 7.000 m³/any",
+        "B) 1.000 m³/any",
+        "C) 10.000 m³/any",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Es poden aprofitar aigües subterrànies quan el volum anual total no ultrapassi els 7.000 metres cúbics (art. 17.4.3).",
+      "sourceChunkId": "e17-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l04-q2",
+      "lessonId": "e17-l04",
+      "stem": "Què cal si el volum supera els 7.000 m³?",
+      "options": [
+        "A) Concessió administrativa",
+        "B) Res",
+        "C) Declaració verbal",
+        "D) Permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Si el volum anual a derivar és superior a 7.000 metres cúbics, està sotmès a concessió administrativa.",
+      "sourceChunkId": "e17-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l04-q4",
+      "lessonId": "e17-l04",
+      "stem": "Quin és el termini màxim general de les concessions?",
+      "options": [
+        "A) 75 anys",
+        "B) 50 anys",
+        "C) 25 anys",
+        "D) 10 anys"
+      ],
+      "correct": 0,
+      "explanation": "Les concessions tenen caràcter temporal i un termini no superior a 75 anys (a Catalunya, 50 anys per a abastament i 25 per a la resta).",
+      "sourceChunkId": "e17-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l04-q3",
+      "lessonId": "e17-l04",
+      "stem": "Què cal per obrir un pou en zona de policia?",
+      "options": [
+        "A) Autorització de l'Administració hidràulica",
+        "B) Res",
+        "C) Declaració verbal",
+        "D) Permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Si s'ha d'obrir un pou en una zona de policia, cal sol·licitar autorització a l'Administració hidràulica competent.",
+      "sourceChunkId": "e17-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l05-q1",
+      "lessonId": "e17-l05",
+      "stem": "Què requereix un abocament?",
+      "options": [
+        "A) Autorització prèvia",
+        "B) Res",
+        "C) Declaració verbal",
+        "D) Permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "L'abocament directe o indirecte que pugui contaminar requereix autorització prèvia de l'Administració hidràulica competent.",
+      "sourceChunkId": "e17-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l05-q2",
+      "lessonId": "e17-l05",
+      "stem": "Què és una zona humida?",
+      "options": [
+        "A) Aiguamolls, torberes o aigües rases",
+        "B) Un aqüífer",
+        "C) Una llera",
+        "D) Un embassament només"
+      ],
+      "correct": 0,
+      "explanation": "Són zones humides els aiguamolls, torberes o aigües rases, permanents o temporals, dolces, salobres o salines, naturals o artificials.",
+      "sourceChunkId": "e17-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l05-q4",
+      "lessonId": "e17-l05",
+      "stem": "Què han de fer els infractors?",
+      "options": [
+        "A) Reposar les coses al seu estat anterior o indemnitzar",
+        "B) Res",
+        "C) Pagar sempre",
+        "D) Abandonar"
+      ],
+      "correct": 0,
+      "explanation": "Els infractors han de reposar les coses al seu estat anterior i, si no és possible, indemnitzar els danys ocasionats al DPH.",
+      "sourceChunkId": "e17-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e17-l05-q3",
+      "lessonId": "e17-l05",
+      "stem": "Quina és una infracció lleu?",
+      "options": [
+        "A) Danys al DPH ≤3.000 €",
+        "B) Danys de 3.000-15.000 €",
+        "C) Danys molt greus",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Són lleus les accions o omissions que causin danys al DPH quan la valoració no superi els 3.000 euros.",
+      "sourceChunkId": "e17-c015",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
