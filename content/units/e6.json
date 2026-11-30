@@ -1,0 +1,769 @@
+{
+  "unit": {
+    "id": "e6",
+    "block": "especific",
+    "title": "Normes generals i definicions",
+    "officialTopics": [],
+    "lessonIds": [
+      "e6-l01",
+      "e6-l02",
+      "e6-l03",
+      "e6-l04",
+      "e6-l05",
+      "e6-l06",
+      "e6-l07"
+    ],
+    "reviewQuestionIds": [
+      "e6-l01-q1",
+      "e6-l02-q1",
+      "e6-l03-q1",
+      "e6-l04-q1",
+      "e6-l05-q1",
+      "e6-l06-q1",
+      "e6-l07-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e6-l01",
+      "unitId": "e6",
+      "order": 0,
+      "title": "Normes generals i definicions",
+      "minutes": 4,
+      "cards": [
+        "**La protecció dels animals a Catalunya es**\n\nLa protecció dels animals a Catalunya es regula pel **Decret legislatiu 2/2008, de 15 d'abril**, pel qual s'aprova el text refós de la Llei de protecció dels animals. El 2023 es va aprovar la **Llei estatal 7/2023, de 28 de març**, de protecció dels drets i del benestar animal.\n**Animal de companyia:** animal domèstic que les persones mantenen a la llar per obtenir-ne companyia; gaudeixen sempre d'aquesta consideració els **gossos, els gats i les fures**. **Animal abandonat:** el que no va acompanyat de cap persona ni duu identificació; la persona propietària té un termini de **vint dies** per recuperar-lo.",
+        "**La Llei 7/2023 exclou del seu àmbit**\n\nLa Llei 7/2023 exclou del seu àmbit els **animals de producció**, els utilitzats en **espectacles taurins** i els destinats a **experimentació**, entre d'altres. Aquests es regeixen per la seva normativa específica."
+      ],
+      "keyPoints": [
+        "La protecció d'animals es regula pel Decret legislatiu 2/2008 (text refós) i la Llei estatal 7/2023.",
+        "Animal de companyia: domèstic mantingut a la llar per companyia (gossos, gats i fures sempre).",
+        "Animal abandonat: el que no va acompanyat ni identificat; termini de 20 dies per recuperar-lo.",
+        "La Llei 7/2023 exclou els animals de producció, els taurins i els d'experimentació."
+      ],
+      "examTraps": [
+        "No confondre animal domèstic (espècies que conviuen amb persones) amb animal de companyia (domèstic a la llar).",
+        "Els gossos, gats i fures gaudeixen sempre de la consideració d'animals de companyia."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e6-c001",
+          "heading": "6.1. Protecció d’animals: normes generals de protecció dels animals"
+        },
+        {
+          "chunkId": "e6-c002",
+          "heading": "6.1.1.2. Definicions"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Decret legislatiu 2/2008 (protecció dels animals) i Llei 7/2023",
+          "issue": "modificada",
+          "note": "Cal contrastar la vigència i el desplegament de la Llei 7/2023.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e6-l01-q1",
+        "e6-l01-q2",
+        "e6-l01-q4",
+        "e6-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e6-l02",
+      "unitId": "e6",
+      "order": 1,
+      "title": "Obligacions, prohibicions i responsabilitat",
+      "minutes": 4,
+      "cards": [
+        "**Les persones propietàries i posseïdores han de**\n\nLes persones propietàries i posseïdores han de mantenir els animals en **bones condicions higienicosanitàries, de benestar i de seguretat**, i donar-los l'atenció veterinària bàsica. Són responsables dels danys, perjudicis i molèsties que els animals ocasionin.\n**Prohibicions:** maltractar o agredir els animals, sotmetre'ls a pràctiques que els produeixin sofriments, subministrar-los substàncies nocives, **abandonar-los**, mantenir-los en instal·lacions indegudes, practicar-los mutilacions (llevat de necessitat terapèutica), no alimentar-los suficientment i vendre'ls a menors de **setze anys** sense autorització.\nEl **sacrifici** s'ha de fer de manera instantània, indolora i amb atordiment previ. Es prohibeix el sacrifici de gats, gossos i fures a les instal·lacions de companyia i als nuclis zoològics, excepte per motius humanitaris i sanitaris."
+      ],
+      "keyPoints": [
+        "Els posseïdors han de mantenir els animals en bones condicions higienicosanitàries, de benestar i seguretat.",
+        "Es prohibeix maltractar, abandonar, mutilar i no alimentar suficientment els animals.",
+        "Es prohibeix vendre animals a menors de 16 anys sense autorització.",
+        "El sacrifici ha de ser instantani i indolor, amb atordiment previ."
+      ],
+      "examTraps": [
+        "No confondre les prohibicions (maltractament, abandonament) amb les obligacions (bona atenció).",
+        "El sacrifici de gats, gossos i fures es prohibeix en instal·lacions de companyia, llevat de motius humanitaris/sanitaris."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e6-c004",
+          "heading": "6.1.1.3. Obligacions generals de les persones propietàries i posseïdores d’animals"
+        },
+        {
+          "chunkId": "e6-c005",
+          "heading": "6.1.1.7. Trasllat d’animals"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e6-l02-q1",
+        "e6-l02-q2",
+        "e6-l02-q4",
+        "e6-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e6-l03",
+      "unitId": "e6",
+      "order": 2,
+      "title": "Identificació, registre i recollida",
+      "minutes": 4,
+      "cards": [
+        "**Els gossos, gats i fures han de**\n\nEls **gossos, gats i fures** han de ser identificats mitjançant un **microxip homologat** i censats. Els ajuntaments porten un **cens municipal** i el departament competent gestiona el **Registre general d'animals de companyia**, únic i compatible amb els censos.\nLa persona propietària ha de comunicar l'alta, el canvi de residència o la mort en un termini de **tres mesos** des del naixement o **trenta dies** des de l'adquisició o el canvi. La **identificació és requisit previ i obligatori** per a qualsevol transacció; la transacció sense identificació és **nul·la**.\nCorrespon als **ajuntaments** recollir i controlar els animals abandonats, perduts o ensalvatgits i controlar els animals salvatges urbans. Poden delegar aquesta responsabilitat als ens locals supramunicipals."
+      ],
+      "keyPoints": [
+        "Els gossos, gats i fures s'han d'identificar amb microxip i censar.",
+        "El cens municipal i el Registre general d'animals de companyia són obligatoris.",
+        "La identificació és requisit previ per a qualsevol transacció; sense identificació és nul·la.",
+        "Els ajuntaments recol·leixen i controlen els animals abandonats o ensalvatgits."
+      ],
+      "examTraps": [
+        "No confondre el cens municipal (ajuntament) amb el Registre general (departament).",
+        "La identificació és obligatòria abans de qualsevol transacció."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e6-c007",
+          "heading": "6.1.1.12.. Registre general d’animals de companyia i censos municipals"
+        },
+        {
+          "chunkId": "e6-c008",
+          "heading": "6.1.1.13.. Identificació"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e6-l03-q1",
+        "e6-l03-q2",
+        "e6-l03-q4",
+        "e6-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e6-l04",
+      "unitId": "e6",
+      "order": 3,
+      "title": "Condicions de manteniment i gossos perillosos",
+      "minutes": 4,
+      "cards": [
+        "**A les vies públiques i llocs d'ús**\n\nA les vies públiques i llocs d'ús públic, els **gossos potencialment perillosos** han d'anar **lligats** (cadena o corretja de menys de **2 metres**) i proveïts de **morrió**, i no poden ésser conduïts per **menors de setze anys**. No es pot portar més d'un gos potencialment perillós per persona.\nCal una **llicència administrativa**, que expedeix l'**ajuntament**, per a la tinença i conducció de gossos potencialment perillosos. Els requisits inclouen ser major d'edat, no haver estat condemnat per determinats delictes i no estar privat del dret de tinença.\n**Manteniment:** es prohibeix mantenir animals de companyia en **vehicles estacionats més de 4 hores** (i mai com a lloc permanent). Les cadenes de subjecció han de ser proporcionals i no poden ser inferiors a **3 metres**."
+      ],
+      "keyPoints": [
+        "Els gossos potencialment perillosos han d'anar lligats (corretja <2 m) i amb morrió a la via pública.",
+        "No es pot portar més d'un gos potencialment perillós per persona ni per menors de 16 anys.",
+        "Cal llicència administrativa de l'ajuntament per tenir gossos potencialment perillosos.",
+        "Es prohibeix mantenir animals en vehicles estacionats més de 4 hores."
+      ],
+      "examTraps": [
+        "No confondre la corretja (<2 m) amb la cadena de subjecció (mínim 3 m).",
+        "La llicència de gos perillós l'expedeix l'ajuntament."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e6-c010",
+          "heading": "6.1.2.4. Mitjans de subjecció"
+        },
+        {
+          "chunkId": "e6-c011",
+          "heading": "6.1.3.1. Mesures de seguretat"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e6-l04-q1",
+        "e6-l04-q2",
+        "e6-l04-q4",
+        "e6-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e6-l05",
+      "unitId": "e6",
+      "order": 4,
+      "title": "Nuclis zoològics",
+      "minutes": 4,
+      "cards": [
+        "**Nucli zoològic: les agrupacions zoològiques per a**\n\n**Nucli zoològic:** les agrupacions zoològiques per a l'exhibició d'animals, les instal·lacions per al manteniment d'animals de companyia, els establiments de venda, els centres de cria i els centres de recollida d'animals. En queden excloses les instal·lacions d'animals de producció.\nEls nuclis zoològics han d'**inscriure's al Registre de nuclis zoològics**, dur un **llibre de registre oficial** actualitzat amb les dades d'entrada i sortida dels animals, i complir les condicions higienicosanitàries i de benestar adequades.\nEls **establiments de venda i centres de cria** han de vendre els animals **desparasitats**, sense malalties hereditàries, **identificats i esterilitzats**, disposar de servei veterinari i no exhibir-los als aparadors. Han de lliurar un document amb la identificació i les dades de l'animal."
+      ],
+      "keyPoints": [
+        "Nuclis zoològics: agrupacions per exhibició, venda, cria, recollida i manteniment d'animals.",
+        "Han d'inscriure's al Registre de nuclis zoològics i dur un llibre de registre oficial.",
+        "Han de complir condicions higienicosanitàries i de benestar.",
+        "Els establiments de venda han de vendre animals desparasitats, identificats i esterilitzats."
+      ],
+      "examTraps": [
+        "No confondre nucli zoològic (exhibició/venda/cria) amb centre d'acollida (recollida d'abandonats).",
+        "Els centres de cria i venda també són nuclis zoològics."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e6-c012",
+          "heading": "6.2.1. Introducció"
+        },
+        {
+          "chunkId": "e6-c013",
+          "heading": "6.2.2.4. Establiments de venda d’animals i centres de cria d’animals"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e6-l05-q1",
+        "e6-l05-q2",
+        "e6-l05-q4",
+        "e6-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e6-l06",
+      "unitId": "e6",
+      "order": 5,
+      "title": "Centres d'acollida d'animals de companyia",
+      "minutes": 3,
+      "cards": [
+        "**Els centres d'acollida d'animals de companyia es**\n\nEls **centres d'acollida d'animals de companyia** es regulen pel **Decret 243/1994, de 13 de setembre**, que estableix els requisits dels centres de recollida d'animals de companyia abandonats.\n**Definició:** és centre de recollida qualsevol centre declarat **nucli zoològic** pel departament competent que disposi del personal i les instal·lacions adequades per a la recollida, el manteniment i el control temporal o transitori dels animals de companyia abandonats.\n**Requisits:** han de disposar d'instal·lacions en correctes condicions higienicosanitàries i de seguretat, comptar amb un **veterinari** i tenir una **sala de tractaments o zona de quarantena**, subministrament d'aigua i corrent elèctric."
+      ],
+      "keyPoints": [
+        "Els centres d'acollida es regulen pel Decret 243/1994.",
+        "Són centres de recollida d'animals abandonats declarats nucli zoològic.",
+        "Han de tenir instal·lacions higienicosanitàries, veterinari i zona de quarantena.",
+        "L'objectiu és la recollida, manteniment i control temporal dels animals abandonats."
+      ],
+      "examTraps": [
+        "No confondre centre d'acollida (abandonats) amb nucli zoològic de venda o exhibició.",
+        "El centre de recollida ha d'estar declarat nucli zoològic."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e6-c015",
+          "heading": "6.2.2.10. Acreditació d’origen dels animals"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e6-l06-q1",
+        "e6-l06-q2",
+        "e6-l06-q4",
+        "e6-l06-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e6-l07",
+      "unitId": "e6",
+      "order": 6,
+      "title": "Infraccions i sancions",
+      "minutes": 4,
+      "cards": [
+        "**Les infraccions en matèria de protecció d'animals**\n\nLes infraccions en matèria de protecció d'animals es classifiquen en **lleus, greus i molt greus**. Són **molt greus**, entre d'altres, el maltractament amb conseqüències molt greus, l'abandonament amb danys greus i organitzar baralles d'animals.\nSón **greus**, entre d'altres, mantenir els animals sense alimentació o en instal·lacions inadequades amb risc greu, no vacunar-los, la venda ambulant no autoritzada i el maltractament amb conseqüències greus.\nLes infraccions es sancionen amb **multes de fins a 45.000 euros**, i poden comportar **comís d'animals** i **tancament d'instal·lacions**. Les infraccions lleus inclouen incompliments formals (no tenir el registre, no identificar l'animal, etc.)."
+      ],
+      "keyPoints": [
+        "Les infraccions es classifiquen en lleus, greus i molt greus.",
+        "Són molt greus: maltractament greu, abandonament amb danys, organitzar baralles.",
+        "Són greus: mantenir animals sense alimentació amb risc greu, no vacunar, venda ambulant.",
+        "Les multes poden arribar fins a 45.000 euros, amb comís i tancament."
+      ],
+      "examTraps": [
+        "No confondre infraccions lleus (formals) amb molt greus (maltractament greu, baralles).",
+        "El comís d'animals és una mesura sancionadora."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "e6-c016",
+          "heading": "6.4.1. Infraccions lleus"
+        },
+        {
+          "chunkId": "e6-c018",
+          "heading": "6.4.3. Infraccions molt greus"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e6-l07-q1",
+        "e6-l07-q2",
+        "e6-l07-q4",
+        "e6-l07-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e6-l01-q1",
+      "lessonId": "e6-l01",
+      "stem": "Quina norma aprova el text refós de protecció dels animals a Catalunya?",
+      "options": [
+        "A) El Decret legislatiu 2/2008",
+        "B) La Llei 39/2015",
+        "C) El Decret 266/2007",
+        "D) La Llei 1/1970"
+      ],
+      "correct": 0,
+      "explanation": "El Decret legislatiu 2/2008, de 15 d'abril, aprova el text refós de la Llei de protecció dels animals.",
+      "sourceChunkId": "e6-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l01-q2",
+      "lessonId": "e6-l01",
+      "stem": "Quins animals gaudeixen sempre de la consideració de companyia?",
+      "options": [
+        "A) Gossos, gats i fures",
+        "B) Només gossos",
+        "C) Els animals de producció",
+        "D) Els salvatges"
+      ],
+      "correct": 0,
+      "explanation": "Als efectes de la Llei, gaudeixen sempre de la consideració d'animals de companyia els gossos, els gats i les fures.",
+      "sourceChunkId": "e6-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l01-q4",
+      "lessonId": "e6-l01",
+      "stem": "Quin termini té la persona propietària per recuperar un animal recollit?",
+      "options": [
+        "A) Vint dies",
+        "B) Un mes",
+        "C) Tres mesos",
+        "D) Cap termini"
+      ],
+      "correct": 0,
+      "explanation": "Es notifica a la persona propietària que té un termini de vint dies per recuperar l'animal i abonar les despeses; transcorregut el termini, es considera abandonat.",
+      "sourceChunkId": "e6-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l01-q3",
+      "lessonId": "e6-l01",
+      "stem": "Què exclou la Llei 7/2023 del seu àmbit?",
+      "options": [
+        "A) Els animals de producció i els taurins",
+        "B) Els gossos",
+        "C) Els gats",
+        "D) Les fures"
+      ],
+      "correct": 0,
+      "explanation": "Queden exclosos, entre d'altres, els animals utilitzats en espectacles taurins, els animals de producció i els destinats a experimentació.",
+      "sourceChunkId": "e6-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l02-q1",
+      "lessonId": "e6-l02",
+      "stem": "Quina és una obligació de qui posseeix un animal?",
+      "options": [
+        "A) Mantenir-lo en bones condicions higienicosanitàries i de benestar",
+        "B) Abandonar-lo",
+        "C) No alimentar-lo",
+        "D) Maltractar-lo"
+      ],
+      "correct": 0,
+      "explanation": "Els posseïdors han de mantenir els animals en bones condicions higienicosanitàries, de benestar i de seguretat, i donar-los atenció veterinària bàsica.",
+      "sourceChunkId": "e6-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l02-q2",
+      "lessonId": "e6-l02",
+      "stem": "Què es prohibeix respecte als animals?",
+      "options": [
+        "A) Abandonar-los i maltractar-los",
+        "B) Tenir-ne",
+        "C) Alimentar-los",
+        "D) Passejar-los"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix maltractar, agredir, abandonar, mutilar i no alimentar suficientment els animals.",
+      "sourceChunkId": "e6-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l02-q4",
+      "lessonId": "e6-l02",
+      "stem": "Com s'ha de fer el sacrifici d'animals?",
+      "options": [
+        "A) De manera instantània, indolora i amb atordiment previ",
+        "B) Sense cap condició",
+        "C) Només de nit",
+        "D) Amb sofriment"
+      ],
+      "correct": 0,
+      "explanation": "El sacrifici s'ha de fer, en la mesura que sigui tècnicament possible, de manera instantània, indolora i amb atordiment previ.",
+      "sourceChunkId": "e6-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l02-q3",
+      "lessonId": "e6-l02",
+      "stem": "A qui es prohibeix vendre animals sense autorització?",
+      "options": [
+        "A) Als menors de 16 anys",
+        "B) Als majors d'edat",
+        "C) A tothom",
+        "D) Només als caçadors"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix vendre animals a les persones menors de setze anys i a les incapacitades sense l'autorització dels qui en tenen la potestat o custòdia.",
+      "sourceChunkId": "e6-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l03-q1",
+      "lessonId": "e6-l03",
+      "stem": "Com s'han d'identificar gossos, gats i fures?",
+      "options": [
+        "A) Amb microxip homologat",
+        "B) Amb collar",
+        "C) No cal identificar-los",
+        "D) Amb una foto"
+      ],
+      "correct": 0,
+      "explanation": "Els gossos, gats i fures han de ser identificats mitjançant la implantació d'un microxip homologat.",
+      "sourceChunkId": "e6-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l03-q2",
+      "lessonId": "e6-l03",
+      "stem": "Què passa amb una transacció feta sense identificació de l'animal?",
+      "options": [
+        "A) És nul·la i es té per no feta",
+        "B) És vàlida",
+        "C) Es pot fer igualment",
+        "D) Només cal DNI"
+      ],
+      "correct": 0,
+      "explanation": "La identificació és requisit previ i obligatori per a qualsevol transacció; la transacció duta a terme sense que hi consti la identificació és nul·la i es té per no feta.",
+      "sourceChunkId": "e6-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l03-q4",
+      "lessonId": "e6-l03",
+      "stem": "Qui recull els animals abandonats?",
+      "options": [
+        "A) Els ajuntaments",
+        "B) El jutge",
+        "C) La Generalitat en exclusiva",
+        "D) Ningú"
+      ],
+      "correct": 0,
+      "explanation": "Correspon als ajuntaments recollir i controlar els animals abandonats, perduts o ensalvatgits.",
+      "sourceChunkId": "e6-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l03-q3",
+      "lessonId": "e6-l03",
+      "stem": "Quin termini hi ha per comunicar l'adquisició d'un animal al cens?",
+      "options": [
+        "A) Trenta dies",
+        "B) Un any",
+        "C) Sis mesos",
+        "D) Cap termini"
+      ],
+      "correct": 0,
+      "explanation": "La persona propietària té trenta dies des de l'adquisició (o tres mesos des del naixement) per comunicar-ho al cens municipal o al Registre general.",
+      "sourceChunkId": "e6-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l04-q1",
+      "lessonId": "e6-l04",
+      "stem": "Com han d'anar els gossos potencialment perillosos a la via pública?",
+      "options": [
+        "A) Lligats (corretja <2 m) i amb morrió",
+        "B) Solts",
+        "C) Sense morrió",
+        "D) Amb corretja de 5 m"
+      ],
+      "correct": 0,
+      "explanation": "Han d'anar lligats amb cadena o corretja de menys de 2 metres i proveïts del morrió, i no conduïts per menors de 16 anys.",
+      "sourceChunkId": "e6-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l04-q2",
+      "lessonId": "e6-l04",
+      "stem": "Qui expedeix la llicència per tenir gossos potencialment perillosos?",
+      "options": [
+        "A) L'ajuntament",
+        "B) El jutge",
+        "C) La Generalitat",
+        "D) La Guàrdia Civil"
+      ],
+      "correct": 0,
+      "explanation": "Cal una llicència administrativa, que expedeix l'ajuntament, per a la tinença i conducció de gossos potencialment perillosos.",
+      "sourceChunkId": "e6-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l04-q4",
+      "lessonId": "e6-l04",
+      "stem": "Quant de temps es prohibeix mantenir un animal en un vehicle estacionat?",
+      "options": [
+        "A) Més de 4 hores",
+        "B) Més de 10 minuts",
+        "C) Tot el dia",
+        "D) No es prohibeix"
+      ],
+      "correct": 0,
+      "explanation": "És prohibit mantenir els animals de companyia en vehicles estacionats més de 4 hores; en cap cas poden ser el lloc que els albergui de forma permanent.",
+      "sourceChunkId": "e6-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l04-q3",
+      "lessonId": "e6-l04",
+      "stem": "Quina és la longitud mínima de la cadena de subjecció?",
+      "options": [
+        "A) 3 metres",
+        "B) 2 metres",
+        "C) 1 metre",
+        "D) 5 metres"
+      ],
+      "correct": 0,
+      "explanation": "En cap cas la longitud de la cadena no serà inferior als 3 metres.",
+      "sourceChunkId": "e6-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l05-q1",
+      "lessonId": "e6-l05",
+      "stem": "Què és un nucli zoològic?",
+      "options": [
+        "A) Una agrupació per exhibició, venda, cria o recollida d'animals",
+        "B) Un centre d'acollida només",
+        "C) Un parc natural",
+        "D) Una gossera abandonada"
+      ],
+      "correct": 0,
+      "explanation": "Són nuclis zoològics les agrupacions per a l'exhibició, el manteniment, la venda, la cria i la recollida d'animals.",
+      "sourceChunkId": "e6-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l05-q2",
+      "lessonId": "e6-l05",
+      "stem": "Què han de fer els nuclis zoològics?",
+      "options": [
+        "A) Inscriure's al Registre de nuclis zoològics i dur un llibre de registre",
+        "B) Res",
+        "C) Tancar",
+        "D) Només vendre"
+      ],
+      "correct": 0,
+      "explanation": "Han d'inscriure's al Registre de nuclis zoològics i dur un llibre de registre oficial actualitzat.",
+      "sourceChunkId": "e6-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l05-q4",
+      "lessonId": "e6-l05",
+      "stem": "En quines condicions han de vendre els animals els establiments?",
+      "options": [
+        "A) Desparasitats, identificats i esterilitzats",
+        "B) Sense condicions",
+        "C) Només de nit",
+        "D) Sense documentació"
+      ],
+      "correct": 0,
+      "explanation": "Han de vendre els animals desparasitats, sense malalties hereditàries, identificats i esterilitzats, i lliurar un document amb les dades.",
+      "sourceChunkId": "e6-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l05-q3",
+      "lessonId": "e6-l05",
+      "stem": "Han d'exhibir els animals als aparadors les botigues?",
+      "options": [
+        "A) No",
+        "B) Sí, sempre",
+        "C) Només els gats",
+        "D) Només a l'estiu"
+      ],
+      "correct": 0,
+      "explanation": "Els establiments han de mantenir els animals en un lloc adequat i no exhibir-los als aparadors.",
+      "sourceChunkId": "e6-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l06-q1",
+      "lessonId": "e6-l06",
+      "stem": "Quina norma regula els centres d'acollida d'animals?",
+      "options": [
+        "A) El Decret 243/1994",
+        "B) La Llei 39/2015",
+        "C) El Decret 266/2007",
+        "D) La Llei 1/1970"
+      ],
+      "correct": 0,
+      "explanation": "Els centres d'acollida es regulen pel Decret 243/1994, de 13 de setembre.",
+      "sourceChunkId": "e6-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l06-q2",
+      "lessonId": "e6-l06",
+      "stem": "Què és un centre de recollida d'animals abandonats?",
+      "options": [
+        "A) Un centre declarat nucli zoològic amb personal i instal·lacions adequats",
+        "B) Una botiga",
+        "C) Un parc",
+        "D) Un domicili particular"
+      ],
+      "correct": 0,
+      "explanation": "És qualsevol centre declarat nucli zoològic que disposi del personal i les instal·lacions per a la recollida, manteniment i control temporal dels animals abandonats.",
+      "sourceChunkId": "e6-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l06-q4",
+      "lessonId": "e6-l06",
+      "stem": "Què ha de tenir un centre d'acollida?",
+      "options": [
+        "A) Veterinari i zona de quarantena",
+        "B) Només una gàbia",
+        "C) Res",
+        "D) Una botiga"
+      ],
+      "correct": 0,
+      "explanation": "Han de comptar amb un veterinari i disposar d'una sala de tractaments, llatzeret o zona de quarantena, aigua i corrent elèctric.",
+      "sourceChunkId": "e6-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l06-q3",
+      "lessonId": "e6-l06",
+      "stem": "Quina és la finalitat del centre de recollida?",
+      "options": [
+        "A) La recollida, manteniment i control temporal dels animals abandonats",
+        "B) La venda",
+        "C) L'exhibició",
+        "D) La cria intensiva"
+      ],
+      "correct": 0,
+      "explanation": "La finalitat és la recollida, el manteniment i el control temporal o transitori dels animals de companyia abandonats.",
+      "sourceChunkId": "e6-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l07-q1",
+      "lessonId": "e6-l07",
+      "stem": "Com es classifiquen les infraccions de protecció d'animals?",
+      "options": [
+        "A) Només lleus",
+        "B) Lleus, greus i molt greus",
+        "C) Greus i molt greus",
+        "D) Penals només"
+      ],
+      "correct": 1,
+      "explanation": "Les infraccions es classifiquen en lleus, greus i molt greus.",
+      "sourceChunkId": "e6-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l07-q2",
+      "lessonId": "e6-l07",
+      "stem": "Quina és una infracció molt greu?",
+      "options": [
+        "A) Organitzar baralles de gossos",
+        "B) No identificar un animal",
+        "C) Arribar tard",
+        "D) Tenir el registre"
+      ],
+      "correct": 0,
+      "explanation": "Organitzar baralles de gossos, de galls o d'altres animals, i participar-hi, és una infracció molt greu.",
+      "sourceChunkId": "e6-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l07-q4",
+      "lessonId": "e6-l07",
+      "stem": "Quina és la multa màxima?",
+      "options": [
+        "A) Fins a 45.000 euros",
+        "B) Fins a 3.000 euros",
+        "C) Fins a 600 euros",
+        "D) Cap multa"
+      ],
+      "correct": 0,
+      "explanation": "Les infraccions es sancionen amb multes de fins a 45.000 euros, amb possible comís d'animals i tancament.",
+      "sourceChunkId": "e6-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e6-l07-q3",
+      "lessonId": "e6-l07",
+      "stem": "Quina és una infracció lleu?",
+      "options": [
+        "A) No tenir l'animal identificat o no inscrit al registre",
+        "B) Organitzar baralles",
+        "C) Maltractament greu",
+        "D) Abandonament amb danys"
+      ],
+      "correct": 0,
+      "explanation": "No tenir l'animal inscrit al Registre general o no dur-lo identificat són infraccions lleus.",
+      "sourceChunkId": "e6-c016",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}

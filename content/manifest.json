@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:58:17.183Z",
+  "generatedAt": "2026-11-30T09:01:24.826Z",
   "units": [
     {
       "id": "e1",
@@ -43,6 +43,14 @@
       "sha256": "45b4f699b4416f48"
     },
     {
+      "id": "e6",
+      "title": "Normes generals i definicions",
+      "block": "especific",
+      "lessons": 7,
+      "questions": 28,
+      "sha256": "60ba93b2de6f08ce"
+    },
+    {
       "id": "g1",
       "title": "La Constitució espanyola: aprovació i estructura",
       "block": "general",
@@ -76,8 +84,8 @@
     }
   ],
   "totals": {
-    "units": 9,
-    "lessons": 67,
-    "questions": 276
+    "units": 10,
+    "lessons": 74,
+    "questions": 304
   }
 }
