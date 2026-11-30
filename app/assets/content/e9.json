@@ -1,0 +1,658 @@
+{
+  "unit": {
+    "id": "e9",
+    "block": "especific",
+    "title": "Normativa i prevenció d'incendis",
+    "officialTopics": [],
+    "lessonIds": [
+      "e9-l01",
+      "e9-l02",
+      "e9-l03",
+      "e9-l04",
+      "e9-l05",
+      "e9-l06"
+    ],
+    "reviewQuestionIds": [
+      "e9-l01-q1",
+      "e9-l02-q1",
+      "e9-l03-q1",
+      "e9-l04-q1",
+      "e9-l05-q1",
+      "e9-l06-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e9-l01",
+      "unitId": "e9",
+      "order": 0,
+      "title": "Normativa i prevenció d'incendis",
+      "minutes": 4,
+      "cards": [
+        "**La prevenció d'incendis forestals forma part de**\n\nLa prevenció d'incendis forestals forma part de les competències en matèria d'intervenció administrativa i usos de la forest, com a **competència compartida** de la Generalitat (art. 116.2.b EAC).\nLa **legislació bàsica estatal** és la **Llei estatal 43/2003, de 21 de novembre, de forests** (capítol dedicat als incendis, arts. 43-50). A Catalunya, la **Llei 6/1988, de 30 de març, forestal** conté regulacions sobre incendis (arts. 33, 39 i 40).\nDiversos reglaments regulen la prevenció: **Decret 64/1995** (mesures de prevenció), **Decret 130/1998** (carreteres), **Decret 268/1996** (línies elèctriques) i l'**Ordre MAB/62/2003**. Amb rang de llei, la **Llei 5/2003** i el **Decret 123/2005** regulen les urbanitzacions en terrenys forestals."
+      ],
+      "keyPoints": [
+        "La prevenció d'incendis és competència compartida de la Generalitat (art. 116.2.b EAC).",
+        "Normativa bàsica: Llei estatal 43/2003 de forests i Llei 6/1988 forestal de Catalunya.",
+        "Reglaments: Decret 64/1995, Decret 130/1998 (carreteres), Decret 268/1996 (línies elèctriques).",
+        "Llei 5/2003 i Decret 123/2005 (urbanitzacions en terrenys forestals)."
+      ],
+      "examTraps": [
+        "No confondre la Llei estatal 43/2003 (bases) amb la Llei 6/1988 (Catalunya).",
+        "La prevenció és competència compartida (art. 116.2.b EAC), no exclusiva."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e9-c001",
+          "heading": "9.1. Prevenció d’incendis forestals: normativa i regulació d’aplicació a"
+        },
+        {
+          "chunkId": "e9-c004",
+          "heading": "9.1.3. Regulació de la Llei 6/1988, forestal de Catalunya"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e9-l01-q1",
+        "e9-l01-q2",
+        "e9-l01-q4",
+        "e9-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e9-l02",
+      "unitId": "e9",
+      "order": 1,
+      "title": "Mesures de prevenció i períodes de risc",
+      "minutes": 4,
+      "cards": [
+        "**Qualsevol persona que adverteixi un incendi forestal**\n\nQualsevol persona que adverteixi un incendi forestal està obligada a **avisar** l'autoritat competent o els serveis d'emergència i, si escau, a col·laborar en l'extinció. Es prohibeix el **canvi d'ús forestal** dels terrenys incendiats.\nDel **15 de març al 15 d'octubre**, als terrenys forestals i a la franja de **500 metres** que els envolta, es prohibeix encendre foc per a qualsevol activitat, llençar objectes encesos i utilitzar maquinària que generi espurnes (llevat d'autorització).\nQuan el risc meteorològic és **extrem**, el departament competent pot dictar **mesures extraordinàries** en dies i zones concrets: prohibició de qualsevol foc (inclosos fogons i barbacoes), d'aprofitaments forestals, de circulació no vinculada i d'acampada lliure."
+      ],
+      "keyPoints": [
+        "Obligació d'avisar l'existència d'un incendi i col·laborar en l'extinció.",
+        "Es prohibeix el canvi d'ús forestal dels terrenys incendiats.",
+        "Del 15 de març al 15 d'octubre es prohibeix encendre foc en terrenys forestals i franja de 500 m.",
+        "En risc extrem es poden dictar mesures extraordinàries (prohibició de foc, aprofitaments, circulació)."
+      ],
+      "examTraps": [
+        "No confondre el període general (15 març-15 octubre) amb el d'alta muntanya (1 octubre-30 abril).",
+        "Les mesures extraordinàries s'adopten en dies i zones concrets per risc extrem."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e9-c002",
+          "heading": "9.1.2. Regulació bàsica estatal: la Llei estatal 43/2003, de forests"
+        },
+        {
+          "chunkId": "e9-c006",
+          "heading": "Resta prohibit:"
+        },
+        {
+          "chunkId": "e9-c007",
+          "heading": "9.1.5.7. Mesures extraordinàries"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e9-l02-q1",
+        "e9-l02-q2",
+        "e9-l02-q4",
+        "e9-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e9-l03",
+      "unitId": "e9",
+      "order": 2,
+      "title": "Infraccions en matèria d'incendis",
+      "minutes": 3,
+      "cards": [
+        "**L'incompliment de les normes que regulen les**\n\nL'**incompliment de les normes** que regulen les mesures de prevenció d'incendis (Decret 64/1995, Decret 130/1998, Decret 268/1996, etc.) és constitutiu d'**infracció**, que es tipifica i sanciona segons la Llei 6/1988 forestal de Catalunya i la normativa de prevenció.\nEls **agents rurals i altres agents de l'autoritat** poden establir *in situ* mesures complementàries per millorar la seguretat i **aturar les actuacions** que s'estiguin duent a terme quan les condicions meteorològiques així ho aconsellin.\nLes infraccions es graduen segons la gravetat i el risc generat. Les sancions poden incloure multes i, si escau, la suspensió d'autoritzacions."
+      ],
+      "keyPoints": [
+        "L'incompliment de les mesures de prevenció és una infracció.",
+        "Les infraccions es classifiquen segons la Llei 6/1988 i el Decret 64/1995.",
+        "Els agents rurals poden suspendre in situ autoritzacions i prendre mesures complementàries.",
+        "Les sancions es graduen segons la gravetat i el risc."
+      ],
+      "examTraps": [
+        "No confondre infraccions de prevenció (administratives) amb delictes (penals).",
+        "Els agents poden aturar actuacions in situ quan les condicions meteorològiques ho aconsellin."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e9-c009",
+          "heading": "9.1.12. Normativa de referència"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e9-l03-q1",
+        "e9-l03-q2",
+        "e9-l03-q4",
+        "e9-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e9-l04",
+      "unitId": "e9",
+      "order": 3,
+      "title": "El Pla INFOCAT",
+      "minutes": 5,
+      "cards": [
+        "**L'INFOCAT és el Pla especial d'emergències per**\n\nL'**INFOCAT** és el **Pla especial d'emergències per a incendis forestals de Catalunya**. Defineix conceptes operatius: incendi **actiu** (es propaga lliurement), **estabilitzat** (no supera la capacitat d'extinció), **controlat** (no es propaga però té punts calents) i **extingit** (no es pot reiniciar).\nEl **període de risc remarcable** és del **15 de març al 15 d'octubre**; per a comarques d'**alta muntanya**, de l'**1 d'octubre al 30 d'abril** (prorrogable fins al 31 de maig). Es poden avançar o allargar segons la meteorologia.\nL'INFOCAT s'estructura segons el model del PROCICAT, amb la Direcció del Pla, el Consell Assessor i el Gabinet d'Informació (Comitè d'Emergències), ubicat al **CECAT**. Es pot activar en **fase d'alerta** o **d'emergència** (Emergència 1 i 2)."
+      ],
+      "keyPoints": [
+        "L'INFOCAT és el Pla especial d'emergències per a incendis forestals de Catalunya.",
+        "Defineix conceptes: incendi actiu, estabilitzat, controlat i extingit.",
+        "Període de risc remarcable: 15 març-15 octubre (alta muntanya: 1 octubre-30 abril).",
+        "Fases: prealerta, alerta i emergència (1 i 2); estructura segons el PROCICAT (CECAT)."
+      ],
+      "examTraps": [
+        "No confondre incendi controlat (no es propaga però amb punts calents) amb extingit (no es pot reiniciar).",
+        "El període d'alta muntanya (1 oct-30 abril) és diferent del general."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e9-c011",
+          "heading": "9.3.1.2. Abast institucional i corporatiu"
+        },
+        {
+          "chunkId": "e9-c013",
+          "heading": "9.3.5. Períodes de perill d’incendi forestal"
+        },
+        {
+          "chunkId": "e9-c014",
+          "heading": "9.3.8. Operativitat. Fases del Pla INFOCAT"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e9-l04-q1",
+        "e9-l04-q2",
+        "e9-l04-q4",
+        "e9-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e9-l05",
+      "unitId": "e9",
+      "order": 4,
+      "title": "Les agrupacions de defensa forestal (ADF)",
+      "minutes": 4,
+      "cards": [
+        "**Les ADF són entitats sense ànim de**\n\nLes **ADF** són **entitats sense ànim de lucre** formades per propietaris forestals, ajuntaments del seu àmbit, voluntaris i entitats municipals adherides, amb la finalitat de dur a terme actuacions de vigilància i prevenció d'incendis i reforestació.\nEs van regular a l'**Ordre de 6 d'octubre de 1986** i després a la **Llei forestal de Catalunya** (Llei 6/1988), que els reconeix personalitat jurídica plena. Poden formar part ajuntaments, titulars forestals, organitzacions agràries i associacions de defensa de la natura.\nPer constituir-se cal que estiguin representats com a mínim el **20% dels titulars forestals** o que la superfície agrupada sigui el **30% de la superfície forestal**, i que en formi part l'ajuntament. Cada ajuntament no pot formar part de més d'una ADF. Les ADF s'inscriuen en un registre especial."
+      ],
+      "keyPoints": [
+        "Les ADF són entitats sense ànim de lucre formades per propietaris forestals, ajuntaments i voluntaris.",
+        "Es van regular a l'Ordre de 6 d'octubre de 1986 i a la Llei forestal de Catalunya.",
+        "Cal representar el 20% dels titulars o el 30% de la superfície forestal.",
+        "Cada ajuntament no pot formar part de més d'una ADF."
+      ],
+      "examTraps": [
+        "No confondre ADF (defensa forestal) amb els serveis d'extinció (bombers).",
+        "El 20% de titulars o el 30% de superfície són els llindars de constitució."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e9-c014",
+          "heading": "9.4. Les agrupacions de defensa forestal (ADF): regulació legal"
+        },
+        {
+          "chunkId": "e9-c015",
+          "heading": "9.4.2. Regulació"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e9-l05-q1",
+        "e9-l05-q2",
+        "e9-l05-q4",
+        "e9-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e9-l06",
+      "unitId": "e9",
+      "order": 5,
+      "title": "El Pla Alfa",
+      "minutes": 3,
+      "cards": [
+        "**El Pla Alfa és el pla de**\n\nEl **Pla Alfa** és el pla de prevenció i lluita contra incendis forestals, que estableix **nivells** (0, 1, 2 i 3) en funció del risc meteorològic i de la perillositat.\nEn els **nivells alt i extrem (2 i 3)** es prohibeixen o restringeixen activitats susceptibles de provocar incendis: encendre foc, activitats esportives, treballs forestals o agrícoles i ús de barbacoes, i es pot restringir l'accés als massissos muntanyosos.\nL'**activació del Pla Alfa en nivell 3** comporta l'**activació de l'INFOCAT en fase d'alerta**. Cada nivell comporta un grau de mobilització dels efectius de la Direcció General d'Agents Rurals."
+      ],
+      "keyPoints": [
+        "El Pla Alfa és el pla de prevenció i lluita contra incendis (nivells 0-3).",
+        "En nivells alt i extrem (2 i 3) es restringeixen activitats amb risc.",
+        "L'activació del Pla Alfa en nivell 3 comporta l'activació de l'INFOCAT en alerta.",
+        "La mobilització dels Agents Rurals depèn del nivell activat."
+      ],
+      "examTraps": [
+        "No confondre el Pla Alfa (prevenció per nivells) amb l'INFOCAT (emergència).",
+        "El nivell 3 del Pla Alfa activa l'INFOCAT en fase d'alerta."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "e9-c016",
+          "heading": "9.5.4. Vinculació amb mesures preventives"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e9-l06-q1",
+        "e9-l06-q2",
+        "e9-l06-q4",
+        "e9-l06-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e9-l01-q1",
+      "lessonId": "e9-l01",
+      "stem": "Qui té la competència de prevenció d'incendis?",
+      "options": [
+        "A) La Generalitat, com a competència compartida (art. 116.2.b EAC)",
+        "B) L'Estat en exclusiva",
+        "C) Els municipis sols",
+        "D) La Unió Europea"
+      ],
+      "correct": 0,
+      "explanation": "La prevenció d'incendis forma part de les competències com a competència compartida de la Generalitat (art. 116.2.b EAC).",
+      "sourceChunkId": "e9-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l01-q2",
+      "lessonId": "e9-l01",
+      "stem": "Quina és la llei bàsica estatal de forests?",
+      "options": [
+        "A) La Llei estatal 43/2003, de 21 de novembre",
+        "B) La Llei 6/1988",
+        "C) La Llei 39/2015",
+        "D) La Llei 5/2003"
+      ],
+      "correct": 0,
+      "explanation": "La Llei estatal 43/2003, de 21 de novembre, de forests és la legislació bàsica estatal, amb un capítol dedicat als incendis.",
+      "sourceChunkId": "e9-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l01-q4",
+      "lessonId": "e9-l01",
+      "stem": "Quin decret regula les mesures de prevenció en àrees d'influència de carreteres?",
+      "options": [
+        "A) El Decret 130/1998",
+        "B) El Decret 266/2007",
+        "C) El Decret 184/2022",
+        "D) El Decret 12/2023"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 130/1998, de 12 de maig, estableix mesures de prevenció d'incendis en les àrees d'influència de carreteres.",
+      "sourceChunkId": "e9-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l01-q3",
+      "lessonId": "e9-l01",
+      "stem": "Quina llei regula les urbanitzacions en terrenys forestals?",
+      "options": [
+        "A) La Llei 5/2003 (i Decret 123/2005)",
+        "B) La Llei 43/2003",
+        "C) La Llei 6/1988",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 5/2003, de 22 d'abril, i el Decret 123/2005 regulen la prevenció en urbanitzacions, nuclis, edificacions i instal·lacions en terrenys forestals.",
+      "sourceChunkId": "e9-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l02-q1",
+      "lessonId": "e9-l02",
+      "stem": "Què ha de fer qui adverteixi un incendi?",
+      "options": [
+        "A) Avisar l'autoritat i col·laborar en l'extinció",
+        "B) Res",
+        "C) Fugir",
+        "D) Apagar-lo sol sempre"
+      ],
+      "correct": 0,
+      "explanation": "Qualsevol persona que adverteixi un incendi està obligada a avisar l'autoritat competent o els serveis d'emergència i a col·laborar en l'extinció.",
+      "sourceChunkId": "e9-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l02-q2",
+      "lessonId": "e9-l02",
+      "stem": "Quin és el període general de risc remarcable?",
+      "options": [
+        "A) Del 15 de març al 15 d'octubre",
+        "B) Tot l'any",
+        "C) Del 1 de gener al 31 de desembre",
+        "D) Només l'estiu"
+      ],
+      "correct": 0,
+      "explanation": "La normativa defineix una època de risc remarcable del 15 de març al 15 d'octubre (i alt risc del 15 de juny al 15 de setembre en alguns municipis).",
+      "sourceChunkId": "e9-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l02-q4",
+      "lessonId": "e9-l02",
+      "stem": "Què es prohibeix respecte als terrenys incendiats?",
+      "options": [
+        "A) El canvi d'ús forestal",
+        "B) La restauració",
+        "C) La investigació",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Queda prohibit el canvi de l'ús forestal dels terrenys incendiats; les CCAA han de garantir la restauració de la vegetació.",
+      "sourceChunkId": "e9-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l02-q3",
+      "lessonId": "e9-l02",
+      "stem": "Què pot fer el departament en risc extrem?",
+      "options": [
+        "A) Dictar mesures extraordinàries (prohibició de foc, aprofitaments, circulació)",
+        "B) Res",
+        "C) Suspendre la prevenció",
+        "D) Només avisar"
+      ],
+      "correct": 0,
+      "explanation": "En risc extrem, el departament pot dictar mesures extraordinàries aplicables en dies i zones concrets, com prohibir qualsevol foc, aprofitaments, circulació no vinculada i acampada lliure.",
+      "sourceChunkId": "e9-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l03-q1",
+      "lessonId": "e9-l03",
+      "stem": "Què és l'incompliment de les mesures de prevenció?",
+      "options": [
+        "A) Una infracció",
+        "B) Una obligació",
+        "C) Un dret",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "L'incompliment de les normes de prevenció d'incendis és constitutiu d'infracció, tipificada a la Llei 6/1988 i la normativa de prevenció.",
+      "sourceChunkId": "e9-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l03-q2",
+      "lessonId": "e9-l03",
+      "stem": "Què poden fer els agents rurals in situ?",
+      "options": [
+        "A) Suspendre actuacions i prendre mesures complementàries de seguretat",
+        "B) Res",
+        "C) Cobrar multes sempre",
+        "D) Deturar persones"
+      ],
+      "correct": 0,
+      "explanation": "Els agents poden establir in situ mesures complementàries i aturar les actuacions quan les condicions meteorològiques ho aconsellin.",
+      "sourceChunkId": "e9-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l03-q4",
+      "lessonId": "e9-l03",
+      "stem": "Com es graduen les infraccions?",
+      "options": [
+        "A) Segons la gravetat i el risc generat",
+        "B) Sempre igual",
+        "C) Segons l'edat",
+        "D) No es graduen"
+      ],
+      "correct": 0,
+      "explanation": "Les infraccions es graduen segons la gravetat i el risc; les sancions poden incloure multes i suspensió d'autoritzacions.",
+      "sourceChunkId": "e9-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l03-q3",
+      "lessonId": "e9-l03",
+      "stem": "Quina llei tipifica les infraccions forestals?",
+      "options": [
+        "A) La Llei 6/1988 forestal de Catalunya",
+        "B) La Llei 39/2015",
+        "C) La Llei 42/2007",
+        "D) El Codi penal"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 6/1988, de 30 de març, forestal de Catalunya tipifica les infraccions en matèria de prevenció d'incendis.",
+      "sourceChunkId": "e9-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l04-q1",
+      "lessonId": "e9-l04",
+      "stem": "Què és l'INFOCAT?",
+      "options": [
+        "A) El Pla especial d'emergències per a incendis forestals de Catalunya",
+        "B) Una llei",
+        "C) Un centre de meteorologia",
+        "D) Una ADF"
+      ],
+      "correct": 0,
+      "explanation": "L'INFOCAT és el Pla especial d'emergències per a incendis forestals de Catalunya.",
+      "sourceChunkId": "e9-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l04-q2",
+      "lessonId": "e9-l04",
+      "stem": "Quan un incendi està \"controlat\"?",
+      "options": [
+        "A) Quan no es propaga lliurement però té punts calents",
+        "B) Quan no es pot reiniciar",
+        "C) Quan s'ha extingit",
+        "D) Quan comença"
+      ],
+      "correct": 0,
+      "explanation": "L'incendi controlat és quan el foc ja no es propaga lliurement, però encara té punts calents que poden reactivar-lo; falta la rematada del perímetre.",
+      "sourceChunkId": "e9-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l04-q4",
+      "lessonId": "e9-l04",
+      "stem": "Quin és el període de risc remarcable general?",
+      "options": [
+        "A) Del 15 de març al 15 d'octubre",
+        "B) Del 1 d'octubre al 30 d'abril",
+        "C) Tot l'any",
+        "D) Només el desembre"
+      ],
+      "correct": 0,
+      "explanation": "El període general de risc remarcable és del 15 de març al 15 d'octubre (el d'alta muntanya és de l'1 d'octubre al 30 d'abril).",
+      "sourceChunkId": "e9-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l04-q3",
+      "lessonId": "e9-l04",
+      "stem": "On s'ubica el Comitè d'Emergències de l'INFOCAT?",
+      "options": [
+        "A) Al CECAT",
+        "B) A l'Ajuntament",
+        "C) Al jutjat",
+        "D) A la Generalitat"
+      ],
+      "correct": 0,
+      "explanation": "El Comitè d'Emergències s'ubica ordinàriament al Centre de Coordinació Operativa de Catalunya (CECAT).",
+      "sourceChunkId": "e9-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l05-q1",
+      "lessonId": "e9-l05",
+      "stem": "Què són les ADF?",
+      "options": [
+        "A) Entitats sense ànim de lucre de propietaris forestals i ajuntaments per a la defensa forestal",
+        "B) Empreses públiques",
+        "C) Jutjats",
+        "D) Partits polítics"
+      ],
+      "correct": 0,
+      "explanation": "Les ADF són entitats sense ànim de lucre formades per propietaris forestals, ajuntaments i voluntaris, per a la vigilància i prevenció d'incendis.",
+      "sourceChunkId": "e9-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l05-q2",
+      "lessonId": "e9-l05",
+      "stem": "Quin és el llindar de constitució d'una ADF?",
+      "options": [
+        "A) El 20% dels titulars o el 30% de la superfície forestal",
+        "B) El 50% dels titulars",
+        "C) El 10% de la superfície",
+        "D) Cap llindar"
+      ],
+      "correct": 0,
+      "explanation": "Cal representar com a mínim el 20% dels titulars forestals o que la superfície agrupada representi el 30% de la superfície forestal.",
+      "sourceChunkId": "e9-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l05-q4",
+      "lessonId": "e9-l05",
+      "stem": "Quants ajuntaments poden formar part d'una ADF?",
+      "options": [
+        "A) Només un (no més d'una ADF per ajuntament)",
+        "B) Tots",
+        "C) Cap",
+        "D) Dos"
+      ],
+      "correct": 0,
+      "explanation": "Cada ajuntament no pot formar part de més d'una ADF.",
+      "sourceChunkId": "e9-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l05-q3",
+      "lessonId": "e9-l05",
+      "stem": "Quina norma regula les ADF?",
+      "options": [
+        "A) L'Ordre de 6 d'octubre de 1986 i la Llei forestal de Catalunya",
+        "B) La Llei 39/2015",
+        "C) El Reglament d'armes",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "Les ADF es van regular a l'Ordre de 6 d'octubre de 1986 i a la Llei forestal de Catalunya (Llei 6/1988).",
+      "sourceChunkId": "e9-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l06-q1",
+      "lessonId": "e9-l06",
+      "stem": "Què és el Pla Alfa?",
+      "options": [
+        "A) El pla de prevenció i lluita contra incendis per nivells",
+        "B) Una llei",
+        "C) Un centre meteorològic",
+        "D) Una ADF"
+      ],
+      "correct": 0,
+      "explanation": "El Pla Alfa és el pla de prevenció i lluita contra incendis forestals, estructurat per nivells (0-3).",
+      "sourceChunkId": "e9-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l06-q2",
+      "lessonId": "e9-l06",
+      "stem": "Què passa en nivells alts i extrems (2 i 3)?",
+      "options": [
+        "A) Es restringeixen activitats amb risc d'incendi",
+        "B) No es fa res",
+        "C) Es permet tot",
+        "D) Es tanca el bosc"
+      ],
+      "correct": 0,
+      "explanation": "En nivells 2 i 3 es prohibeixen o restringeixen activitats com encendre foc, treballs forestals, activitats agrícoles i barbacoes.",
+      "sourceChunkId": "e9-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l06-q4",
+      "lessonId": "e9-l06",
+      "stem": "Què comporta l'activació del Pla Alfa en nivell 3?",
+      "options": [
+        "A) L'activació de l'INFOCAT en fase d'alerta",
+        "B) Res",
+        "C) La fi de la prevenció",
+        "D) Una multa"
+      ],
+      "correct": 0,
+      "explanation": "L'activació del Pla Alfa en nivell 3 en comporta l'activació de l'INFOCAT en fase d'alerta.",
+      "sourceChunkId": "e9-c016",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e9-l06-q3",
+      "lessonId": "e9-l06",
+      "stem": "Què depèn del nivell del Pla Alfa?",
+      "options": [
+        "A) El grau de mobilització dels efectius d'Agents Rurals",
+        "B) El pressupost anual",
+        "C) L'edat dels agents",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Cada nivell comporta un grau de mobilització i desplegament tàctic dels efectius de la Direcció General d'Agents Rurals.",
+      "sourceChunkId": "e9-c016",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
