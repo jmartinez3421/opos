@@ -274,3 +274,11 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   cal aquest document per fixar les regles (penalització, temps, nota). La puntuació
   segueix **provisional** fins llavors.
 - `flutter analyze` net; 54 tests; APK amb els 7 exàmens; app a l'emulador sense errors.
+
+## Tancament · APK de release (30/11/2026)
+
+- `flutter build apk --release` (signingConfig de debug, sense keystore) → APK instal·lable
+  de **52,3 MB** a `app/build/app/outputs/flutter-apk/app-release.apk`.
+- Verificat: instal·lat i arrencat a l'emulador (topResumedActivity, sense errors).
+- La puntuació dels simulacres queda **provisional** (pendent de les bases 01/26 si algun dia
+  estan disponibles). Tanca les fases 0–7 i el material d'exàmens (7 simulacres).
