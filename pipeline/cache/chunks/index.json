@@ -1,10 +1,14 @@
 {
-  "g3": {
-    "chunks": 14,
-    "words": 6792
+  "g1": {
+    "chunks": 21,
+    "words": 11541
   },
-  "e4": {
-    "chunks": 17,
-    "words": 9339
+  "g2": {
+    "chunks": 15,
+    "words": 7096
+  },
+  "g4": {
+    "chunks": 24,
+    "words": 13476
   }
 }

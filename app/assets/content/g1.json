@@ -1,0 +1,940 @@
+{
+  "unit": {
+    "id": "g1",
+    "block": "general",
+    "title": "La Constitució espanyola: aprovació i estructura",
+    "officialTopics": [],
+    "lessonIds": [
+      "g1-l01",
+      "g1-l02",
+      "g1-l03",
+      "g1-l04",
+      "g1-l05",
+      "g1-l06",
+      "g1-l07",
+      "g1-l08"
+    ],
+    "reviewQuestionIds": [
+      "g1-l01-q1",
+      "g1-l02-q1",
+      "g1-l03-q1",
+      "g1-l04-q1",
+      "g1-l05-q1",
+      "g1-l06-q1",
+      "g1-l07-q1",
+      "g1-l08-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "g1-l01",
+      "unitId": "g1",
+      "order": 0,
+      "title": "La Constitució espanyola: aprovació i estructura",
+      "minutes": 4,
+      "cards": [
+        "**La Constitució espanyola fou aprovada per les**\n\nLa Constitució espanyola fou aprovada per les Corts Generals en sessions plenàries del Congrés dels Diputats i del Senat el **31 d'octubre de 1978**, ratificada per la ciutadania per referèndum popular el **6 de desembre de 1978**, sancionada pel rei davant les Corts el 27 de desembre, i va entrar en vigor el **29 de desembre de 1978**, en publicar-se en el Butlletí Oficial de l'Estat.\nLa Constitució espanyola és la **norma suprema** de tot l'ordenament jurídic, i les seves disposicions obliguen tothom, com es desprèn de l'article 9.1. Totes les normes han de ser compatibles amb els seus preceptes.",
+        "**Aquesta posició preeminent comporta mecanismes de garantia**\n\nAquesta posició preeminent comporta mecanismes de garantia: la Constitució no pot ser modificada ni derogada per cap altra norma, i existeixen controls jurisdiccionals específics, com el **Tribunal Constitucional**, per assegurar que la resta de l'ordenament no la contradigui.\nSistemàticament, la Constitució té un total de **169 articles** i s'estructura en un **preàmbul**, un **títol preliminar**, **deu títols numerats** i una sèrie de disposicions complementàries: quatre d'addicionals, nou de transitòries, una de derogatòria i una de final.\nEl **preàmbul** recull l'exposició de motius i els objectius de la norma. Té un valor merament declaratiu, no preceptiu: no forma part pròpia de l'articulat i el seu contingut no és una norma jurídica que pugui fonamentar pretensions davant els òrgans jurisdiccionals."
+      ],
+      "keyPoints": [
+        "La Constitució fou aprovada per les Corts el 31 d'octubre de 1978 i va entrar en vigor el 29 de desembre de 1978.",
+        "És la norma suprema de tot l'ordenament jurídic (article 9.1).",
+        "Té 169 articles, un preàmbul, un títol preliminar i deu títols.",
+        "El Tribunal Constitucional garanteix que la resta de normes no la contradiguin."
+      ],
+      "examTraps": [
+        "No confondre la data d'aprovació (31 d'octubre) amb la d'entrada en vigor (29 de desembre).",
+        "La Constitució no es pot modificar ni derogar per cap altra norma."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c001",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        },
+        {
+          "chunkId": "g1-c002",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Constitució espanyola de 1978",
+          "issue": "modificada",
+          "note": "Norma suprema; la guia en recull la redacció vigent. Es contrasta amb el BOE.",
+          "verified": true
+        }
+      ],
+      "questionIds": [
+        "g1-l01-q1",
+        "g1-l01-q2",
+        "g1-l01-q3",
+        "g1-l01-q4",
+        "g1-l01-q5"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g1-l02",
+      "unitId": "g1",
+      "order": 1,
+      "title": "Els drets i deures fonamentals (títol I)",
+      "minutes": 5,
+      "cards": [
+        "**El títol I, sobre els drets**\n\nEl **títol I**, sobre els drets i deures fonamentals (articles 10 a 55), es divideix en **5 capítols**. El primer, «Dels espanyols i dels estrangers», regula la nacionalitat (article 11), fixa la **majoria d'edat als divuit anys** (article 12) i reconeix als estrangers les llibertats públiques en els termes dels tractats i la llei (article 13).\nEl capítol segon, «Drets i llibertats», recull els drets civils, polítics i socials i estableix el principi d'**igualtat davant la llei**, sense discriminació per raó de naixença, raça, sexe, religió, opinió o qualsevol condició personal o social.",
+        "**El capítol segon diferencia els drets fonamentals**\n\nEl capítol segon diferencia els **drets fonamentals i les llibertats públiques** (secció primera) dels **drets i deures dels ciutadans** (secció segona). Entre els primers hi ha el dret a la vida (article 15), la llibertat ideològica i religiosa (16), la llibertat personal (17), la intimitat i inviolabilitat del domicili (18), la llibertat d'expressió (20), el dret de reunió (21) i d'associació (22).\nEl capítol quart recull les **garanties de les llibertats i dels drets fonamentals**: els drets vinculen tots els poders públics i tenen **reserva de llei** (no es poden regular reglamentàriament). Per als drets fonamentals s'estableix el **recurs d'empara** davant el Tribunal Constitucional (article 53) i la institució del **Defensor del Poble** (article 54).",
+        "**El capítol cinquè estableix la possibilitat de**\n\nEl capítol cinquè estableix la possibilitat de **suspensió dels drets i de les llibertats** mitjançant la declaració de l'**estat d'excepció o de setge** (article 55)."
+      ],
+      "keyPoints": [
+        "El títol I recull els drets i deures fonamentals (articles 10 a 55) en 5 capítols.",
+        "La nacionalitat i la majoria d'edat (18 anys) es regulen al capítol primer.",
+        "El capítol segon recull els drets i llibertats fonamentals (articles 14 a 29).",
+        "El recurs d'empara i el Defensor del Poble garanteixen els drets (capítol quart)."
+      ],
+      "examTraps": [
+        "No confondre els drets fonamentals (secció primera) amb els drets i deures dels ciutadans (secció segona).",
+        "La suspensió de drets es preveu a l'estat d'excepció o de setge (capítol cinquè)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c002",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        },
+        {
+          "chunkId": "g1-c003",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g1-l02-q1",
+        "g1-l02-q2",
+        "g1-l02-q3",
+        "g1-l02-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g1-l03",
+      "unitId": "g1",
+      "order": 2,
+      "title": "La Corona, les Corts Generals i el Govern",
+      "minutes": 5,
+      "cards": [
+        "**El títol II regula la Corona (articles**\n\nEl **títol II** regula la **Corona** (articles 56 a 65). El rei és el **cap de l'Estat**, símbol de la seva unitat i permanència, arbitra i modera el funcionament de les institucions i assumeix la més alta representació de l'Estat en les relacions internacionals. La seva persona és **inviolable** i no està subjecta a responsabilitat (article 56).\nEl títol II també regula la successió a la Corona (article 57), la regència (article 59), el tutor del rei menor (article 60), el jurament del rei (article 61), les funcions del rei (articles 62 a 64) i la Casa del Rei (article 65).",
+        "**El títol III regula les Corts Generals**\n\nEl **títol III** regula les **Corts Generals** (articles 66 a 96), formades pel Congrés dels Diputats i el Senat, que exerceixen la **potestat legislativa**, aproven els pressupostos i controlen l'acció del Govern (article 66). La Constitució reserva a les **lleis orgàniques** el desenvolupament dels drets fonamentals, els estatuts d'autonomia i el règim electoral, que requereixen majoria absoluta del Congrés (article 81).\nLes Corts poden delegar al Govern la potestat de dictar normes amb rang de llei, que reben el títol de **decrets legislatius** (article 85). Només en cas de **necessitat extraordinària i urgent**, el Govern pot dictar **decrets llei** (article 86), sotmesos al debat i votació del Congrés en el termini màxim de **30 dies**. Qualsevol llei ha de ser sancionada pel rei (article 91).",
+        "**El títol IV regula el Govern**\n\nEl **títol IV** regula el **Govern i l'Administració** (articles 97 a 107). El Govern dirigeix la política interior i exterior, l'Administració civil i militar i la defensa, i exerceix la potestat reglamentària (article 97). L'Administració serveix amb objectivitat els interessos generals i actua amb submissió plena a la llei i al dret (article 103.1)."
+      ],
+      "keyPoints": [
+        "El rei és el cap de l'Estat, símbol d'unitat i permanència, i la seva persona és inviolable (art. 56).",
+        "Les Corts Generals exerceixen la potestat legislativa (art. 66).",
+        "El Govern dirigeix la política interior i exterior i exerceix la potestat reglamentària (art. 97).",
+        "Els decrets legislatius i els decrets llei tenen rang de llei (arts. 85 i 86)."
+      ],
+      "examTraps": [
+        "No confondre el decret legislatiu (delegació de les Corts) amb el decret llei (necessitat extraordinària i urgent).",
+        "La persona del rei és inviolable i no està subjecta a responsabilitat."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c003",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        },
+        {
+          "chunkId": "g1-c004",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        },
+        {
+          "chunkId": "g1-c005",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g1-l03-q1",
+        "g1-l03-q2",
+        "g1-l03-q3",
+        "g1-l03-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g1-l04",
+      "unitId": "g1",
+      "order": 3,
+      "title": "Poder Judicial, economia i organització territorial",
+      "minutes": 5,
+      "cards": [
+        "**El títol VI regula el Poder Judicial**\n\nEl **títol VI** regula el **Poder Judicial** (articles 117 a 127). La justícia emana del poble i s'administra en nom del rei per jutges i magistrats **independents, inamovibles, responsables i sotmesos únicament a l'imperi de la llei** (article 117.1). Correspon exclusivament als jutjats i tribunals la potestat jurisdiccional, i queden prohibits els **tribunals d'excepció** (article 117.3).\nEls jutges, magistrats i fiscals, mentre restin en actiu, no poden exercir altres càrrecs públics ni pertànyer a partits polítics o sindicats (article 127). La **policia judicial** depèn dels jutges, tribunals i Ministeri Fiscal en les funcions d'indagació del delicte (article 126).",
+        "**El títol VII regula l'economia i hisenda**\n\nEl **títol VII** regula l'**economia i hisenda** (articles 128 a 136). Tota la riquesa del país, sigui quina sigui la titularitat, resta subordinada a l'**interès general** (article 128). Els béns de domini públic i comunals es regeixen pels principis d'**inalienabilitat, imprescriptibilitat i inembargabilitat** (article 132). El **Tribunal de Comptes** fiscalitza els comptes i la gestió econòmica (article 136).\nEl **títol VIII** regula l'**organització territorial de l'Estat** (articles 137 a 158). L'Estat s'organitza en **municipis, províncies i comunitats autònomes**, que gaudeixen d'autonomia per a la gestió dels seus interessos (article 137). Els municipis tenen personalitat jurídica plena (article 140) i les províncies es regeixen per diputacions o corporacions representatives (article 141).",
+        "**Les províncies limítrofes amb característiques comunes, els**\n\nLes províncies limítrofes amb característiques comunes, els territoris insulars i les províncies d'entitat regional històrica poden accedir a l'autogovern i constituir-se en **comunitats autònomes** (article 143). La norma institucional bàsica de cada comunitat és l'**Estatut** (article 147)."
+      ],
+      "keyPoints": [
+        "La justícia emana del poble i s'administra en nom del rei per jutges independents, inamovibles i sotmesos a la llei (art. 117).",
+        "Els diputats i senadors gaudeixen d'inviolabilitat i immunitat (art. 71).",
+        "La riquesa del país resta subordinada a l'interès general (art. 128).",
+        "L'Estat s'organitza en municipis, províncies i comunitats autònomes (art. 137)."
+      ],
+      "examTraps": [
+        "No confondre les lleis orgàniques (majoria absoluta) amb les ordinàries.",
+        "Els béns de domini públic són inalienables, imprescriptibles i inembargables (art. 132)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c005",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        },
+        {
+          "chunkId": "g1-c006",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        },
+        {
+          "chunkId": "g1-c007",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g1-l04-q1",
+        "g1-l04-q2",
+        "g1-l04-q3",
+        "g1-l04-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g1-l05",
+      "unitId": "g1",
+      "order": 4,
+      "title": "El Tribunal Constitucional",
+      "minutes": 3,
+      "cards": [
+        "**El títol IX recull les disposicions relatives**\n\nEl **títol IX** recull les disposicions relatives al **Tribunal Constitucional** (articles 159 a 165). És un **òrgan jurisdiccional** format per **12 membres** nomenats pel rei per un període de **nou anys**, entre magistrats, fiscals, professors d'universitat, funcionaris públics i advocats, de reconeguda competència i amb més de quinze anys d'exercici professional (article 159).\nEl Tribunal Constitucional té jurisdicció sobre els **recursos d'inconstitucionalitat** contra lleis i disposicions normatives amb força de llei que puguin vulnerar la Constitució, els **recursos d'empara** per violació dels drets i llibertats dels articles 14 a 29 i 30.2, els conflictes de competència entre l'Estat i les comunitats autònomes i altres matèries que li atribueixin la Constitució o les lleis orgàniques (article 161).",
+        "**Les seves sentències es publiquen al Butlletí**\n\nLes seves **sentències** es publiquen al Butlletí Oficial de l'Estat amb els vots particulars i tenen el **valor de cosa jutjada** a partir de l'endemà de la seva publicació."
+      ],
+      "keyPoints": [
+        "El Tribunal Constitucional és un òrgan jurisdiccional format per 12 membres (art. 159).",
+        "Els membres els nomena el rei per un període de 9 anys (art. 159).",
+        "Coneix els recursos d'inconstitucionalitat i els recursos d'empara (art. 161).",
+        "Les seves sentències tenen el valor de cosa jutjada."
+      ],
+      "examTraps": [
+        "No confondre el Tribunal Constitucional (12 membres, 9 anys) amb el Tribunal Suprem.",
+        "L'empara protegeix els drets dels articles 14 a 29 i 30.2."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c009",
+          "heading": "1.1. La Constitució espanyola: estructura i contingut general"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g1-l05-q1",
+        "g1-l05-q2",
+        "g1-l05-q3",
+        "g1-l05-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g1-l06",
+      "unitId": "g1",
+      "order": 5,
+      "title": "L'Estatut d'autonomia de Catalunya: aprovació i estructura",
+      "minutes": 5,
+      "cards": [
+        "**El projecte de reforma de l'Estatut fou**\n\nEl projecte de reforma de l'Estatut fou aprovat pel Ple del Parlament de Catalunya el 30 de setembre, ratificat pel Congrés i el Senat el 30 de març de 2006 i sotmès a referèndum del poble de Catalunya el **18 de juny de 2006**, aprovat amb el **73,90%** dels vots emesos. La **Llei orgànica 6/2006, de 19 de juliol**, es va publicar el 20 de juliol i va entrar en vigor el **9 d'agost de 2006**.\nEl Tribunal Constitucional va declarar la inconstitucionalitat o la interpretació conforme de diversos articles (Sentències 31/2010, 48/2010, 137/2010 i 138/2010). L'Estatut té **223 articles**: un preàmbul, un títol preliminar, **set títols numerats** i disposicions complementàries (quinze d'addicionals, dues de transitòries, una de derogatòria i quatre de finals).",
+        "**El títol preliminar reconeix els drets històrics**\n\nEl títol preliminar reconeix els **drets històrics** del poble català com a fonament de l'autogovern (article 5) i estableix la **igualtat jurídica entre el català i el castellà**, ambdues llengües oficials; la **llengua pròpia de Catalunya és el català**, d'ús normal i preferent de les administracions i mitjans (article 6).\nSón **símbols nacionals de Catalunya** (article 8): la **bandera** (de quatre barres vermelles en fons groc), la **festa** (la Diada de l'Onze de Setembre) i l'**himne** (*Els segadors*). L'Estatut reconeix també el règim especial de l'Aran (article 11).\nEl **títol I** recull els drets, els deures de la ciutadania i els principis rectors (articles 15 a 54), amb drets com els de les persones grans (article 18), les dones (19), l'educació (21), la salut (23) i els serveis socials (24), entre d'altres."
+      ],
+      "keyPoints": [
+        "L'Estatut vigent és la Llei orgànica 6/2006, de 19 de juliol, en vigor el 9 d'agost de 2006.",
+        "Té 223 articles: preàmbul, títol preliminar i set títols.",
+        "Reconeix el català i el castellà com a llengües oficials; la llengua pròpia és el català (art. 6).",
+        "Els símbols nacionals són la bandera, la Diada de l'Onze de Setembre i l'himne (Els segadors)."
+      ],
+      "examTraps": [
+        "No confondre l'aprovació al Parlament amb el referèndum (18 de juny de 2006) i la sanció reial.",
+        "El català és la llengua pròpia i d'ús normal i preferent; el castellà també és oficial."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c010",
+          "heading": "1.2. L’Estatut d’autonomia de Catalunya: estructura i contingut"
+        },
+        {
+          "chunkId": "g1-c011",
+          "heading": "1.2. L’Estatut d’autonomia de Catalunya: estructura i contingut"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Estatut d'autonomia de Catalunya (LO 6/2006)",
+          "issue": "modificada",
+          "note": "Modificat per les STC 31/2010 i altres; cal contrastar la redacció vigent.",
+          "verified": true
+        }
+      ],
+      "questionIds": [
+        "g1-l06-q1",
+        "g1-l06-q2",
+        "g1-l06-q3",
+        "g1-l06-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g1-l07",
+      "unitId": "g1",
+      "order": 6,
+      "title": "Les institucions de la Generalitat",
+      "minutes": 4,
+      "cards": [
+        "**El president o presidenta de la Generalitat**\n\nEl **president o presidenta de la Generalitat** té la més alta representació de la Generalitat, dirigeix l'acció del Govern i té la representació ordinària de l'Estat a Catalunya. És **escollit pel Parlament d'entre els seus membres i nomenat pel rei** (article 67).\nEl **Govern** és l'**òrgan superior col·legiat** que dirigeix l'acció política i l'Administració de la Generalitat i exerceix la funció executiva i la potestat reglamentària. Està compost pel president, el conseller primer o consellera primera i els consellers (article 68). L'**Administració de la Generalitat** serveix amb objectivitat els interessos generals (article 71).",
+        "**L'Estatut preveu la Comissió Jurídica Assessora com**\n\nL'Estatut preveu la **Comissió Jurídica Assessora** com a alt òrgan consultiu del Govern i el **Consell de Treball, Econòmic i Social de Catalunya** com a òrgan consultiu en matèries socioeconòmiques, laborals i ocupacionals (article 72).\nEl capítol quart regula les **relacions entre el Parlament i el Govern**: el president i els consellers responen políticament davant el Parlament de forma solidària, sense perjudici de la responsabilitat directa de cadascun (article 74).\nL'Estatut preveu **altres institucions de la Generalitat**, com el **Síndic de Greuges**, la **Sindicatura de Comptes**, el **Consell de l'Audiovisual de Catalunya** i el **Consell de Garanties Estatutàries**. També regula el **fiscal superior de Catalunya**, fiscal en cap del Tribunal Superior de Justícia de Catalunya (article 96)."
+      ],
+      "keyPoints": [
+        "El president de la Generalitat té la més alta representació i és escollit pel Parlament i nomenat pel rei (art. 67).",
+        "El Govern és l'òrgan superior col·legiat que dirigeix l'acció política i l'Administració (art. 68).",
+        "La Comissió Jurídica Assessora és l'alt òrgan consultiu del Govern (art. 72).",
+        "El Síndic de Greuges i la Sindicatura de Comptes són institucions de la Generalitat."
+      ],
+      "examTraps": [
+        "No confondre el president (escollit pel Parlament, nomenat pel rei) amb el Govern (òrgan col·legiat).",
+        "El Consell de Garanties Estatutàries és un altre òrgan consultiu diferent de la Comissió Jurídica Assessora."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c015",
+          "heading": "1.2. L’Estatut d’autonomia de Catalunya: estructura i contingut"
+        },
+        {
+          "chunkId": "g1-c016",
+          "heading": "1.2. L’Estatut d’autonomia de Catalunya: estructura i contingut"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g1-l07-q1",
+        "g1-l07-q2",
+        "g1-l07-q3",
+        "g1-l07-q4"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "g1-l08",
+      "unitId": "g1",
+      "order": 7,
+      "title": "Les competències de la Generalitat i el medi ambient",
+      "minutes": 5,
+      "cards": [
+        "**L'Estat s'organitza territorialment en municipis, províncies**\n\nL'Estat s'organitza territorialment en **municipis, províncies i comunitats autònomes** (article 137 CE). Els municipis tenen personalitat jurídica plena (article 140), les províncies es regeixen per diputacions (article 141) i les comunitats autònomes accedeixen a l'autogovern (article 143).\nD'acord amb l'Estatut, les competències de la Generalitat són de **tres tipus**. Les **competències exclusives** atribueixen de manera íntegra la potestat legislativa, la reglamentària i la funció executiva; en aquests àmbits, el dret català és el dret aplicable amb preferència sobre qualsevol altre (article 110).\nLes **competències compartides** atribueixen a la Generalitat la potestat legislativa, reglamentària i executiva **en el marc de les bases que fixi l'Estat** (article 111). Les **competències executives** atribueixen la potestat reglamentària d'execució de la normativa de l'Estat i la funció executiva (article 112).",
+        "**La competència en matèria de medi ambient**\n\nLa **competència en matèria de medi ambient** és una **competència compartida** entre l'Estat espanyol i les comunitats autònomes, d'acord amb l'article 149.1.23 de la Constitució i l'article 144 de l'Estatut. L'Estat té la **legislació bàsica** de protecció del medi ambient, sense perjudici de les normes addicionals de les comunitats autònomes.\nEntre les competències de la Generalitat en medi ambient hi ha l'establiment i regulació dels **instruments de planificació ambiental**, les mesures de sostenibilitat i fiscalitat ambientals, la regulació dels recursos naturals, flora i fauna, la prevenció i gestió de residus, la contaminació de sòl i subsol, l'ambient atmosfèric i el règim d'emissions de gasos d'efecte d'hivernacle."
+      ],
+      "keyPoints": [
+        "Les competències de la Generalitat són exclusives, compartides i executives (arts. 110-112).",
+        "Les exclusives atribueixen la potestat legislativa, reglamentària i executiva (art. 110).",
+        "Les compartides s'exerceixen en el marc de les bases que fixa l'Estat (art. 111).",
+        "La competència en medi ambient és compartida entre l'Estat i les comunitats autònomes."
+      ],
+      "examTraps": [
+        "No confondre competència exclusiva (dret català preferent) amb compartida (marc de bases estatals).",
+        "La legislació bàsica de medi ambient correspon a l'Estat (art. 149.1.23 CE); les normes addicionals, a les comunitats."
+      ],
+      "coversTopics": [
+        2,
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "g1-c018",
+          "heading": "1.3. Organització territorial i competències de la Generalitat de Catalunya"
+        },
+        {
+          "chunkId": "g1-c019",
+          "heading": "1.3.2. Competències de la Generalitat"
+        },
+        {
+          "chunkId": "g1-c020",
+          "heading": "1.3.2. Competències de la Generalitat"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "g1-l08-q1",
+        "g1-l08-q2",
+        "g1-l08-q3",
+        "g1-l08-q4",
+        "g1-l08-q5"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g1-l01-q1",
+      "lessonId": "g1-l01",
+      "stem": "Quan va entrar en vigor la Constitució espanyola?",
+      "options": [
+        "A) El 31 d'octubre de 1978",
+        "B) El 6 de desembre de 1978",
+        "C) El 29 de desembre de 1978",
+        "D) El 27 de desembre de 1978"
+      ],
+      "correct": 2,
+      "explanation": "Va entrar en vigor el 29 de desembre de 1978, en publicar-se al Butlletí Oficial de l'Estat. El 31 d'octubre és l'aprovació per les Corts; el 6 de desembre, el referèndum; i el 27 de desembre, la sanció reial.",
+      "sourceChunkId": "g1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l01-q2",
+      "lessonId": "g1-l01",
+      "stem": "Quina és la posició de la Constitució espanyola dins l'ordenament jurídic?",
+      "options": [
+        "A) És una norma més entre les lleis ordinàries",
+        "B) És la norma suprema de tot l'ordenament (article 9.1)",
+        "C) Només obliga els poders públics",
+        "D) Pot ser derogada per una llei orgànica"
+      ],
+      "correct": 1,
+      "explanation": "L'article 9.1 estableix que els ciutadans i els poders públics estan subjectes a la Constitució i a la resta de l'ordenament; és la norma suprema i no pot ser modificada ni derogada per cap altra norma.",
+      "sourceChunkId": "g1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l01-q3",
+      "lessonId": "g1-l01",
+      "stem": "Quants articles té la Constitució espanyola?",
+      "options": [
+        "A) 169",
+        "B) 223",
+        "C) 116",
+        "D) 55"
+      ],
+      "correct": 0,
+      "explanation": "La Constitució té 169 articles, un preàmbul, un títol preliminar i deu títols numerats, més les disposicions complementàries.",
+      "sourceChunkId": "g1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l01-q4",
+      "lessonId": "g1-l01",
+      "stem": "Quin valor té el preàmbul de la Constitució?",
+      "options": [
+        "A) És una norma jurídica de ple dret",
+        "B) Té valor merament declaratiu, no preceptiu",
+        "C) Equival a un títol normatiu",
+        "D) És dins l'articulat"
+      ],
+      "correct": 1,
+      "explanation": "El preàmbul recull motius i objectius amb valor merament declaratiu i no preceptiu; no s'integra pròpiament dins l'articulat i no és una norma jurídica que fonamenti pretensions.",
+      "sourceChunkId": "g1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l01-q5",
+      "lessonId": "g1-l01",
+      "stem": "Quin òrgan garanteix que la resta de normes no contradiguin la Constitució?",
+      "options": [
+        "A) El Tribunal de Comptes",
+        "B) El Tribunal Constitucional",
+        "C) El Consell d'Estat",
+        "D) El Defensor del Poble"
+      ],
+      "correct": 1,
+      "explanation": "S'estableixen controls jurisdiccionals específics a través d'un tribunal específic, el Tribunal Constitucional, per assegurar que la resta de l'ordenament no contradigui la norma suprema.",
+      "sourceChunkId": "g1-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l02-q1",
+      "lessonId": "g1-l02",
+      "stem": "A quina edat es fixa la majoria d'edat a la Constitució?",
+      "options": [
+        "A) Als setze anys",
+        "B) Als divuit anys",
+        "C) Als vint-i-un anys",
+        "D) Als vint anys"
+      ],
+      "correct": 1,
+      "explanation": "El capítol primer del títol I fixa la majoria d'edat als divuit anys (article 12).",
+      "sourceChunkId": "g1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l02-q2",
+      "lessonId": "g1-l02",
+      "stem": "En quants capítols es divideix el títol I (drets i deures fonamentals)?",
+      "options": [
+        "A) En 3",
+        "B) En 5",
+        "C) En 7",
+        "D) En 10"
+      ],
+      "correct": 1,
+      "explanation": "El títol I (articles 10 a 55) es divideix en 5 capítols.",
+      "sourceChunkId": "g1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l02-q3",
+      "lessonId": "g1-l02",
+      "stem": "Quin recurs permet demanar la tutela dels drets fonamentals davant el Tribunal Constitucional?",
+      "options": [
+        "A) El recurs d'alçada",
+        "B) El recurs d'empara",
+        "C) El recurs de reposició",
+        "D) El recurs extraordinari de revisió"
+      ],
+      "correct": 1,
+      "explanation": "El capítol quart estableix el recurs d'empara davant el Tribunal Constitucional com a procediment preferent i sumari (article 53).",
+      "sourceChunkId": "g1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l02-q4",
+      "lessonId": "g1-l02",
+      "stem": "Quina institució defensa els drets fonamentals i supervisa l'Administració?",
+      "options": [
+        "A) El Tribunal de Comptes",
+        "B) El Defensor del Poble",
+        "C) El Consell de l'Audiovisual",
+        "D) La Sindicatura de Comptes"
+      ],
+      "correct": 1,
+      "explanation": "El capítol quart estableix la institució del Defensor del Poble per defensar els drets fonamentals i supervisar l'actuació de l'Administració (article 54).",
+      "sourceChunkId": "g1-c002",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l03-q1",
+      "lessonId": "g1-l03",
+      "stem": "Qui és el cap de l'Estat segons la Constitució?",
+      "options": [
+        "A) El president del Govern",
+        "B) El rei",
+        "C) El president del Congrés",
+        "D) El president del Tribunal Constitucional"
+      ],
+      "correct": 1,
+      "explanation": "El títol II estableix que el rei és el cap de l'Estat, símbol de la seva unitat i permanència (article 56).",
+      "sourceChunkId": "g1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l03-q2",
+      "lessonId": "g1-l03",
+      "stem": "Quina potestat exerceixen les Corts Generals?",
+      "options": [
+        "A) La potestat executiva",
+        "B) La potestat jurisdiccional",
+        "C) La potestat legislativa",
+        "D) La potestat reglamentària"
+      ],
+      "correct": 2,
+      "explanation": "Les Corts Generals exerceixen la potestat legislativa, aproven els pressupostos i controlen l'acció del Govern (article 66).",
+      "sourceChunkId": "g1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l03-q3",
+      "lessonId": "g1-l03",
+      "stem": "Quin termini màxim té el Congrés per convalidar o derogar un decret llei?",
+      "options": [
+        "A) 15 dies",
+        "B) 30 dies",
+        "C) 2 mesos",
+        "D) 3 mesos"
+      ],
+      "correct": 1,
+      "explanation": "El decret llei ha de sotmetre's a debat i votació de totalitat del Congrés en el termini màxim de 30 dies des de la promulgació (article 86).",
+      "sourceChunkId": "g1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l03-q4",
+      "lessonId": "g1-l03",
+      "stem": "Quina d'aquestes normes requereix majoria absoluta del Congrés per a la seva aprovació?",
+      "options": [
+        "A) Una llei ordinària",
+        "B) Una llei orgànica",
+        "C) Un reglament",
+        "D) Un decret llei"
+      ],
+      "correct": 1,
+      "explanation": "Les lleis orgàniques (drets fonamentals, estatuts d'autonomia, règim electoral) requereixen la majoria absoluta del Congrés (article 81).",
+      "sourceChunkId": "g1-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l04-q1",
+      "lessonId": "g1-l04",
+      "stem": "Quins són els principis que defineixen els jutges i magistrats a l'article 117.1?",
+      "options": [
+        "A) Independents, inamovibles, responsables i sotmesos a la llei",
+        "B) Nomenats pel Govern i revocables",
+        "C) Sotmesos al president del Tribunal Suprem",
+        "D) Elegits per sufragi universal"
+      ],
+      "correct": 0,
+      "explanation": "L'article 117.1 estableix que la justícia s'administra per jutges i magistrats independents, inamovibles, responsables i sotmesos únicament a l'imperi de la llei.",
+      "sourceChunkId": "g1-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l04-q2",
+      "lessonId": "g1-l04",
+      "stem": "Què estableix l'article 128 sobre la riquesa del país?",
+      "options": [
+        "A) Que pertany exclusivament a l'Estat",
+        "B) Que resta subordinada a l'interès general",
+        "C) Que és de titularitat privada en exclusiva",
+        "D) Que no es pot gravar amb impostos"
+      ],
+      "correct": 1,
+      "explanation": "L'article 128 estableix que tota la riquesa del país, en les seves diverses formes i sigui quina sigui la titularitat, resta subordinada a l'interès general.",
+      "sourceChunkId": "g1-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l04-q3",
+      "lessonId": "g1-l04",
+      "stem": "En què s'organitza territorialment l'Estat segons l'article 137?",
+      "options": [
+        "A) En regions i comarques",
+        "B) En municipis, províncies i comunitats autònomes",
+        "C) En departaments i districtes",
+        "D) En estatuts i lleis"
+      ],
+      "correct": 1,
+      "explanation": "L'article 137 estableix que l'Estat s'organitza territorialment en municipis, províncies i comunitats autònomes, que gaudeixen d'autonomia.",
+      "sourceChunkId": "g1-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l04-q4",
+      "lessonId": "g1-l04",
+      "stem": "Quin òrgan fiscalitza els comptes i la gestió econòmica de l'Estat i del sector públic?",
+      "options": [
+        "A) El Tribunal de Comptes",
+        "B) El Tribunal Constitucional",
+        "C) El Consell d'Estat",
+        "D) La Intervenció General"
+      ],
+      "correct": 0,
+      "explanation": "L'article 136 atribueix al Tribunal de Comptes la fiscalització dels comptes i de la gestió econòmica de l'Estat i del sector públic.",
+      "sourceChunkId": "g1-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l05-q1",
+      "lessonId": "g1-l05",
+      "stem": "Quants membres té el Tribunal Constitucional?",
+      "options": [
+        "A) 8",
+        "B) 12",
+        "C) 15",
+        "D) 20"
+      ],
+      "correct": 1,
+      "explanation": "L'article 159 estableix que el Tribunal Constitucional està format per 12 membres nomenats pel rei.",
+      "sourceChunkId": "g1-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l05-q2",
+      "lessonId": "g1-l05",
+      "stem": "Per quin període són nomenats els membres del Tribunal Constitucional?",
+      "options": [
+        "A) 6 anys",
+        "B) 9 anys",
+        "C) 12 anys",
+        "D) 5 anys"
+      ],
+      "correct": 1,
+      "explanation": "Els 12 membres són nomenats pel rei per un període de nou anys (article 159).",
+      "sourceChunkId": "g1-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l05-q3",
+      "lessonId": "g1-l05",
+      "stem": "Quin recurs introdueix la Constitució per protegir els drets fonamentals davant el Tribunal Constitucional?",
+      "options": [
+        "A) El recurs d'alçada",
+        "B) El recurs d'empara",
+        "C) El recurs de súplica",
+        "D) El recurs de casació"
+      ],
+      "correct": 1,
+      "explanation": "El recurs d'empara protegeix els drets i llibertats dels articles 14 a 29 i 30.2 (article 161).",
+      "sourceChunkId": "g1-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l05-q4",
+      "lessonId": "g1-l05",
+      "stem": "Quin valor tenen les sentències del Tribunal Constitucional?",
+      "options": [
+        "A) Només consultiu",
+        "B) El valor de cosa jutjada",
+        "C) No són vinculants",
+        "D) Les pot revocar el Govern"
+      ],
+      "correct": 1,
+      "explanation": "Les sentències es publiquen al BOE amb els vots particulars i tenen el valor de cosa jutjada a partir de l'endemà de la publicació.",
+      "sourceChunkId": "g1-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l06-q1",
+      "lessonId": "g1-l06",
+      "stem": "Quina llei aprova l'Estatut d'autonomia de Catalunya vigent?",
+      "options": [
+        "A) La Llei orgànica 6/2006, de 19 de juliol",
+        "B) La Llei 39/2015",
+        "C) La Llei orgànica 4/2015",
+        "D) El Reial decret 137/1993"
+      ],
+      "correct": 0,
+      "explanation": "L'Estatut vigent és la Llei orgànica 6/2006, de 19 de juliol, en vigor des del 9 d'agost de 2006.",
+      "sourceChunkId": "g1-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l06-q2",
+      "lessonId": "g1-l06",
+      "stem": "Quants articles té l'Estatut d'autonomia de Catalunya?",
+      "options": [
+        "A) 169",
+        "B) 223",
+        "C) 133",
+        "D) 54"
+      ],
+      "correct": 1,
+      "explanation": "L'Estatut té 223 articles, un preàmbul, un títol preliminar i set títols numerats, més les disposicions complementàries.",
+      "sourceChunkId": "g1-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l06-q3",
+      "lessonId": "g1-l06",
+      "stem": "Quina és la llengua pròpia de Catalunya segons l'Estatut?",
+      "options": [
+        "A) El castellà",
+        "B) L'aranès",
+        "C) El català",
+        "D) Cap, són iguals"
+      ],
+      "correct": 2,
+      "explanation": "L'article 6 reconeix que la llengua pròpia de Catalunya és el català, d'ús normal i preferent de les administracions i mitjans; el castellà també és oficial.",
+      "sourceChunkId": "g1-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l06-q4",
+      "lessonId": "g1-l06",
+      "stem": "Quin és l'himne de Catalunya segons l'Estatut?",
+      "options": [
+        "A) Els segadors",
+        "B) La Santa Espina",
+        "C) El Cant de la Senyera",
+        "D) Els castellers"
+      ],
+      "correct": 0,
+      "explanation": "L'article 8 fixa com a símbols nacionals la bandera, la Diada de l'Onze de Setembre i l'himne *Els segadors*.",
+      "sourceChunkId": "g1-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l07-q1",
+      "lessonId": "g1-l07",
+      "stem": "Qui nomena el president de la Generalitat?",
+      "options": [
+        "A) El president del Govern espanyol",
+        "B) El rei, després de ser escollit pel Parlament",
+        "C) El president del Tribunal Superior de Justícia",
+        "D) Els ciutadans per elecció directa"
+      ],
+      "correct": 1,
+      "explanation": "El president de la Generalitat és escollit pel Parlament d'entre els seus membres i nomenat pel rei (article 67).",
+      "sourceChunkId": "g1-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l07-q2",
+      "lessonId": "g1-l07",
+      "stem": "Quin és l'òrgan superior col·legiat que dirigeix l'acció política i l'Administració de la Generalitat?",
+      "options": [
+        "A) El Parlament",
+        "B) El Govern",
+        "C) El Consell de Garanties Estatutàries",
+        "D) La Comissió Jurídica Assessora"
+      ],
+      "correct": 1,
+      "explanation": "El Govern és l'òrgan superior col·legiat que dirigeix l'acció política i l'Administració i exerceix la potestat reglamentària (article 68).",
+      "sourceChunkId": "g1-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l07-q3",
+      "lessonId": "g1-l07",
+      "stem": "Quin és l'alt òrgan consultiu del Govern?",
+      "options": [
+        "A) La Comissió Jurídica Assessora",
+        "B) El Síndic de Greuges",
+        "C) La Sindicatura de Comptes",
+        "D) El Parlament"
+      ],
+      "correct": 0,
+      "explanation": "L'article 72 preveu la Comissió Jurídica Assessora com a alt òrgan consultiu del Govern.",
+      "sourceChunkId": "g1-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l07-q4",
+      "lessonId": "g1-l07",
+      "stem": "Quina institució vetlla pels drets i deures dels ciutadans davant l'Administració?",
+      "options": [
+        "A) El Síndic de Greuges",
+        "B) El Consell de l'Audiovisual",
+        "C) La Comissió Jurídica Assessora",
+        "D) El fiscal superior"
+      ],
+      "correct": 0,
+      "explanation": "El Síndic de Greuges és una de les institucions de la Generalitat previstes a l'Estatut per defensar els drets i deures ciutadans.",
+      "sourceChunkId": "g1-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l08-q1",
+      "lessonId": "g1-l08",
+      "stem": "Quins tipus de competències té la Generalitat segons l'Estatut?",
+      "options": [
+        "A) Només executives",
+        "B) Exclusives, compartides i executives",
+        "C) Legislatives i judicials",
+        "D) Estatals i locals"
+      ],
+      "correct": 1,
+      "explanation": "L'Estatut distingeix competències exclusives (article 110), compartides (111) i executives (112).",
+      "sourceChunkId": "g1-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l08-q2",
+      "lessonId": "g1-l08",
+      "stem": "Què atribueixen les competències exclusives a la Generalitat?",
+      "options": [
+        "A) Només la funció executiva",
+        "B) La potestat legislativa, reglamentària i executiva de manera íntegra",
+        "C) Només la potestat reglamentària",
+        "D) La gestió delegada de l'Estat"
+      ],
+      "correct": 1,
+      "explanation": "Les competències exclusives atribueixen de manera íntegra la potestat legislativa, reglamentària i executiva, i el dret català és el preferent (article 110).",
+      "sourceChunkId": "g1-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l08-q3",
+      "lessonId": "g1-l08",
+      "stem": "Les competències compartides s'exerceixen:",
+      "options": [
+        "A) Sense cap marc de l'Estat",
+        "B) En el marc de les bases que fixa l'Estat",
+        "C) Només per delegació expressa",
+        "D) Únicament per la Generalitat"
+      ],
+      "correct": 1,
+      "explanation": "Les competències compartides s'exerceixen en el marc de les bases que fixi l'Estat (article 111).",
+      "sourceChunkId": "g1-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l08-q4",
+      "lessonId": "g1-l08",
+      "stem": "Qui té la legislació bàsica en matèria de medi ambient?",
+      "options": [
+        "A) La Generalitat en exclusiva",
+        "B) L'Estat (article 149.1.23 CE)",
+        "C) Els municipis",
+        "D) La Unió Europea"
+      ],
+      "correct": 1,
+      "explanation": "L'article 149.1.23 de la Constitució reserva a l'Estat la legislació bàsica de protecció del medi ambient, sense perjudici de les normes addicionals de les comunitats autònomes.",
+      "sourceChunkId": "g1-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "g1-l08-q5",
+      "lessonId": "g1-l08",
+      "stem": "La competència en medi ambient és:",
+      "options": [
+        "A) Exclusiva de l'Estat",
+        "B) Compartida entre l'Estat i les comunitats autònomes",
+        "C) Exclusiva de la Generalitat",
+        "D) Local"
+      ],
+      "correct": 1,
+      "explanation": "La competència en medi ambient és compartida entre l'Estat i les comunitats autònomes (article 149.1.23 CE i article 144 EAC).",
+      "sourceChunkId": "g1-c018",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
