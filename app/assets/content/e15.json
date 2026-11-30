@@ -1,0 +1,555 @@
+{
+  "unit": {
+    "id": "e15",
+    "block": "especific",
+    "title": "Ús recreatiu i activitats fisicoesportives",
+    "officialTopics": [],
+    "lessonIds": [
+      "e15-l01",
+      "e15-l02",
+      "e15-l03",
+      "e15-l04",
+      "e15-l05"
+    ],
+    "reviewQuestionIds": [
+      "e15-l01-q1",
+      "e15-l02-q1",
+      "e15-l03-q1",
+      "e15-l04-q1",
+      "e15-l05-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e15-l01",
+      "unitId": "e15",
+      "order": 0,
+      "title": "Ús recreatiu i activitats fisicoesportives",
+      "minutes": 4,
+      "cards": [
+        "**Les activitats recreatives en espais naturals**\n\nLes activitats recreatives en espais naturals i terrenys forestals poden ocasionar degradació i pertorbació de la flora i la fauna. Per això es regulen, amb la finalitat de compatibilitzar la conservació i l'accés de la població.\nEl **Decret 56/2003, de 20 de febrer**, regula les **activitats fisicoesportives en el medi natural**: requisits, mitjans materials i personals de les persones i entitats que hi intervenen.\nEl **Cens d'organitzadors/ores** té caràcter públic i el gestiona el **Consell Català de l'Esport**; hi han d'estar incloses totes les persones i entitats organitzadores. Per a menors cal autorització escrita dels pares o tutors."
+      ],
+      "keyPoints": [
+        "Les activitats recreatives poden degradar la flora i la fauna; cal regular-les.",
+        "El Decret 56/2003 regula les activitats fisicoesportives en el medi natural.",
+        "El Cens d'organitzadors és públic i gestionat pel Consell Català de l'Esport.",
+        "Els menors necessiten autorització escrita dels pares o tutors."
+      ],
+      "examTraps": [
+        "No confondre el Decret 56/2003 (fisicoesportives) amb el Decret 148/1992 (fotogràfiques/científiques).",
+        "Tots els organitzadors han d'estar inclosos al Cens."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e15-c001",
+          "heading": "15.1. Regulació de l’ús recreatiu dels espais naturals i dels terrenys forestals"
+        },
+        {
+          "chunkId": "e15-c002",
+          "heading": "15.1.2.3. Cens d’organitzadors/ores d’activitats fisicoesportives en el medi natural"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e15-l01-q1",
+        "e15-l01-q2",
+        "e15-l01-q4",
+        "e15-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e15-l02",
+      "unitId": "e15",
+      "order": 1,
+      "title": "Condicions i obligacions de les activitats",
+      "minutes": 4,
+      "cards": [
+        "**Les persones o entitats organitzadores han de**\n\nLes persones o entitats organitzadores han de tenir contractada una **assegurança d'accidents** per als practicants (cobertura de curació, rescat i trasllat) i una **assegurança de responsabilitat civil** (límits mínims per víctima i per sinistre).\nTambé han de disposar de **personal tècnic**, equips i material homologats, estar incloses al **Cens** i comunicar les activitats a les autoritats de seguretat i salvament.\nHan de facilitar **informació prèvia** als practicants (descripció i riscos, espai, mesures de protecció, equip, coneixements requerits). Les activitats organitzades per **federacions** amb practicants amb llicència federativa tenen un règim propi."
+      ],
+      "keyPoints": [
+        "Les organitzadores han de tenir assegurança d'accidents i de responsabilitat civil.",
+        "Cal personal tècnic, equips homologats i estar al Cens.",
+        "Han de facilitar informació prévia als practicants (riscos, espai, mesures).",
+        "Les federacions gaudeixen d'un règim propi si els practicants tenen llicència federativa."
+      ],
+      "examTraps": [
+        "No confondre el règim general (organitzadors no federats) amb el de les federacions.",
+        "Les assegurances tenen imports mínims per víctima/sinistre."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e15-c003",
+          "heading": "15.1.2.6. Activitats en règim general"
+        },
+        {
+          "chunkId": "e15-c005",
+          "heading": "15.1.2.7. Activitats organitzades per federacions esportives i entitats esportives federades"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e15-l02-q1",
+        "e15-l02-q2",
+        "e15-l02-q4",
+        "e15-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e15-l03",
+      "unitId": "e15",
+      "order": 2,
+      "title": "Activitats fotogràfiques, científiques i esportives",
+      "minutes": 4,
+      "cards": [
+        "**El Decret 148/1992, de 9 de juny**\n\nEl **Decret 148/1992, de 9 de juny**, regula les activitats fotogràfiques, científiques i esportives que poden afectar les espècies de la fauna salvatge. Classifica les espècies reproductores en **poc sensibles, sensibles i molt sensibles**.\nLa **captura amb finalitat científica o educativa** d'espècies protegides, cinegètiques o piscícoles requereix **autorització especial**. Als espais naturals de protecció especial cal autorització per a qualsevol vertebrat autòcton (amb excepcions) i per recol·lecció d'invertebrats.\nAls espais del PEIN, reserves de fauna i caça controlada cal **autorització prèvia** per a escalada, espeleologia, vol, parapent, BTT i proves esportives. Transcorregut un mes sense resposta, la sol·licitud s'entén **desestimada**."
+      ],
+      "keyPoints": [
+        "El Decret 148/1992 regula activitats fotogràfiques, científiques i esportives que afecten la fauna.",
+        "Les espècies es classifiquen en poc sensibles, sensibles i molt sensibles.",
+        "Cal autorització per capturar espècies protegides amb finalitat científica o educativa.",
+        "Les activitats esportives en espais protegits requereixen autorització prèvia."
+      ],
+      "examTraps": [
+        "No confondre el Decret 148/1992 (fauna) amb el Decret 56/2003 (fisicoesportives).",
+        "Les autoritzacions es poden entendre desestimades per silenci (1 mes)."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e15-c012",
+          "heading": "15.2.2.1. Classificació d’espècies"
+        },
+        {
+          "chunkId": "e15-c014",
+          "heading": "15.2.2.3. Activitats esportives"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e15-l03-q1",
+        "e15-l03-q2",
+        "e15-l03-q4",
+        "e15-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e15-l04",
+      "unitId": "e15",
+      "order": 3,
+      "title": "Accés motoritzat al medi natural",
+      "minutes": 4,
+      "cards": [
+        "**L'accés motoritzat al medi natural es regula**\n\nL'accés motoritzat al medi natural es regula per la **Llei 9/1995, de 27 de juliol**, i el **Decret 166/1998, de 8 de juliol**. L'àmbit inclou els espais naturals, els terrenys forestals, els camins i pistes i els llits de corrents d'aigua.\nEs prohibeix la circulació de vehicles motoritzats **camp a través**, fora de les vies autoritzades, pels **tallafocs**, pels vials forestals senyalitzats i pels llits de corrents naturals i llacs (amb excepcions).\nLa **velocitat màxima** per camins i pistes no pavimentats aptes és de **30 km/h**. Els ajuntaments poden declarar **àrees de circulació per al lleure i l'esport** de caràcter temporal."
+      ],
+      "keyPoints": [
+        "L'accés motoritzat es regula per la Llei 9/1995 i el Decret 166/1998.",
+        "Es prohibeix circular camp a través, fora de vies, pels tallafocs i pels llits de rius.",
+        "La velocitat màxima per camins no pavimentats és de 30 km/h.",
+        "Els ajuntaments poden declarar àrees de circulació per al lleure i l'esport."
+      ],
+      "examTraps": [
+        "No confondre camins forestals (4 m) amb pistes (3 m) o pistes de desembosc (2,5 m).",
+        "La velocitat màxima genèrica és 30 km/h."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e15-c015",
+          "heading": "15.3.2. Àmbit territorial d’aplicació"
+        },
+        {
+          "chunkId": "e15-c016",
+          "heading": "15.3.3.3. Prohibicions de caràcter general"
+        },
+        {
+          "chunkId": "e15-c017",
+          "heading": "15.3.3.6. Velocitat màxima"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e15-l04-q1",
+        "e15-l04-q2",
+        "e15-l04-q4",
+        "e15-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e15-l05",
+      "unitId": "e15",
+      "order": 4,
+      "title": "Infraccions i mesures cautelars",
+      "minutes": 3,
+      "cards": [
+        "**Són infraccions lleus: superar el límit de**\n\nSón infraccions **lleus**: superar el límit de **30 km/h**, circular fora dels límits horaris autoritzats i la circulació en grup no organitzada superant els límits.\nSón infraccions **greus**: deteriorar la senyalització, circular o estacionar per vials no aptes o sense autorització, circular camp a través, ocasionar danys a béns i participar en activitats organitzades sense autorització.\nEls **agents de l'autoritat** (inclòs el Cos d'Agents Rurals) poden **immobilitzar vehicles** que puguin ocasionar un perjudici greu. La mesura s'aixeca quan cessen les causes i les despeses van a càrrec del conductor."
+      ],
+      "keyPoints": [
+        "Infraccions lleus: superar 30 km/h, circular fora d'horari, grup no organitzat.",
+        "Infraccions greus: deteriorar senyalització, circular per vials no aptes, danys a béns.",
+        "Els agents poden immobilitzar vehicles que ocasionin perjudici greu.",
+        "Les despeses d'immobilització van a càrrec del conductor."
+      ],
+      "examTraps": [
+        "No confondre infraccions lleus (velocitat) amb greus (deteriorament, circulació per vials no aptes).",
+        "La immobilització s'aixeca quan cessen les causes."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e15-c020",
+          "heading": "15.3.6.4. Retirada de material i reparació del terreny"
+        },
+        {
+          "chunkId": "e15-c021",
+          "heading": "15.3.10. Agents de l’autoritat i mesures cautelars"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e15-l05-q1",
+        "e15-l05-q2",
+        "e15-l05-q4",
+        "e15-l05-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e15-l01-q1",
+      "lessonId": "e15-l01",
+      "stem": "Quina norma regula les activitats fisicoesportives al medi natural?",
+      "options": [
+        "A) El Decret 56/2003",
+        "B) El Decret 148/1992",
+        "C) La Llei 39/2015",
+        "D) El RD 137/1993"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 56/2003, de 20 de febrer, regula les activitats fisicoesportives en el medi natural.",
+      "sourceChunkId": "e15-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l01-q2",
+      "lessonId": "e15-l01",
+      "stem": "Qui gestiona el Cens d'organitzadors?",
+      "options": [
+        "A) El Consell Català de l'Esport",
+        "B) L'Ajuntament",
+        "C) El jutge",
+        "D) La Generalitat"
+      ],
+      "correct": 0,
+      "explanation": "El Cens té caràcter públic i és gestionat pel Consell Català de l'Esport.",
+      "sourceChunkId": "e15-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l01-q4",
+      "lessonId": "e15-l01",
+      "stem": "Què cal per a la participació de menors?",
+      "options": [
+        "A) Autorització escrita dels pares o tutors",
+        "B) Res",
+        "C) Un permís d'armes",
+        "D) Una declaració verbal"
+      ],
+      "correct": 0,
+      "explanation": "Les organitzadores han de disposar prèviament i per escrit de l'autorització dels pares o tutors, amb la identificació de l'activitat.",
+      "sourceChunkId": "e15-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l01-q3",
+      "lessonId": "e15-l01",
+      "stem": "Quina és la finalitat de la regulació?",
+      "options": [
+        "A) Compatibilitzar conservació i accés",
+        "B) Prohibir tot ús",
+        "C) Res",
+        "D) Cobrar taxes"
+      ],
+      "correct": 0,
+      "explanation": "La finalitat és compatibilitzar, des d'una òptica de sostenibilitat, la conservació dels espais i l'accés de la població.",
+      "sourceChunkId": "e15-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l02-q1",
+      "lessonId": "e15-l02",
+      "stem": "Què han de tenir les organitzadores?",
+      "options": [
+        "A) Assegurança d'accidents i de responsabilitat civil",
+        "B) Res",
+        "C) Només DNI",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Han de tenir contractada una assegurança d'accidents per als practicants i una de responsabilitat civil.",
+      "sourceChunkId": "e15-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l02-q2",
+      "lessonId": "e15-l02",
+      "stem": "Qui ha de facilitar informació prèvia als practicants?",
+      "options": [
+        "A) Les organitzadores",
+        "B) El jutge",
+        "C) La Guàrdia Civil",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Les organitzadores han de facilitar informació prèvia sobre riscos, espai, mesures, equip i coneixements requerits.",
+      "sourceChunkId": "e15-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l02-q4",
+      "lessonId": "e15-l02",
+      "stem": "Quin règim tenen les activitats de federacions amb llicència federativa?",
+      "options": [
+        "A) Un règim propi",
+        "B) El mateix que el general",
+        "C) Cap",
+        "D) El penal"
+      ],
+      "correct": 0,
+      "explanation": "Les activitats organitzades per federacions i entitats esportives amb practicants amb llicència federativa tenen un règim propi; sense llicència, s'aplica el general.",
+      "sourceChunkId": "e15-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l02-q3",
+      "lessonId": "e15-l02",
+      "stem": "Què cal per estar dins el règim general?",
+      "options": [
+        "A) Estar incloses al Cens i tenir personal tècnic i assegurances",
+        "B) Res",
+        "C) Només DNI",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Cal estar incloses al Cens, tenir assegurances, personal tècnic i equips homologats.",
+      "sourceChunkId": "e15-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l03-q1",
+      "lessonId": "e15-l03",
+      "stem": "Quina norma regula les activitats que afecten la fauna?",
+      "options": [
+        "A) El Decret 148/1992",
+        "B) El Decret 56/2003",
+        "C) La Llei 39/2015",
+        "D) El RD 137/1993"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 148/1992, de 9 de juny, regula les activitats fotogràfiques, científiques i esportives que poden afectar les espècies de fauna salvatge.",
+      "sourceChunkId": "e15-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l03-q2",
+      "lessonId": "e15-l03",
+      "stem": "Com es classifiquen les espècies?",
+      "options": [
+        "A) Poc sensibles, sensibles i molt sensibles",
+        "B) Greus i lleus",
+        "C) Autòctones i introduïdes",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Les espècies reproductores es classifiquen en poc sensibles, sensibles i molt sensibles, segons la sensibilitat a les molèsties.",
+      "sourceChunkId": "e15-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l03-q4",
+      "lessonId": "e15-l03",
+      "stem": "Què passa si transcorre un mes sense resposta a la sol·licitud?",
+      "options": [
+        "A) S'entén desestimada",
+        "B) S'entén concedida",
+        "C) S'arxiva",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Transcorregut un mes des de la presentació sense que s'hagi atorgat, l'autorització s'entén desestimada.",
+      "sourceChunkId": "e15-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l03-q3",
+      "lessonId": "e15-l03",
+      "stem": "Què requereix la captura científica d'espècies protegides?",
+      "options": [
+        "A) Autorització especial",
+        "B) Res",
+        "C) Un permís d'armes",
+        "D) Una declaració verbal"
+      ],
+      "correct": 0,
+      "explanation": "La captura amb finalitat científica o educativa d'espècies protegides requereix una autorització especial.",
+      "sourceChunkId": "e15-c012",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l04-q1",
+      "lessonId": "e15-l04",
+      "stem": "Quina norma regula l'accés motoritzat?",
+      "options": [
+        "A) La Llei 9/1995 i el Decret 166/1998",
+        "B) La Llei 39/2015",
+        "C) El Decret 56/2003",
+        "D) El RD 137/1993"
+      ],
+      "correct": 0,
+      "explanation": "L'accés motoritzat es regula per la Llei 9/1995, de 27 de juliol, i el Decret 166/1998, de 8 de juliol.",
+      "sourceChunkId": "e15-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l04-q2",
+      "lessonId": "e15-l04",
+      "stem": "Què es prohibeix?",
+      "options": [
+        "A) Circular camp a través i fora de vies",
+        "B) Circular per carreteres",
+        "C) Aparcar",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Es prohibeix la circulació camp a través, fora de les vies autoritzades, pels tallafocs i pels llits de corrents naturals.",
+      "sourceChunkId": "e15-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l04-q4",
+      "lessonId": "e15-l04",
+      "stem": "Quina és la velocitat màxima genèrica?",
+      "options": [
+        "A) 30 km/h",
+        "B) 50 km/h",
+        "C) 80 km/h",
+        "D) 100 km/h"
+      ],
+      "correct": 0,
+      "explanation": "La velocitat màxima per camins i pistes no pavimentats aptes és de 30 quilòmetres per hora.",
+      "sourceChunkId": "e15-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l04-q3",
+      "lessonId": "e15-l04",
+      "stem": "Qui pot declarar àrees de circulació per al lleure?",
+      "options": [
+        "A) Els ajuntaments",
+        "B) El jutge",
+        "C) La Generalitat",
+        "D) La Unió Europea"
+      ],
+      "correct": 0,
+      "explanation": "Els ajuntaments, d'ofici o a petició, poden declarar terrenys com a àrees de circulació per al lleure i l'esport de caràcter temporal.",
+      "sourceChunkId": "e15-c015",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l05-q1",
+      "lessonId": "e15-l05",
+      "stem": "Quina és una infracció lleu?",
+      "options": [
+        "A) Superar els 30 km/h",
+        "B) Deteriorar la senyalització",
+        "C) Circular camp a través",
+        "D) Danys a béns"
+      ],
+      "correct": 0,
+      "explanation": "Superar el límit de 30 km/h és una infracció lleu; el deteriorament de senyalització o circular camp a través són greus.",
+      "sourceChunkId": "e15-c020",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l05-q2",
+      "lessonId": "e15-l05",
+      "stem": "Què poden fer els agents de l'autoritat?",
+      "options": [
+        "A) Immobilitzar vehicles que ocasionin perjudici greu",
+        "B) Res",
+        "C) Cobrar sempre",
+        "D) Deturar"
+      ],
+      "correct": 0,
+      "explanation": "Poden procedir a la immobilització de vehicles que, pel incompliment de la normativa, puguin ocasionar un perjudici greu.",
+      "sourceChunkId": "e15-c020",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l05-q4",
+      "lessonId": "e15-l05",
+      "stem": "Qui paga les despeses d'immobilització?",
+      "options": [
+        "A) El conductor",
+        "B) L'Ajuntament",
+        "C) La Generalitat",
+        "D) Ningú"
+      ],
+      "correct": 0,
+      "explanation": "Les despeses d'immobilització i, si escau, de trasllat i dipòsit van a càrrec del conductor.",
+      "sourceChunkId": "e15-c020",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e15-l05-q3",
+      "lessonId": "e15-l05",
+      "stem": "Quan s'aixeca la immobilització?",
+      "options": [
+        "A) Quan cessen les causes",
+        "B) Mai",
+        "C) Al cap d'un any",
+        "D) Quan ho decideixi el jutge"
+      ],
+      "correct": 0,
+      "explanation": "La mesura s'aixeca immediatament després que hagin cessat les causes que la motiven.",
+      "sourceChunkId": "e15-c020",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}

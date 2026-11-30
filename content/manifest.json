@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T09:20:51.785Z",
+  "generatedAt": "2026-11-30T09:22:44.631Z",
   "units": [
     {
       "id": "e1",
@@ -49,6 +49,14 @@
       "lessons": 5,
       "questions": 20,
       "sha256": "f6ec5a1ff5dbf85d"
+    },
+    {
+      "id": "e15",
+      "title": "Ús recreatiu i activitats fisicoesportives",
+      "block": "especific",
+      "lessons": 5,
+      "questions": 20,
+      "sha256": "dc78812f7c5b3be1"
     },
     {
       "id": "e2",
@@ -148,8 +156,8 @@
     }
   ],
   "totals": {
-    "units": 18,
-    "lessons": 117,
-    "questions": 476
+    "units": 19,
+    "lessons": 122,
+    "questions": 496
   }
 }
