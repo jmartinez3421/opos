@@ -208,12 +208,6 @@ class _ClassScreenState extends State<ClassScreen> {
             onPressed: _confirmExit,
           ),
           title: Text(widget.lesson.title),
-          bottom: _s.phase == 'test'
-              ? PreferredSize(
-                  preferredSize: const Size.fromHeight(4),
-                  child: LinearProgressIndicator(value: (_s.qIndex + 1) / _s.answers.length),
-                )
-              : null,
         ),
         body: switch (_s.phase) {
           'reading' => _buildReading(context),
@@ -229,10 +223,9 @@ class _ClassScreenState extends State<ClassScreen> {
     return Column(
       children: [
         const SizedBox(height: 8),
-        _TappableBar(
-          value: (_card + 1) / total,
-          label: 'Targeta ${_card + 1} de $total',
-          onTapRatio: (r) => _goCard((r * total).floor()),
+        Center(
+          child: Text('Targeta ${_card + 1} de $total',
+              style: Theme.of(context).textTheme.labelLarge?.copyWith(color: Theme.of(context).colorScheme.primary)),
         ),
         _Dots(count: total, index: _card, onTap: _goCard),
         Expanded(
@@ -453,41 +446,6 @@ class _ClassScreenState extends State<ClassScreen> {
   }
 }
 
-class _TappableBar extends StatelessWidget {
-  const _TappableBar({required this.value, required this.label, required this.onTapRatio});
-  final double value;
-  final String label;
-  final ValueChanged<double> onTapRatio;
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 16),
-      child: Column(
-        children: [
-          Text(label, style: Theme.of(context).textTheme.labelLarge?.copyWith(color: Theme.of(context).colorScheme.primary)),
-          const SizedBox(height: 6),
-          LayoutBuilder(builder: (context, c) {
-            return GestureDetector(
-              behavior: HitTestBehavior.opaque,
-              onTapDown: (d) => onTapRatio((d.localPosition.dx / c.maxWidth).clamp(0.0, 0.999)),
-              child: SizedBox(
-                height: 24,
-                child: Center(
-                  child: ClipRRect(
-                    borderRadius: BorderRadius.circular(4),
-                    child: LinearProgressIndicator(value: value, minHeight: 8),
-                  ),
-                ),
-              ),
-            );
-          }),
-        ],
-      ),
-    );
-  }
-}
-
 class _Dots extends StatelessWidget {
   const _Dots({required this.count, required this.index, required this.onTap, this.answered, this.correct});
   final int count;
@@ -496,7 +454,7 @@ class _Dots extends StatelessWidget {
   final List<int?>? answered;
   final List<int>? Function()? correct;
 
-  Color _dotColor(BuildContext context, int i) {
+  Color _segColor(BuildContext context, int i) {
     final scheme = Theme.of(context).colorScheme;
     final ans = answered;
     final cor = correct?.call();
@@ -509,29 +467,32 @@ class _Dots extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: 48,
-      child: Row(
-        children: List.generate(count, (i) {
-          return Expanded(
-            child: GestureDetector(
-              behavior: HitTestBehavior.opaque,
-              onTap: () => onTap(i),
-              child: Center(
-                child: AnimatedContainer(
-                  duration: const Duration(milliseconds: 200),
-                  width: i == index ? 18 : 10,
-                  height: 10,
-                  decoration: BoxDecoration(
-                    color: _dotColor(context, i),
-                    borderRadius: BorderRadius.circular(6),
-                  ),
+    final children = <Widget>[];
+    for (var i = 0; i < count; i++) {
+      if (i > 0) children.add(const SizedBox(width: 4));
+      children.add(Expanded(
+        child: GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: () => onTap(i),
+          child: SizedBox(
+            height: 48,
+            child: Center(
+              child: AnimatedContainer(
+                duration: const Duration(milliseconds: 200),
+                height: i == index ? 12 : 8,
+                decoration: BoxDecoration(
+                  color: _segColor(context, i),
+                  borderRadius: BorderRadius.circular(6),
                 ),
               ),
             ),
-          );
-        }),
-      ),
+          ),
+        ),
+      ));
+    }
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 8),
+      child: Row(children: children),
     );
   }
 }
