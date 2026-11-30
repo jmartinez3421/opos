@@ -1,0 +1,778 @@
+{
+  "unit": {
+    "id": "e21",
+    "block": "especific",
+    "title": "Geografía física: relieve de Catalunya",
+    "officialTopics": [],
+    "lessonIds": [
+      "e21-l01",
+      "e21-l02",
+      "e21-l03",
+      "e21-l04",
+      "e21-l05",
+      "e21-l06",
+      "e21-l07"
+    ],
+    "reviewQuestionIds": [
+      "e21-l01-q1",
+      "e21-l02-q1",
+      "e21-l03-q1",
+      "e21-l04-q1",
+      "e21-l05-q1",
+      "e21-l06-q1",
+      "e21-l07-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e21-l01",
+      "unitId": "e21",
+      "order": 0,
+      "title": "Geografía física: relieve de Catalunya",
+      "minutes": 4,
+      "cards": [
+        "**Catalunya té una extensió de 32.108 km²**\n\nCatalunya té una extensió de **32.108 km²**, capital **Barcelona**. Administrativament es divideix en **4 províncies** (Barcelona, Tarragona, Lleida i Girona), **8 vegueries**, **42 comarques** i **947 municipis**, essent el municipi la unitat administrativa bàsica.\nEl **Pirineu** és la part més alta: axial (cims afilats, estanys glacials; la **pica d'Estats, 3.143 m**, és el cim més alt) i **Prepirineu** (menor altura, al sud). El **Sistema Mediterrani** alterna elevacions i planes: serralada Litoral i Prelitoral, separades per la depressió Prelitoral (Gironès, Selva, Vallès, Penedès, Camp de Tarragona).\nLa **serralada Transversal** (sector nord-est) es caracteritza per l'**activitat volcànica d'Olot** (Santa Margarida i Croscat); el **Puigsalcam (1.513 m)** és la cota més alta. Les **planes litorals i la costa** (uns 547–580 km) alternen costes abruptes i sorrenques, amb aiguamolls i deltes."
+      ],
+      "keyPoints": [
+        "Catalunya té 32.108 km²; capital Barcelona; 4 províncies, 8 vegueries, 42 comarques i 947 municipis.",
+        "Pirineu axial: la pica d'Estats (3.143 m) és el cim més alt de Catalunya.",
+        "Sistema Mediterrani: serralada Litoral i Prelitoral separades per la depressió Prelitoral.",
+        "Serralada Transversal: activitat volcànica d'Olot (Santa Margarida, Croscat)."
+      ],
+      "examTraps": [
+        "No confondre el Pirineu axial (cims >3.000 m) amb el Prepirineu (menor altura, al sud).",
+        "La pica d'Estats (3.143 m) és el cim més alt de Catalunya."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e21-c001",
+          "heading": "21.1. Introducció"
+        },
+        {
+          "chunkId": "e21-c002",
+          "heading": "21.2.1. Pirineu-Prepirineu"
+        },
+        {
+          "chunkId": "e21-c003",
+          "heading": "21.2.3. Sistema Mediterrani"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e21-l01-q1",
+        "e21-l01-q2",
+        "e21-l01-q4",
+        "e21-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e21-l02",
+      "unitId": "e21",
+      "order": 1,
+      "title": "Red hidrogràfica y vegetación",
+      "minutes": 4,
+      "cards": [
+        "**Gairebé la totalitat de Catalunya drena cap**\n\nGairebé la totalitat de Catalunya drena cap al **Mediterrani**; l'excepció és la **Garona**, que neix a la Vall d'Aran i desguassa a l'**Atlàntic**. Hi ha dues conques importants: l'**Ebre** (Confederació Hidrogràfica de l'Ebre, 46,84%) i les **conques internes** (Agència Catalana de l'Aigua, 51,43%).\nEls rius del **Pirineu occidental** tenen aportacions de neu a l'hivern i garanteixen cabal fins a l'estiu (**règim pluvionival**, més regular). Els del **Pirineu oriental** i del **sistema Mediterrani** depenen de les pluges (**règim pluvial**), amb cabal menor i més irregular.\nLa vegetació potencial pertany a tres regions biogeogràfiques: **mediterrània** (alzinars i màquies), **eurosiberiana** (rouredes, fagedes, pi roig) i **boreaalpina** (pi negre, avetoses i prats alpins). Actualment hi domina un mosaic de matollars i pinedes en terres baixes abandonades."
+      ],
+      "keyPoints": [
+        "Gairebé tota Catalunya drena al Mediterrani; l'excepció és la Garona (vessant atlàntic).",
+        "Dues conques: Ebre (CHE, 46,84%) i conques internes (ACA, 51,43%).",
+        "Rius del Pirineu occidental: règim pluvionival (més regular); orientals i Mediterrani: pluvial (irregular).",
+        "Vegetació en tres regions biogeogràfiques: mediterrània, eurosiberiana i boreoalpina."
+      ],
+      "examTraps": [
+        "No oblidar que la Garona és l'única excepció que desguassa a l'Atlàntic.",
+        "No confondre règim pluvionival (Pirineu occidental) amb pluvial (oriental i sistema Mediterrani)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e21-c004",
+          "heading": "21.2.6. Xarxa hidrogràfica"
+        },
+        {
+          "chunkId": "e21-c005",
+          "heading": "21.2.7. Vegetació"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e21-l02-q1",
+        "e21-l02-q2",
+        "e21-l02-q4",
+        "e21-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e21-l03",
+      "unitId": "e21",
+      "order": 2,
+      "title": "Geografía política: organización territorial",
+      "minutes": 3,
+      "cards": [
+        "**Catalunya, segons l'Estatut d'autonomia i la Constitució**\n\nCatalunya, segons l'Estatut d'autonomia i la Constitució, és formada per **municipis, comarques, vegueries i províncies**. El territori es divideix en **4 províncies**, **8 vegueries**, **42 comarques** i **947 municipis**.\nEl **municipi** és la **unitat administrativa bàsica**, on resideix l'**autoritat local**. Les **vegueries** agrupen comarques (Alt Pirineu, Barcelona, Camp de Tarragona, Girona, Central, Lleida, Terres de l'Ebre i Penedès).\nL'**Aran** és una **entitat territorial singular** dins de Catalunya, amb un règim jurídic especial (art. 94 EAC). El **Conselh Generau d'Aran** és la institució de govern de l'Aran i es relaciona bilateralment amb els òrgans centrals de la Generalitat."
+      ],
+      "keyPoints": [
+        "Catalunya és formada per municipis, comarques, vegueries i províncies (Estatut i Constitució).",
+        "4 províncies, 8 vegueries, 42 comarques i 947 municipis.",
+        "El municipi és la unitat administrativa bàsica, on resideix l'autoritat local.",
+        "L'Aran és una entitat territorial singular (Conselh Generau d'Aran, art. 94 EAC)."
+      ],
+      "examTraps": [
+        "No confondre vegueria (8) amb comarca (42) ni província (4).",
+        "L'Aran té un règim jurídic especial amb el Conselh Generau d'Aran."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e21-c005",
+          "heading": "21.3. Geografia política"
+        },
+        {
+          "chunkId": "e21-c006",
+          "heading": "21.2.7. Vegetació"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e21-l03-q1",
+        "e21-l03-q2",
+        "e21-l03-q4",
+        "e21-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e21-l04",
+      "unitId": "e21",
+      "order": 3,
+      "title": "Conceptos básicos: clima y temperaturas",
+      "minutes": 4,
+      "cards": [
+        "**El clima predominant a Catalunya és el**\n\nEl clima predominant a Catalunya és el **mediterrani temperat** (hiverns suaus, estius calorosos i secs), amb excepció de la **Vall d'Aran**, de **clima atlàntic** (hiverns freds i plujosos, estius frescos). Els elements del clima són: radiació solar, temperatura, humitat, evaporació, pressió, vents i precipitacions.\nA l'estiu les diferències entre costa i interior són tènues (~25 °C); a l'hivern el litoral és més suau (~10 °C) i l'interior més fred (3–7 °C). La **temperatura mitjana anual** oscil·la entre els **17 °C del delta de l'Ebre** i els **0 °C o inferior a partir de 3.000 m**.",
+        "**El clima de muntanya es caracteritza per**\n\nEl **clima de muntanya** es caracteritza per una disminució de la temperatura i un increment de precipitacions amb l'altitud. A partir de **1.500 m** es considera que comença el **clima d'alta muntanya**."
+      ],
+      "keyPoints": [
+        "Clima predominant: mediterrani temperat (hiverns suaus, estius calorosos i secs); Vall d'Aran atlàntic.",
+        "Elements del clima: radiació, temperatura, humitat, evaporació, pressió, vents i precipitacions.",
+        "Temperatura mitjana anual: de 17 °C (delta Ebre) a 0 °C o menys a 3.000 m.",
+        "A partir de 1.500 m comença el clima d'alta muntanya."
+      ],
+      "examTraps": [
+        "No oblidar que la Vall d'Aran té clima atlàntic (excepció al mediterrani).",
+        "A partir de 1.500 m es considera clima d'alta muntanya."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e21-c007",
+          "heading": "21.4.1. Clima"
+        },
+        {
+          "chunkId": "e21-c009",
+          "heading": "21.4.2. Temperatures"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e21-l04-q1",
+        "e21-l04-q2",
+        "e21-l04-q4",
+        "e21-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e21-l05",
+      "unitId": "e21",
+      "order": 4,
+      "title": "Precipitaciones y vientos",
+      "minutes": 4,
+      "cards": [
+        "**La precipitació és l'aigua de l'atmosfera dipositada**\n\nLa **precipitació** és l'aigua de l'atmosfera dipositada a la Terra (pluja, neu, calamarsa); es mesura amb el **pluviòmetre** (mil·límetre o litre per metre quadrat). Cal un mínim de **30 anys** de registres diaris perquè les dades siguin vàlides (per a temperatures, **10 anys**).\nA Catalunya la precipitació és molt irregular i, en general, **creix de sud a nord** i amb l'**altitud**. Les zones més humides són les muntanyes altes, el Pirineu i la **Vall d'Aran**; les planes de ponent reben menys precipitació per l'**efecte d'ombra pluviomètrica (foehn)**.\nEl vent dominant és el de **ponent**. Al nord domina la **tramuntana** (Alt Empordà) i al sud el **mestral** (nord-oest). La **marinada** és un vent diürn de mar a terra; el **terral** és nocturn, de terra a mar."
+      ],
+      "keyPoints": [
+        "Precipitació: aigua de l'atmosfera (pluja, neu, calamarsa); es mesura amb pluviòmetre (mm o l/m²).",
+        "Cal un mínim de 30 anys de registres per a precipitacions i 10 per a temperatures.",
+        "La precipitació creix de sud a nord i amb l'altitud; ombra pluviomètrica (efecte foehn).",
+        "Vent dominant: ponent; tramuntana (nord) a l'Alt Empordà i mestral (nord-oest) al sud."
+      ],
+      "examTraps": [
+        "No confondre marinada (diürna, de mar a terra) amb terral (nocturn, de terra a mar).",
+        "La precipitació creix de sud a nord i amb l'altitud."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e21-c010",
+          "heading": "21.4.3. Precipitacions"
+        },
+        {
+          "chunkId": "e21-c011",
+          "heading": "21.4.4. Vents"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e21-l05-q1",
+        "e21-l05-q2",
+        "e21-l05-q4",
+        "e21-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e21-l06",
+      "unitId": "e21",
+      "order": 5,
+      "title": "Población de Catalunya",
+      "minutes": 3,
+      "cards": [
+        "**La població de Catalunya a 1 de**\n\nLa població de Catalunya a **1 de gener de 2021** és de **7,7 milions** de persones (padró municipal): el **16,4%** d'Espanya i el **2,2%** de la zona euro. Es van superar els set milions d'habitants l'any 2006.\nPel que fa a l'origen, una mica més del **60%** dels catalans són nascuts a Catalunya, un **20%** en altres comunitats de l'Estat i al voltant d'un **15%** són d'origen estranger. La població ha envellit: ha augmentat la proporció de majors de 65 anys i davallat la de menors de 15.\nLa **densitat** és de **242,70 hab/km²**, però molt desigual: la població es concentra al **litoral i prelitoral**. Gairebé el **64%** viu a l'**Àrea Metropolitana de Barcelona**, mentre que les Terres de l'Ebre o l'Alt Pirineu i Aran amb prou feines arriben al 3%."
+      ],
+      "keyPoints": [
+        "Població: 7,7 milions (1/1/2021); 16,4% d'Espanya i 2,2% de la zona euro.",
+        "Densitat: 242,70 hab/km², molt desigual (concentració al litoral i prelitoral).",
+        "~60% nascuts a Catalunya, 20% d'altres comunitats i ~15% d'origen estranger.",
+        "Gairebé el 64% de la població es concentra a l'Àrea Metropolitana de Barcelona."
+      ],
+      "examTraps": [
+        "No confondre la població total (7,7 M) amb el percentatge de naixement a Catalunya (~60%).",
+        "La densitat (242,70 hab/km²) és una mitjana molt desigual al territori."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e21-c011",
+          "heading": "21.4.4. Vents"
+        },
+        {
+          "chunkId": "e21-c012",
+          "heading": "21.4.4. Vents"
+        },
+        {
+          "chunkId": "e21-c013",
+          "heading": "21.4.4. Vents"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e21-l06-q1",
+        "e21-l06-q2",
+        "e21-l06-q4",
+        "e21-l06-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e21-l07",
+      "unitId": "e21",
+      "order": 6,
+      "title": "Conceptos de cartografía y red de carreteras",
+      "minutes": 4,
+      "cards": [
+        "**La cartografia és la ciència que tracta**\n\nLa **cartografia** és la ciència que tracta de la representació de la Terra sobre un **mapa** (representació bidimensional, a escala). El **plànol** representa territoris petits; l'**escala** és la relació entre la distància al mapa i la realitat.\n**Gran escala**: denominador petit, representa poca part del terreny. **Petita escala**: denominador gran, representa molta part del terreny. La **projecció UTM** (Universal Transversa de Mercator) conserva els angles i usa coordenades cartesianes, mètriques i de base decimal.\nLa **xarxa de carreteres** es codifica amb la lletra **C** (Catalunya) per a les carreteres de la **Generalitat** (Decret 261/1999, en vigor des de 2001). El primer dígit indica la direcció dominant (1 sud-nord, 2 oest-est, 3 paral·leles a la costa...) i el segon, l'ordre."
+      ],
+      "keyPoints": [
+        "Cartografia: ciència de representar la Terra sobre un mapa.",
+        "Escala: relació entre distància al mapa i distància real; gran escala (denominador petit) vs petita escala.",
+        "Projecció UTM (Universal Transversa de Mercator): conserva angles, base decimal i mètrica.",
+        "Xarxa de carreteres: lletra C (Generalitat), Decret 261/1999, en vigor des de 2001."
+      ],
+      "examTraps": [
+        "No confondre gran escala (denominador petit, poca superfície) amb petita escala (denominador gran, molta superfície).",
+        "La codificació C de carreteres només s'aplica a la xarxa bàsica de la Generalitat."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e21-c014",
+          "heading": "21.4.6. Resum de conceptes bàsics de cartografia"
+        },
+        {
+          "chunkId": "e21-c015",
+          "heading": "21.4.6.7. Sistemes de projecció cartogràfica"
+        },
+        {
+          "chunkId": "e21-c016",
+          "heading": "21.4.6.10. Xarxa de carreteres"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e21-l07-q1",
+        "e21-l07-q2",
+        "e21-l07-q4",
+        "e21-l07-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e21-l01-q1",
+      "lessonId": "e21-l01",
+      "stem": "Quina és l'extensió de Catalunya?",
+      "options": [
+        "A) 32.108 km²",
+        "B) 20.000 km²",
+        "C) 50.000 km²",
+        "D) 10.000 km²"
+      ],
+      "correct": 0,
+      "explanation": "Catalunya té una extensió de 32.108 km² (3.210.108 ha).",
+      "sourceChunkId": "e21-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l01-q2",
+      "lessonId": "e21-l01",
+      "stem": "Quin és el cim més alt de Catalunya?",
+      "options": [
+        "A) La pica d'Estats (3.143 m)",
+        "B) El Puigmal (2.910 m)",
+        "C) El Puigsalcam (1.513 m)",
+        "D) El Montseny"
+      ],
+      "correct": 0,
+      "explanation": "La pica d'Estats, amb 3.143 m, és el cim més alt de Catalunya, al nord del Pallars Sobirà.",
+      "sourceChunkId": "e21-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l01-q4",
+      "lessonId": "e21-l01",
+      "stem": "Quants municipis té Catalunya?",
+      "options": [
+        "A) 947",
+        "B) 42",
+        "C) 8",
+        "D) 4"
+      ],
+      "correct": 0,
+      "explanation": "El territori català es divideix en 4 províncies, 8 vegueries, 42 comarques i 947 municipis.",
+      "sourceChunkId": "e21-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l01-q3",
+      "lessonId": "e21-l01",
+      "stem": "Quin tret caracteritza la serralada Transversal?",
+      "options": [
+        "A) L'activitat volcànica d'Olot",
+        "B) Cims de més de 3.000 m",
+        "C) El delta de l'Ebre",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "La serralada Transversal es caracteritza per l'activitat volcànica localitzada a la fossa d'Olot (Santa Margarida i Croscat).",
+      "sourceChunkId": "e21-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l02-q1",
+      "lessonId": "e21-l02",
+      "stem": "Quin riu català desguassa a l'Atlàntic?",
+      "options": [
+        "A) La Garona",
+        "B) L'Ebre",
+        "C) El Llobregat",
+        "D) El Ter"
+      ],
+      "correct": 0,
+      "explanation": "La Garona neix a la Vall d'Aran i és l'única excepció que acaba desguassant al vessant atlàntic.",
+      "sourceChunkId": "e21-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l02-q2",
+      "lessonId": "e21-l02",
+      "stem": "Qui gestiona les conques internes de Catalunya?",
+      "options": [
+        "A) L'Agència Catalana de l'Aigua (ACA)",
+        "B) La Confederació Hidrogràfica de l'Ebre",
+        "C) L'Estat",
+        "D) L'Ajuntament"
+      ],
+      "correct": 0,
+      "explanation": "Les conques internes de Catalunya són gestionades per l'Agència Catalana de l'Aigua (ACA); la conca de l'Ebre, per la Confederació Hidrogràfica de l'Ebre.",
+      "sourceChunkId": "e21-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l02-q4",
+      "lessonId": "e21-l02",
+      "stem": "Quin règim tenen els rius del Pirineu occidental?",
+      "options": [
+        "A) Pluvionival",
+        "B) Pluvial",
+        "C) Nival només",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Les capçaleres del Pirineu occidental tenen aportacions de neu a l'hivern i garanteixen cabal fins a l'estiu (règim pluvionival), amb més regularitat.",
+      "sourceChunkId": "e21-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l02-q3",
+      "lessonId": "e21-l02",
+      "stem": "Quines regions biogeogràfiques inclou la vegetació catalana?",
+      "options": [
+        "A) Mediterrània, eurosiberiana i boreoalpina",
+        "B) Només mediterrània",
+        "C) Tropical i desèrtica",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "La vegetació potencial de Catalunya pertany a tres grans regions biogeogràfiques: mediterrània, eurosiberiana i boreoalpina.",
+      "sourceChunkId": "e21-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l03-q1",
+      "lessonId": "e21-l03",
+      "stem": "De quines demarcacions és formada Catalunya?",
+      "options": [
+        "A) Municipis, comarques, vegueries i províncies",
+        "B) Només municipis",
+        "C) Només comarques",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Catalunya és formada per municipis, comarques, vegueries i províncies, segons l'Estatut i la Constitució.",
+      "sourceChunkId": "e21-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l03-q2",
+      "lessonId": "e21-l03",
+      "stem": "Quina és la unitat administrativa bàsica?",
+      "options": [
+        "A) El municipi",
+        "B) La vegueria",
+        "C) La província",
+        "D) La comarca"
+      ],
+      "correct": 0,
+      "explanation": "El municipi és la unitat administrativa bàsica, on resideix l'autoritat local.",
+      "sourceChunkId": "e21-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l03-q4",
+      "lessonId": "e21-l03",
+      "stem": "Quina institució és el govern de l'Aran?",
+      "options": [
+        "A) El Conselh Generau d'Aran",
+        "B) La Diputació",
+        "C) El Parlament",
+        "D) L'Ajuntament de Barcelona"
+      ],
+      "correct": 0,
+      "explanation": "En virtut de l'art. 94 de l'Estatut, el Conselh Generau d'Aran és la institució de govern de l'Aran, entitat territorial singular.",
+      "sourceChunkId": "e21-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l03-q3",
+      "lessonId": "e21-l03",
+      "stem": "Quantes vegueries hi ha a Catalunya?",
+      "options": [
+        "A) 8",
+        "B) 4",
+        "C) 42",
+        "D) 947"
+      ],
+      "correct": 0,
+      "explanation": "El territori català es divideix en 4 províncies, 8 vegueries, 42 comarques i 947 municipis.",
+      "sourceChunkId": "e21-c005",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l04-q1",
+      "lessonId": "e21-l04",
+      "stem": "Quin és el clima predominant a Catalunya?",
+      "options": [
+        "A) Mediterrani temperat",
+        "B) Atlàntic",
+        "C) Desèrtic",
+        "D) Polar"
+      ],
+      "correct": 0,
+      "explanation": "El clima predominant és el mediterrani temperat, d'hiverns suaus i estius calorosos i secs, amb excepció de la Vall d'Aran (atlàntic).",
+      "sourceChunkId": "e21-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l04-q2",
+      "lessonId": "e21-l04",
+      "stem": "Quin clima té la Vall d'Aran?",
+      "options": [
+        "A) Atlàntic",
+        "B) Mediterrani",
+        "C) Desèrtic",
+        "D) Tropical"
+      ],
+      "correct": 0,
+      "explanation": "La Vall d'Aran té hiverns freds i plujosos i estius frescos i relativament humits, de clima atlàntic.",
+      "sourceChunkId": "e21-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l04-q4",
+      "lessonId": "e21-l04",
+      "stem": "A quina altitud comença el clima d'alta muntanya?",
+      "options": [
+        "A) A partir de 1.500 m",
+        "B) A partir de 500 m",
+        "C) A partir de 3.000 m",
+        "D) A 0 m"
+      ],
+      "correct": 0,
+      "explanation": "A partir de 1.500 metres es considera que comença el clima d'alta muntanya.",
+      "sourceChunkId": "e21-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l04-q3",
+      "lessonId": "e21-l04",
+      "stem": "Entre quins valors oscil·la la temperatura mitjana anual?",
+      "options": [
+        "A) Entre 17 °C (delta Ebre) i 0 °C o menys (3.000 m)",
+        "B) Entre 30 i 40 °C",
+        "C) Entre -10 i 0 °C",
+        "D) Sempre 25 °C"
+      ],
+      "correct": 0,
+      "explanation": "La temperatura mitjana anual oscil·la entre els 17 °C del delta de l'Ebre i els 0 °C, o inferior, a partir de 3.000 m.",
+      "sourceChunkId": "e21-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l05-q1",
+      "lessonId": "e21-l05",
+      "stem": "Quin instrument mesura la precipitació?",
+      "options": [
+        "A) El pluviòmetre",
+        "B) El termòmetre",
+        "C) L'anemòmetre",
+        "D) La brúixola"
+      ],
+      "correct": 0,
+      "explanation": "El pluviòmetre és l'instrument de mesura de la precipitació; la seva unitat és el mil·límetre o el litre per metre quadrat.",
+      "sourceChunkId": "e21-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l05-q2",
+      "lessonId": "e21-l05",
+      "stem": "Quants anys de registres calen per a precipitacions vàlides?",
+      "options": [
+        "A) 30 anys",
+        "B) 10 anys",
+        "C) 5 anys",
+        "D) 50 anys"
+      ],
+      "correct": 0,
+      "explanation": "Cal un mínim de 30 anys de registres diaris perquè les dades de precipitació siguin vàlides (10 anys per a temperatures).",
+      "sourceChunkId": "e21-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l05-q4",
+      "lessonId": "e21-l05",
+      "stem": "Quin és el vent dominant a Catalunya?",
+      "options": [
+        "A) El de ponent",
+        "B) La tramuntana",
+        "C) El mestral",
+        "D) La marinada"
+      ],
+      "correct": 0,
+      "explanation": "El vent dominant a Catalunya, com a la resta d'Europa, és el de ponent (de l'oest).",
+      "sourceChunkId": "e21-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l05-q3",
+      "lessonId": "e21-l05",
+      "stem": "Què és la marinada?",
+      "options": [
+        "A) Un vent diürn de mar a terra",
+        "B) Un vent nocturn de terra a mar",
+        "C) Un vent de muntanya",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La marinada o brisa marina és un vent diürn que bufa de mar cap a terra; el terral és el nocturn de terra a mar.",
+      "sourceChunkId": "e21-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l06-q1",
+      "lessonId": "e21-l06",
+      "stem": "Quina és la població de Catalunya (1/1/2021)?",
+      "options": [
+        "A) 7,7 milions",
+        "B) 5 milions",
+        "C) 10 milions",
+        "D) 3 milions"
+      ],
+      "correct": 0,
+      "explanation": "La població de Catalunya a 1 de gener de 2021 és de 7,7 milions de persones segons el padró municipal.",
+      "sourceChunkId": "e21-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l06-q2",
+      "lessonId": "e21-l06",
+      "stem": "Quin percentatge de catalans són nascuts a Catalunya?",
+      "options": [
+        "A) Una mica més del 60%",
+        "B) El 20%",
+        "C) El 15%",
+        "D) El 90%"
+      ],
+      "correct": 0,
+      "explanation": "Una mica més del 60% dels catalans són nascuts a Catalunya, un 20% en altres comunitats i al voltant d'un 15% d'origen estranger.",
+      "sourceChunkId": "e21-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l06-q4",
+      "lessonId": "e21-l06",
+      "stem": "Quina és la densitat de població de Catalunya?",
+      "options": [
+        "A) 242,70 hab/km²",
+        "B) 100 hab/km²",
+        "C) 500 hab/km²",
+        "D) 50 hab/km²"
+      ],
+      "correct": 0,
+      "explanation": "La densitat de població és de 242,70 hab/km², tot i que amb una gran irregularitat territorial.",
+      "sourceChunkId": "e21-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l06-q3",
+      "lessonId": "e21-l06",
+      "stem": "On es concentra gairebé el 64% de la població?",
+      "options": [
+        "A) A l'Àrea Metropolitana de Barcelona",
+        "B) A l'Alt Pirineu",
+        "C) A les Terres de l'Ebre",
+        "D) A la Vall d'Aran"
+      ],
+      "correct": 0,
+      "explanation": "Gairebé el 64% de la població es concentra a la Regió Metropolitana de Barcelona i, sobretot, als municipis més pròxims a la ciutat.",
+      "sourceChunkId": "e21-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l07-q1",
+      "lessonId": "e21-l07",
+      "stem": "Què és la cartografia?",
+      "options": [
+        "A) La ciència que representa la Terra sobre un mapa",
+        "B) L'estudi del clima",
+        "C) La mesura de la població",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La cartografia és la ciència que tracta de la representació de la Terra sobre un mapa.",
+      "sourceChunkId": "e21-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l07-q2",
+      "lessonId": "e21-l07",
+      "stem": "Què representa una gran escala?",
+      "options": [
+        "A) Poca part del terreny (denominador petit)",
+        "B) Molta part del terreny",
+        "C) Tot el planeta",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "L'escala gran té un denominador petit i representa poca part del terreny; la petita escala té un denominador gran i representa una gran part del terreny.",
+      "sourceChunkId": "e21-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l07-q4",
+      "lessonId": "e21-l07",
+      "stem": "Quina lletra s'utilitza per a les carreteres de la Generalitat?",
+      "options": [
+        "A) La C (Catalunya)",
+        "B) La A",
+        "C) La N",
+        "D) La E"
+      ],
+      "correct": 0,
+      "explanation": "El sistema de codificació utilitza la lletra C (de Catalunya) per a les carreteres de la xarxa bàsica titularitat de la Generalitat, aprovat pel Decret 261/1999.",
+      "sourceChunkId": "e21-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e21-l07-q3",
+      "lessonId": "e21-l07",
+      "stem": "Què conserva la projecció UTM?",
+      "options": [
+        "A) Els angles",
+        "B) Les àrees",
+        "C) Les distàncies només",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La projecció universal transversa de Mercator (UTM) conserva els angles (tall de paral·lels i meridians) i té poca deformació en mapes d'escales grans.",
+      "sourceChunkId": "e21-c014",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
