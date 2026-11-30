@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T09:35:44.564Z",
+  "generatedAt": "2026-11-30T09:38:24.905Z",
   "units": [
     {
       "id": "e1",
@@ -99,6 +99,14 @@
       "sha256": "dc37e5656ee4b308"
     },
     {
+      "id": "e20",
+      "title": "Protección civil: concepto y planes",
+      "block": "especific",
+      "lessons": 8,
+      "questions": 32,
+      "sha256": "1a36d2c010c18a61"
+    },
+    {
       "id": "e3",
       "title": "Normativa i competències de la caça",
       "block": "especific",
@@ -188,8 +196,8 @@
     }
   ],
   "totals": {
-    "units": 23,
-    "lessons": 146,
-    "questions": 592
+    "units": 24,
+    "lessons": 154,
+    "questions": 624
   }
 }

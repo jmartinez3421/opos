@@ -1,0 +1,885 @@
+{
+  "unit": {
+    "id": "e20",
+    "block": "especific",
+    "title": "Protección civil: concepto y planes",
+    "officialTopics": [],
+    "lessonIds": [
+      "e20-l01",
+      "e20-l02",
+      "e20-l03",
+      "e20-l04",
+      "e20-l05",
+      "e20-l06",
+      "e20-l07",
+      "e20-l08"
+    ],
+    "reviewQuestionIds": [
+      "e20-l01-q1",
+      "e20-l02-q1",
+      "e20-l03-q1",
+      "e20-l04-q1",
+      "e20-l05-q1",
+      "e20-l06-q1",
+      "e20-l07-q1",
+      "e20-l08-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e20-l01",
+      "unitId": "e20",
+      "order": 0,
+      "title": "Protección civil: concepto y planes",
+      "minutes": 4,
+      "cards": [
+        "**La protecció civil és un servei públic**\n\nLa **protecció civil** és un servei públic que comprèn les accions per protegir les **persones, els béns i el medi ambient** davant situacions de greu risc col·lectiu, catàstrofes i calamitats públiques, per causes naturals o de l'acció humana. Atén emergències **extraordinàries**, no les ordinàries.\nEl **Cos d'Agents Rurals** participa en els plans de protecció civil (art. 5.4 de la Llei 17/2003 i art. 4 del Decret 266/2007). Els plans poden ser **territorials** (emergències generals del seu àmbit), **especials** (riscos concrets amb metodologia tecnicocientífica) i **d'autoprotecció** (empreses, centres i instal·lacions).\nLa **Llei 4/1997, de protecció civil de Catalunya**, estableix els drets (informació, participació, col·laboració) i els deures dels ciutadans, inclòs el **deure de col·laborar** en les tasques de protecció civil."
+      ],
+      "keyPoints": [
+        "Protecció civil: servei públic per protegir persones, béns i medi ambient davant risc greu col·lectiu.",
+        "El Cos d'AR participa en els plans de protecció civil (art. 5.4 Llei 17/2003).",
+        "Plans: territorials, especials i d'autoprotecció.",
+        "La Llei 4/1997 estableix drets i deures dels ciutadans en protecció civil."
+      ],
+      "examTraps": [
+        "No confondre plans territorials (generals) amb especials (riscos concrets) o d'autoprotecció (empreses/instal·lacions).",
+        "La protecció civil atén emergències extraordinàries, no les ordinàries."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c001",
+          "heading": "20.1.1. Introducció i distribució de competències"
+        },
+        {
+          "chunkId": "e20-c002",
+          "heading": "20.1.1. Introducció i distribució de competències"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l01-q1",
+        "e20-l01-q2",
+        "e20-l01-q4",
+        "e20-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e20-l02",
+      "unitId": "e20",
+      "order": 1,
+      "title": "PROCICAT: conceptes bàsics i operativitat",
+      "minutes": 4,
+      "cards": [
+        "**El PROCICAT és el Pla territorial de**\n\nEl **PROCICAT** és el **Pla territorial de protecció civil de Catalunya**, aprovat pel Consell Executiu el **16 de maig de 1995**. Gestiona les emergències associades a riscos no especials que afectin Catalunya totalment o parcialment.\n**Prealerta:** situació d'anormalitat o risc potencial que **no activa** el Pla (segueix la situació). **Alerta:** activació **parcial** de l'estructura prevista, amb informació a la població. **Emergència (1 o 2):** desplegament **total** de l'estructura (tots els grups actuants).\nEl **director/a del Pla** dirigeix les actuacions: en plans de la Generalitat és el/la **conseller/a d'Interior** (pot delegar); en plans municipals és l'**alcalde/essa**. Declara la prealerta i l'activació, convoca el Consell Assessor i decideix les mesures de protecció."
+      ],
+      "keyPoints": [
+        "El PROCICAT és el Pla territorial de protecció civil de Catalunya (aprovat el 16/5/1995).",
+        "Prealerta: situació de risc potencial o anormalitat que no activa el Pla.",
+        "Alerta: activació parcial de l'estructura; Emergència: desplegament total (1 o 2).",
+        "Director del Pla: conseller d'Interior (plans Generalitat) o alcalde (plans municipals)."
+      ],
+      "examTraps": [
+        "No confondre prealerta (no activa el Pla) amb alerta (activació parcial) i emergència (total).",
+        "El director del Pla a Catalunya és el conseller d'Interior; en plans municipals, l'alcalde."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c003",
+          "heading": "20.1.2. El Pla de protecció civil de Catalunya (PROCICAT)"
+        },
+        {
+          "chunkId": "e20-c005",
+          "heading": "20.1.2. El Pla de protecció civil de Catalunya (PROCICAT)"
+        },
+        {
+          "chunkId": "e20-c015",
+          "heading": "20.1.5. Operativitat"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l02-q1",
+        "e20-l02-q2",
+        "e20-l02-q4",
+        "e20-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e20-l03",
+      "unitId": "e20",
+      "order": 2,
+      "title": "Abast del PROCICAT y comitè de emergencias",
+      "minutes": 4,
+      "cards": [
+        "**L'abast territorial del PROCICAT és Catalunya**\n\nL'abast territorial del PROCICAT és **Catalunya**. S'aplica a emergències generals i a riscos **no especials**, llevat del **risc bèl·lic** i de les **centrals nuclears de potència**. També es pot aplicar en àmbits inferiors quan la capacitat local és insuficient.\nEl **Comitè d'Emergències** és integrat pel **director/a del Pla**, el **Consell Assessor** i el **Gabinet d'Informació**. El **CECAT** és el Centre de Coordinació Operativa del Pla i la seu de la direcció (funciona com a CECOPI quan ho sol·licita el director).\nEl **Gabinet d'Informació** és l'estructura oficial per canalitzar la informació a la població; el responsable és el **cap del Gabinet de Premsa del Departament d'Interior**. És l'**únic autoritzat** per emetre informació oficial."
+      ],
+      "keyPoints": [
+        "Abast del PROCICAT: Catalunya, emergències no especials (llevat risc bèl·lic i centrals nuclears).",
+        "El Comitè d'Emergències és format pel director, el Consell Assessor i el Gabinet d'Informació.",
+        "El CECAT és el Centre de Coordinació Operativa i seu de la direcció del PROCICAT.",
+        "El Gabinet d'Informació és l'únic autoritzat per emetre informació oficial."
+      ],
+      "examTraps": [
+        "No confondre el risc bèl·lic i les centrals nuclears (exclosos del PROCICAT) amb els riscos inclosos.",
+        "El Gabinet d'Informació (cap de premsa d'Interior) és l'únic autoritzat a emetre informació oficial."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c007",
+          "heading": "20.1.4. Abast del PROCICAT"
+        },
+        {
+          "chunkId": "e20-c009",
+          "heading": "20.1.4.6. Comitè d’Emergències"
+        },
+        {
+          "chunkId": "e20-c010",
+          "heading": "20.1.4.6. Comitè d’Emergències"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l03-q1",
+        "e20-l03-q2",
+        "e20-l03-q4",
+        "e20-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e20-l04",
+      "unitId": "e20",
+      "order": 3,
+      "title": "Grupos de actuación y CCA",
+      "minutes": 4,
+      "cards": [
+        "**El Centre de Comandament Avançat (CCA) és**\n\nEl **Centre de Comandament Avançat (CCA)** és el centre des d'on es coordinen les actuacions **in situ**. Ha d'estar en un lloc segur i prop de la zona afectada, en contacte permanent amb el director del Pla a través del **CECAT**. El coordina el màxim responsable del Grup d'Intervenció (o, si no, del Grup d'Ordre).\nEls **grups d'actuació** formen la part operativa: **Grup d'Intervenció** (Bombers: combat el sinistre i salva víctimes), **Grup d'Ordre** (Mossos, Policies Locals i, dins les possibilitats, **Agents Rurals**: seguretat ciutadana i evacuació), **Grup Logístic** i **Grup Sanitari** (SEM: assistència in situ).",
+        "**El Grup expert en funció del risc**\n\nEl **Grup expert** en funció del risc fa el control i assessorament tècnic; en episodis meteorològics el forma el **Servei Meteorològic de Catalunya**. El Grup Sanitari actua a l'**Àrea Sanitària (AS)**, zona segura prop del lloc de l'emergència."
+      ],
+      "keyPoints": [
+        "Centre de Comandament Avançat (CCA): coordina les actuacions in situ prop del sinistre.",
+        "Grups d'actuació: intervenció (bombers), ordre (Mossos), logístic, sanitari (SEM) i expert segons el risc.",
+        "El Grup d'Ordre inclou Mossos, Policies Locals i, dins les possibilitats, els Agents Rurals.",
+        "El CCA ha d'estar en coordinació permanent amb el director del Pla a través del CECAT."
+      ],
+      "examTraps": [
+        "No confondre el CCA (coordinació in situ) amb el CECAT (coordinació operativa central).",
+        "Els Agents Rurals participen sobretot al Grup d'Ordre (i al Logístic en alguns plans)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c011",
+          "heading": "20.1.4.7. Centre de Comandament Avançat (CCA)"
+        },
+        {
+          "chunkId": "e20-c012",
+          "heading": "20.1.4.8. Grups d’actuació"
+        },
+        {
+          "chunkId": "e20-c013",
+          "heading": "20.1.4.8. Grups d’actuació"
+        },
+        {
+          "chunkId": "e20-c014",
+          "heading": "20.1.4.8. Grups d’actuació"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l04-q1",
+        "e20-l04-q2",
+        "e20-l04-q4",
+        "e20-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e20-l05",
+      "unitId": "e20",
+      "order": 4,
+      "title": "Medidas de protección y fin de la emergencia",
+      "minutes": 3,
+      "cards": [
+        "**Les persones s'han de protegir sempre de**\n\nLes **persones s'han de protegir sempre de forma prioritària**. Tan aviat com sigui possible, s'ordenaran també **mesures de protecció dels béns**, amb l'objectiu de rescatar o conservar els de major valor o importància (béns culturals d'interès nacional) i els que, si es malmeten, augmenten el risc.\nLes **mesures de protecció del medi ambient** tenen en compte l'àmbit dels **sòls** (terrestres i fons marins), dels **recursos hídrics** (aigües superficials, subterrànies i marines) i l'**atmosfèric**. La Direcció del Pla pot demanar l'actuació i assessorament d'òrgans especialitzats.\nEl **Comitè d'Emergències** fa el seguiment del succés. El/la **director/a del PROCICAT** decideix les mesures i la **fi de l'emergència**, amb les recomanacions del Consell Assessor, un cop controlat l'origen i minimitzades les conseqüències. Des del CECAT es transmet la fi de l'emergència."
+      ],
+      "keyPoints": [
+        "Les persones es protegeixen sempre de forma prioritària; després es protegeixen els béns.",
+        "Béns a protegir: béns culturals d'interès nacional i béns que augmenten el risc si es malmeten.",
+        "Mesures de protecció del medi ambient: sòls, recursos hídrics i atmosfèric.",
+        "El director del Pla decideix la fi de l'emergència, amb el Consell Assessor."
+      ],
+      "examTraps": [
+        "No oblidar que la protecció de les persones és sempre prioritària sobre la dels béns.",
+        "La fi de l'emergència la decideix el director del Pla, no el CECAT."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c017",
+          "heading": "20.1.7. Mesures de protecció als béns"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l05-q1",
+        "e20-l05-q2",
+        "e20-l05-q4",
+        "e20-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e20-l06",
+      "unitId": "e20",
+      "order": 5,
+      "title": "Planes especiales de emergencias",
+      "minutes": 4,
+      "cards": [
+        "**Els plans especials fan front a riscos**\n\nEls **plans especials** fan front a riscos concrets que requereixen metodologia tecnicocientífica. A Catalunya inclouen, entre d'altres: **INUNCAT** (inundacions), **ALLAUCAT** (allaus), **VENTCAT** (vent) i el pla de **contaminació marina**. Són declarats d'interès de Catalunya.\nConceptes: **perill** (probabilitat d'ocurrència d'un fenomen), **vulnerabilitat** (grau de dany estimat d'un element exposat) i **risc** (pèrdues esperades). El **risc és el producte del perill i de la vulnerabilitat**.\nEl **Cos d'Agents Rurals** participa en els grups d'Intervenció i d'Ordre (i al Logístic a l'INUNCAT, i al comitè tècnic de l'ALLAUCAT). L'**ALLAUCAT** cobreix d'**octubre a abril** les comarques pirinenques i prepirinenques; queden fora les allaus inherents a l'alta muntanya hivernal."
+      ],
+      "keyPoints": [
+        "Plans especials: riscos concrets (inundacions INUNCAT, allaus ALLAUCAT, vent VENTCAT, contaminació marina).",
+        "Risc = perill x vulnerabilitat.",
+        "Els Agents Rurals participen en els grups d'Ordre i d'Intervenció (i Logístic a INUNCAT).",
+        "L'ALLAUCAT cobreix octubre-abril als Pirineus; queda fora l'alta muntanya hivernal."
+      ],
+      "examTraps": [
+        "No confondre perill (probabilitat) amb vulnerabilitat (dany estimat) ni amb risc (producte).",
+        "L'ALLAUCAT exclou les allaus inherents a les activitats d'alta muntanya hivernal."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c006",
+          "heading": "20.1.2. El Pla de protecció civil de Catalunya (PROCICAT)"
+        },
+        {
+          "chunkId": "e20-c021",
+          "heading": "20.2.3.1. Conceptes"
+        },
+        {
+          "chunkId": "e20-c022",
+          "heading": "20.2.5.1. Conceptes i abast territorial i temporal"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l06-q1",
+        "e20-l06-q2",
+        "e20-l06-q4",
+        "e20-l06-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e20-l07",
+      "unitId": "e20",
+      "order": 6,
+      "title": "El Centre de Coordinació Operativa (CECAT)",
+      "minutes": 3,
+      "cards": [
+        "**El CECAT és, segons la Llei 4/1997**\n\nEl **CECAT** és, segons la Llei 4/1997, el **centre superior de coordinació i informació** de l'estructura de protecció civil de Catalunya. Vetlla per la bona gestió de les emergències coordinant cossos operatius, organismes i institucions. Va ser creat pel **Decret 246/1992, de 26 d'octubre**.\nLes seves actuacions principals: **coordinació permanent** amb els centres d'emergència, **valoració tècnica i estratègica** de l'evolució de les emergències, **gestió de l'activació i desactivació** dels plans i **gestió central dels recursos operatius** (mobilitzar mitjans públics o privats).\nEl CECAT també **gestiona i difon la informació i els avisos** a la població mitjançant la xarxa d'alarmes i comunicacions (sirenes, SMS, correu, fax, emissores de la xarxa RESCAT), i assegura la difusió de les mesures d'autoprotecció."
+      ],
+      "keyPoints": [
+        "El CECAT és el centre superior de coordinació i informació de la protecció civil de Catalunya.",
+        "Va ser creat pel Decret 246/1992, de 26 d'octubre.",
+        "Funcions: coordinació permanent, valoració tècnica, activació/desactivació de plans i gestió de recursos.",
+        "Gestiona la xarxa d'avisos i alarmes (sirenes, SMS, RESCAT)."
+      ],
+      "examTraps": [
+        "No confondre el CECAT (coordinació central) amb el CCA (coordinació in situ).",
+        "El CECAT es va crear pel Decret 246/1992."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c024",
+          "heading": "20.3.1. Introducció"
+        },
+        {
+          "chunkId": "e20-c025",
+          "heading": "20.3.3.4. Gestió central dels recursos operatius i la mobilització dels mitjans públics o privats necessaris"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l07-q1",
+        "e20-l07-q2",
+        "e20-l07-q4",
+        "e20-l07-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e20-l08",
+      "unitId": "e20",
+      "order": 7,
+      "title": "El Centre d'Atenció i Gestió de Trucades d'Urgència 112 (CAT112)",
+      "minutes": 3,
+      "cards": [
+        "**El telèfon 112 és un servei públic**\n\nEl **telèfon 112** és un servei públic **gratuït, universal i permanent** que coordina la intervenció de diversos departaments de la Generalitat i d'institucions diverses. La seva missió és donar una resposta **ràpida, senzilla, eficaç i coordinada** a les peticions urgents d'assistència.\nCobreix, en matèria d'urgència: **atenció sanitària**, **emergències ambientals**, **extinció d'incendis i salvament** i **seguretat ciutadana**. El servei **no presta la assistència material** ni decideix els recursos: això correspon als centres directius, administracions i entitats competents.\nLes administracions públiques que actuen a Catalunya tenen l'**obligació de respondre** als requeriments del CAT112 i d'**informar en temps real** de l'arribada al lloc de l'incident i de l'acabament de la seva intervenció."
+      ],
+      "keyPoints": [
+        "El 112 és un servei públic gratuït, universal i permanent.",
+        "Missió: resposta ràpida i coordinada a peticions urgents (sanitària, ambientals, incendis, seguretat).",
+        "No presta la assistència material; la prestació correspon als centres i administracions competents.",
+        "Les administracions han de respondre i informar en temps real al CAT112."
+      ],
+      "examTraps": [
+        "No confondre el CAT112 (atén i coordina trucades) amb els cossos que presten l'assistència material.",
+        "El 112 és gratuït, universal i permanent."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e20-c026",
+          "heading": "20.4. El Centre d’Atenció i Gestió de Trucades d’Urgència 112 Catalunya (CAT112)"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e20-l08-q1",
+        "e20-l08-q2",
+        "e20-l08-q4",
+        "e20-l08-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e20-l01-q1",
+      "lessonId": "e20-l01",
+      "stem": "Què és la protecció civil?",
+      "options": [
+        "A) Un servei públic per protegir persones, béns i medi ambient davant risc greu col·lectiu",
+        "B) Un cos policial",
+        "C) Un servei sanitari",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La protecció civil és un servei públic que comprèn les accions destinades a protegir les persones, els béns i el medi ambient davant situacions de greu risc col·lectiu, catàstrofes i calamitats públiques.",
+      "sourceChunkId": "e20-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l01-q2",
+      "lessonId": "e20-l01",
+      "stem": "Quins tipus de plans de protecció civil hi ha?",
+      "options": [
+        "A) Territorials, especials i d'autoprotecció",
+        "B) Només territorials",
+        "C) Només especials",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Els plans de protecció civil poden ser territorials, especials i d'autoprotecció.",
+      "sourceChunkId": "e20-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l01-q4",
+      "lessonId": "e20-l01",
+      "stem": "Quina llei regula la protecció civil a Catalunya?",
+      "options": [
+        "A) La Llei 4/1997",
+        "B) La Llei 17/2003",
+        "C) La Llei 39/2015",
+        "D) La Llei 20/2009"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 4/1997, de 20 de maig, de protecció civil de Catalunya, estableix drets i deures dels ciutadans.",
+      "sourceChunkId": "e20-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l01-q3",
+      "lessonId": "e20-l01",
+      "stem": "Què atén la protecció civil?",
+      "options": [
+        "A) Emergències extraordinàries",
+        "B) Emergències ordinàries",
+        "C) Només incendis domèstics",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La protecció civil atén les emergències extraordinàries, en contraposició amb les emergències ordinàries que no tenen afectació col·lectiva.",
+      "sourceChunkId": "e20-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l02-q1",
+      "lessonId": "e20-l02",
+      "stem": "Què és el PROCICAT?",
+      "options": [
+        "A) El Pla territorial de protecció civil de Catalunya",
+        "B) Un pla especial d'incendis",
+        "C) Un centre de trucades",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El PROCICAT és el Pla territorial de protecció civil de Catalunya, aprovat el 16 de maig de 1995.",
+      "sourceChunkId": "e20-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l02-q2",
+      "lessonId": "e20-l02",
+      "stem": "Què comporta la prealerta?",
+      "options": [
+        "A) No activa el Pla (seguiment de la situació)",
+        "B) L'activació total",
+        "C) El desplegament de tots els grups",
+        "D) La fi de l'emergència"
+      ],
+      "correct": 0,
+      "explanation": "La prealerta es dóna en situacions d'anormalitat o risc potencial que no tenen prou gravetat per activar el Pla; implica un seguiment intern de la situació.",
+      "sourceChunkId": "e20-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l02-q4",
+      "lessonId": "e20-l02",
+      "stem": "Qui és el director del Pla en plans de la Generalitat?",
+      "options": [
+        "A) El conseller d'Interior",
+        "B) L'alcalde",
+        "C) El cap de bombers",
+        "D) El jutge"
+      ],
+      "correct": 0,
+      "explanation": "En els plans de la Generalitat, el director del Pla és el conseller del Departament d'Interior (o persona en qui delegui); en plans municipals és l'alcalde.",
+      "sourceChunkId": "e20-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l02-q3",
+      "lessonId": "e20-l02",
+      "stem": "Què comporta l'activació en emergència?",
+      "options": [
+        "A) El desplegament total de l'estructura",
+        "B) Només informació",
+        "C) Res",
+        "D) Només la prealerta"
+      ],
+      "correct": 0,
+      "explanation": "L'activació en emergència comporta el desplegament total o pràcticament total de l'estructura prevista (activació de tots els grups actuants).",
+      "sourceChunkId": "e20-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l03-q1",
+      "lessonId": "e20-l03",
+      "stem": "Quin és l'abast territorial del PROCICAT?",
+      "options": [
+        "A) Catalunya",
+        "B) Només Barcelona",
+        "C) Tot l'Estat",
+        "D) La Unió Europea"
+      ],
+      "correct": 0,
+      "explanation": "L'abast territorial del PROCICAT és Catalunya; s'aplica a emergències no especials, llevat del risc bèl·lic i les centrals nuclears.",
+      "sourceChunkId": "e20-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l03-q2",
+      "lessonId": "e20-l03",
+      "stem": "Qui integra el Comitè d'Emergències?",
+      "options": [
+        "A) El director del Pla, el Consell Assessor i el Gabinet d'Informació",
+        "B) Només els bombers",
+        "C) Només l'alcalde",
+        "D) Els ciutadans"
+      ],
+      "correct": 0,
+      "explanation": "El Comitè d'Emergències és integrat pel director o directora del Pla, el Consell Assessor i el Gabinet d'Informació.",
+      "sourceChunkId": "e20-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l03-q4",
+      "lessonId": "e20-l03",
+      "stem": "Qui pot emetre informació oficial durant l'emergència?",
+      "options": [
+        "A) El Gabinet d'Informació",
+        "B) Qualsevol mitjà",
+        "C) Els bombers",
+        "D) L'alcalde"
+      ],
+      "correct": 0,
+      "explanation": "El Gabinet d'Informació, dirigit pel cap del Gabinet de Premsa del Departament d'Interior, és l'únic autoritzat per emetre informació oficial.",
+      "sourceChunkId": "e20-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l03-q3",
+      "lessonId": "e20-l03",
+      "stem": "Quin risc queda exclòs del PROCICAT?",
+      "options": [
+        "A) El risc bèl·lic i les centrals nuclears de potència",
+        "B) Les glaçades",
+        "C) Les onades de calor",
+        "D) Les sequeres"
+      ],
+      "correct": 0,
+      "explanation": "El PROCICAT s'aplica a riscos no especials llevat del risc bèl·lic i de les centrals nuclears de potència.",
+      "sourceChunkId": "e20-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l04-q1",
+      "lessonId": "e20-l04",
+      "stem": "Què és el CCA?",
+      "options": [
+        "A) El centre des d'on es coordinen les actuacions in situ",
+        "B) El centre de trucades 112",
+        "C) Un grup sanitari",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El Centre de Comandament Avançat (CCA) és el centre des d'on es coordinen les diferents actuacions in situ per combatre el sinistre.",
+      "sourceChunkId": "e20-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l04-q2",
+      "lessonId": "e20-l04",
+      "stem": "Quin grup inclou els Agents Rurals?",
+      "options": [
+        "A) El Grup d'Ordre",
+        "B) El Grup Sanitari",
+        "C) El Grup Logístic només",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "El Grup d'Ordre és format pels Mossos d'Esquadra, la Policia Local i, dins de les seves possibilitats, els Agents Rurals.",
+      "sourceChunkId": "e20-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l04-q4",
+      "lessonId": "e20-l04",
+      "stem": "Qui forma el Grup d'Intervenció?",
+      "options": [
+        "A) El Cos de Bombers de la Generalitat",
+        "B) El SEM",
+        "C) Els Mossos",
+        "D) El Gabinet de Premsa"
+      ],
+      "correct": 0,
+      "explanation": "El Grup d'Intervenció és format pel Cos de Bombers de la Generalitat i, si escau, bombers municipals o d'empresa; combat el sinistre i fa el salvament.",
+      "sourceChunkId": "e20-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l04-q3",
+      "lessonId": "e20-l04",
+      "stem": "Qui assumeix l'objectiu d'assistència sanitària in situ?",
+      "options": [
+        "A) El Grup Sanitari (SEM)",
+        "B) El Grup d'Ordre",
+        "C) El Grup Logístic",
+        "D) El CCA"
+      ],
+      "correct": 0,
+      "explanation": "El Grup Sanitari, format pel SEM i la xarxa hospitalària, fa l'assistència in situ, estabilitza i distribueix les persones afectades a l'Àrea Sanitària.",
+      "sourceChunkId": "e20-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l05-q1",
+      "lessonId": "e20-l05",
+      "stem": "Què es protegeix sempre de forma prioritària?",
+      "options": [
+        "A) Les persones",
+        "B) Els béns",
+        "C) El medi ambient",
+        "D) Els vehicles"
+      ],
+      "correct": 0,
+      "explanation": "Les persones s'han de protegir sempre de forma prioritària; tan aviat com sigui possible s'ordenen també les mesures de protecció dels béns.",
+      "sourceChunkId": "e20-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l05-q2",
+      "lessonId": "e20-l05",
+      "stem": "Quins béns es prioritzen en la protecció?",
+      "options": [
+        "A) Els béns culturals d'interès nacional i els que augmenten el risc",
+        "B) Només els vehicles",
+        "C) Només els diners",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "L'objectiu és el rescat o conservació dels béns de major valor (béns culturals d'interès nacional) i dels que, pel seu dany, augmenten el risc.",
+      "sourceChunkId": "e20-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l05-q4",
+      "lessonId": "e20-l05",
+      "stem": "Qui decideix la fi de l'emergència?",
+      "options": [
+        "A) El director del Pla, amb el Consell Assessor",
+        "B) El CECAT sol",
+        "C) Els bombers",
+        "D) L'alcalde"
+      ],
+      "correct": 0,
+      "explanation": "El director del PROCICAT decideix la fi de l'emergència basant-se en les recomanacions del Consell Assessor.",
+      "sourceChunkId": "e20-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l05-q3",
+      "lessonId": "e20-l05",
+      "stem": "Quins àmbits consideren les mesures de protecció del medi ambient?",
+      "options": [
+        "A) Sòls, recursos hídrics i atmosfèric",
+        "B) Només l'aire",
+        "C) Només l'aigua",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Es consideren l'àmbit dels sòls (terrestres i fons marins), dels recursos hídrics (superficials, subterrànies i marines) i l'atmosfèric.",
+      "sourceChunkId": "e20-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l06-q1",
+      "lessonId": "e20-l06",
+      "stem": "Què és un pla especial?",
+      "options": [
+        "A) El que fa front a riscos concrets amb metodologia tecnicocientífica",
+        "B) Un pla general territorial",
+        "C) Un pla d'autoprotecció",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Els plans especials estableixen les emergències generades per riscos concrets la naturalesa dels quals requereix mètodes tècnics i científics adequats.",
+      "sourceChunkId": "e20-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l06-q2",
+      "lessonId": "e20-l06",
+      "stem": "Què és el risc?",
+      "options": [
+        "A) El producte del perill i la vulnerabilitat",
+        "B) Només el perill",
+        "C) Només la vulnerabilitat",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El risc són les pèrdues esperades degudes a l'exposició a un perill; és el producte del perill i de la vulnerabilitat.",
+      "sourceChunkId": "e20-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l06-q4",
+      "lessonId": "e20-l06",
+      "stem": "Quin període cobreix l'ALLAUCAT?",
+      "options": [
+        "A) D'octubre a abril",
+        "B) Tot l'any",
+        "C) De juny a setembre",
+        "D) Només l'hivern de desembre a febrer"
+      ],
+      "correct": 0,
+      "explanation": "L'abast temporal de l'ALLAUCAT és d'octubre a abril, inclosos, a les comarques pirinenques i prepirinenques.",
+      "sourceChunkId": "e20-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l06-q3",
+      "lessonId": "e20-l06",
+      "stem": "En quins grups participa el Cos d'Agents Rurals?",
+      "options": [
+        "A) En els d'Intervenció i d'Ordre (i Logístic a INUNCAT)",
+        "B) Només al Sanitari",
+        "C) En cap",
+        "D) Només al Gabinet d'Informació"
+      ],
+      "correct": 0,
+      "explanation": "El Cos d'Agents Rurals participa en els grups d'Intervenció i d'Ordre (i al Logístic a l'INUNCAT i al comitè tècnic de l'ALLAUCAT).",
+      "sourceChunkId": "e20-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l07-q1",
+      "lessonId": "e20-l07",
+      "stem": "Què és el CECAT?",
+      "options": [
+        "A) El centre superior de coordinació i informació de la protecció civil de Catalunya",
+        "B) Un pla especial",
+        "C) Un grup d'actuació",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Segons la Llei 4/1997, el CECAT és el centre superior de coordinació i informació de l'estructura de protecció civil de Catalunya.",
+      "sourceChunkId": "e20-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l07-q2",
+      "lessonId": "e20-l07",
+      "stem": "Quin decret va crear el CECAT?",
+      "options": [
+        "A) El Decret 246/1992",
+        "B) El Decret 266/2007",
+        "C) El Decret 89/2010",
+        "D) La Llei 17/2003"
+      ],
+      "correct": 0,
+      "explanation": "El CECAT es va crear mitjançant el Decret 246/1992, de 26 d'octubre.",
+      "sourceChunkId": "e20-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l07-q4",
+      "lessonId": "e20-l07",
+      "stem": "Quina és una funció principal del CECAT?",
+      "options": [
+        "A) La gestió de l'activació i desactivació dels plans d'emergència",
+        "B) Extingir incendis",
+        "C) Fer assistència sanitària",
+        "D) Cobrar taxes"
+      ],
+      "correct": 0,
+      "explanation": "Entre les funcions del CECAT hi ha la gestió de l'activació i desactivació dels plans d'emergència, la coordinació permanent i la gestió central dels recursos.",
+      "sourceChunkId": "e20-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l07-q3",
+      "lessonId": "e20-l07",
+      "stem": "Què gestiona el CECAT per avisar la població?",
+      "options": [
+        "A) La xarxa d'alarmes i comunicacions (sirenes, SMS, RESCAT)",
+        "B) Només el 112",
+        "C) Res",
+        "D) Només la premsa"
+      ],
+      "correct": 0,
+      "explanation": "El CECAT gestiona els sistemes d'avisos de la xarxa d'alarmes i comunicacions (sirenes, SMS, correu, fax, emissores RESCAT) per minimitzar els riscos a la ciutadania.",
+      "sourceChunkId": "e20-c024",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l08-q1",
+      "lessonId": "e20-l08",
+      "stem": "Com és el servei 112?",
+      "options": [
+        "A) Gratuït, universal i permanent",
+        "B) De pagament i limitat",
+        "C) Només per a emergències mèdiques",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El telèfon 112 és un servei públic gratuït, universal i permanent.",
+      "sourceChunkId": "e20-c026",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l08-q2",
+      "lessonId": "e20-l08",
+      "stem": "Quina és la missió del 112?",
+      "options": [
+        "A) Donar resposta ràpida i coordinada a peticions urgents d'assistència",
+        "B) Prestar l'assistència material",
+        "C) Cobrar taxes",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Té per missió contribuir a donar una resposta ràpida, senzilla, eficaç i coordinada a les peticions urgents d'assistència.",
+      "sourceChunkId": "e20-c026",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l08-q4",
+      "lessonId": "e20-l08",
+      "stem": "Qui presta l'assistència material requerida?",
+      "options": [
+        "A) Els centres directius, administracions i entitats competents",
+        "B) El 112",
+        "C) El Gabinet d'Informació",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El servei 112 no comprèn la prestació material de l'assistència; aquesta correspon als centres directius, administracions i entitats competents.",
+      "sourceChunkId": "e20-c026",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e20-l08-q3",
+      "lessonId": "e20-l08",
+      "stem": "Què cobreix l'àmbit del 112?",
+      "options": [
+        "A) Sanitària, emergències ambientals, incendis i salvament, seguretat ciutadana",
+        "B) Només incendis",
+        "C) Només seguretat",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Les matèries del 112 inclouen atenció sanitària, emergències ambientals, extinció d'incendis i salvament, i seguretat ciutadana.",
+      "sourceChunkId": "e20-c026",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
