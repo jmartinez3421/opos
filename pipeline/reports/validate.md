@@ -1,6 +1,6 @@
 # P6 · Validació de contingut
 
-Fitxers: e1.json, e10.json, e11.json, e12.json, e13.json, e14.json, e15.json, e16.json, e17.json, e18.json, e2.json, e3.json, e4.json, e5.json, e6.json, e7.json, e8.json, e9.json, g1.json, g2.json, g3.json, g4.json
+Fitxers: e1.json, e10.json, e11.json, e12.json, e13.json, e14.json, e15.json, e16.json, e17.json, e18.json, e19.json, e2.json, e3.json, e4.json, e5.json, e6.json, e7.json, e8.json, e9.json, g1.json, g2.json, g3.json, g4.json
 
 ## Resum per unitat
 - e1: 6 lliçons, 24 preguntes, epígrafs coberts [0,1,2]
@@ -13,6 +13,7 @@ Fitxers: e1.json, e10.json, e11.json, e12.json, e13.json, e14.json, e15.json, e1
 - e16: 6 lliçons, 24 preguntes, epígrafs coberts [0,1,2,3]
 - e17: 5 lliçons, 20 preguntes, epígrafs coberts [0,1,2,3]
 - e18: 6 lliçons, 24 preguntes, epígrafs coberts [0,1,2,3,4]
+- e19: 7 lliçons, 28 preguntes, epígrafs coberts [0]
 - e2: 6 lliçons, 24 preguntes, epígrafs coberts [0,1,2,3,4,5]
 - e3: 9 lliçons, 36 preguntes, epígrafs coberts [0,1,2,3,4]
 - e4: 10 lliçons, 40 preguntes, epígrafs coberts []
@@ -29,7 +30,7 @@ Fitxers: e1.json, e10.json, e11.json, e12.json, e13.json, e14.json, e15.json, e1
 ## Errors (0)
 Cap.
 
-## Avisos (564)
+## Avisos (592)
 - e1.json: e1-l01-q1 encara draft
 - e1.json: e1-l01-q2 encara draft
 - e1.json: e1-l01-q4 encara draft
@@ -250,6 +251,34 @@ Cap.
 - e18.json: e18-l06-q2 encara draft
 - e18.json: e18-l06-q4 encara draft
 - e18.json: e18-l06-q3 encara draft
+- e19.json: e19-l01-q1 encara draft
+- e19.json: e19-l01-q2 encara draft
+- e19.json: e19-l01-q4 encara draft
+- e19.json: e19-l01-q3 encara draft
+- e19.json: e19-l02-q1 encara draft
+- e19.json: e19-l02-q2 encara draft
+- e19.json: e19-l02-q4 encara draft
+- e19.json: e19-l02-q3 encara draft
+- e19.json: e19-l03-q1 encara draft
+- e19.json: e19-l03-q2 encara draft
+- e19.json: e19-l03-q4 encara draft
+- e19.json: e19-l03-q3 encara draft
+- e19.json: e19-l04-q1 encara draft
+- e19.json: e19-l04-q2 encara draft
+- e19.json: e19-l04-q4 encara draft
+- e19.json: e19-l04-q3 encara draft
+- e19.json: e19-l05-q1 encara draft
+- e19.json: e19-l05-q2 encara draft
+- e19.json: e19-l05-q4 encara draft
+- e19.json: e19-l05-q3 encara draft
+- e19.json: e19-l06-q1 encara draft
+- e19.json: e19-l06-q2 encara draft
+- e19.json: e19-l06-q4 encara draft
+- e19.json: e19-l06-q3 encara draft
+- e19.json: e19-l07-q1 encara draft
+- e19.json: e19-l07-q2 encara draft
+- e19.json: e19-l07-q4 encara draft
+- e19.json: e19-l07-q3 encara draft
 - e2.json: e2-l01-q1 encara draft
 - e2.json: e2-l01-q2 encara draft
 - e2.json: e2-l01-q4 encara draft

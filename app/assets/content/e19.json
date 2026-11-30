@@ -1,0 +1,769 @@
+{
+  "unit": {
+    "id": "e19",
+    "block": "especific",
+    "title": "Actividades extractivas: introducción y marco legal",
+    "officialTopics": [],
+    "lessonIds": [
+      "e19-l01",
+      "e19-l02",
+      "e19-l03",
+      "e19-l04",
+      "e19-l05",
+      "e19-l06",
+      "e19-l07"
+    ],
+    "reviewQuestionIds": [
+      "e19-l01-q1",
+      "e19-l02-q1",
+      "e19-l03-q1",
+      "e19-l04-q1",
+      "e19-l05-q1",
+      "e19-l06-q1",
+      "e19-l07-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e19-l01",
+      "unitId": "e19",
+      "order": 0,
+      "title": "Actividades extractivas: introducción y marco legal",
+      "minutes": 4,
+      "cards": [
+        "**A Catalunya s'exploten recursos minerals (calcàries, graves**\n\nA Catalunya s'exploten recursos minerals (calcàries, graves, sorres, argiles, granit-sauló, guix...). Tots els **jaciments minerals i recursos geològics són béns de domini públic**, independentment de la propietat del terreny: cal **autorització administrativa** i pagar taxes.\nL'**article 149.25 CE** atribueix a l'Estat la competència exclusiva sobre les **bases del règim miner i energètic**. L'**article 133.4 EAC** atribueix a la Generalitat la **competència compartida** sobre el règim miner (regulació, intervenció i control de les mines i activitats extractives a Catalunya).\nMarc legal bàsic: **Llei estatal 22/1973, de mines**, i el **RD 2857/1978** (Reglament general). Les activitats extractives se sotmeten a **avaluació d'impacte ambiental**, que conclou amb la **declaració d'impacte ambiental (DIA)**, incorporada a l'autorització minera."
+      ],
+      "keyPoints": [
+        "Tots els jaciments minerals són béns de domini públic, cal autorització i taxes.",
+        "Estat: bases del règim miner i energètic (art. 149.25 CE); Generalitat: competència compartida (art. 133.4 EAC).",
+        "Llei estatal 22/1973 de mines i RD 2857/1978 (Reglament).",
+        "Les activitats extractives se sotmeten a avaluació d'impacte ambiental (DIA)."
+      ],
+      "examTraps": [
+        "No confondre competència estatal (bases) amb la compartida de la Generalitat (regulació i control).",
+        "Els jaciments són de domini públic independentment de qui sigui el propietari del terreny."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e19-c001",
+          "heading": "19.1. Introducció"
+        },
+        {
+          "chunkId": "e19-c002",
+          "heading": "19.2. Competències i marc legal"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e19-l01-q1",
+        "e19-l01-q2",
+        "e19-l01-q4",
+        "e19-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e19-l02",
+      "unitId": "e19",
+      "order": 1,
+      "title": "Ámbito de aplicación y clasificación de recursos",
+      "minutes": 4,
+      "cards": [
+        "**La Llei estatal de mines i el**\n\nLa Llei estatal de mines i el seu Reglament afecten totes les activitats d'**exploració, investigació, aprofitament i benefici** de tots els jaciments minerals i recursos geològics, sigui quin sigui el seu origen i estat físic.\nLa investigació i aprofitament dels **hidrocarburs** líquids i gasosos i dels **minerals radioactius** es regulen per les seves pròpies normatives. Queda fora de la Llei de mines l'**extracció ocasional** de poca importància que fa el propietari del terreny per al seu ús exclusiu, sense tècnica minera.\nEs considera que cal **tècnica minera**, entre d'altres: els treballs subterranis, els que requereixen **explosius**, els talls o bancs de **més de 3 metres** d'alçada, i els que requereixen qualsevol mena de **maquinària** per a investigació, extracció o tractament."
+      ],
+      "keyPoints": [
+        "L'àmbit inclou exploració, investigació, aprofitament i benefici de jaciments minerals.",
+        "Els hidrocarburs i minerals radioactius tenen normativa pròpia.",
+        "Queden fora l'extracció ocasional del propietari per ús exclusiu sense tècnica minera.",
+        "Es considera tècnica minera: tasques subterrànies, explosius, talls >3 m o maquinària."
+      ],
+      "examTraps": [
+        "No confondre l'extracció ocasional exempta amb les que requereixen tècnica minera.",
+        "Els hidrocarburs i minerals radioactius queden fora de la Llei de mines."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e19-c004",
+          "heading": "19.3. Àmbit d’aplicació"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e19-l02-q1",
+        "e19-l02-q2",
+        "e19-l02-q4",
+        "e19-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e19-l03",
+      "unitId": "e19",
+      "order": 2,
+      "title": "Clasificación de recursos y definiciones",
+      "minutes": 4,
+      "cards": [
+        "**Els jaciments i recursos geològics es classifiquen**\n\nEls jaciments i recursos geològics es classifiquen en quatre seccions: **A), B), C) i D)**. La **secció A)** inclou els jaciments l'únic aprofitament dels quals és obtenir fragments per a ús directe en obres (arrencada, trencada i triatge), com les pedreres d'àrids.\n**Activitat extractiva:** conjunt d'operacions per obtenir recursos del subsol (metalls, hidrocarburs, àrids, roques ornamentals, guix...). **Activitats contigües:** els límits d'explotació tenen contacte en algun punt. **Activitats veïnes:** els límits estan a menys de **500 m** sense arribar a tenir contacte.\n**Restauració:** operacions per recrear les condicions d'un sistema natural alterat per l'activitat humana (referència a l'ecosistema previ). **Recuperació:** estabilitzar el terreny i retornar a una situació funcional des d'una òptica regional, sense referència obligatòria a la situació prèvia (pot permetre canvi d'ús)."
+      ],
+      "keyPoints": [
+        "Els recursos es classifiquen en quatre seccions: A), B), C) i D).",
+        "Secció A): ús directe en obres (arrencada, trencada i triatge).",
+        "Activitat extractiva: operacions per obtenir recursos del subsol.",
+        "Activitats veïnes: límits a menys de 500 m sense contacte; contigües: contacte en algun punt."
+      ],
+      "examTraps": [
+        "No confondre activitats contigües (contacte) amb veïnes (menys de 500 m sense contacte).",
+        "Restauració (referència a l'ecosistema previ) vs recuperació (referència regional, pot canviar d'ús)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e19-c004",
+          "heading": "19.4. Classificació dels recursos minerals i geològics"
+        },
+        {
+          "chunkId": "e19-c005",
+          "heading": "19.5. Definicions"
+        },
+        {
+          "chunkId": "e19-c006",
+          "heading": "19.5. Definicions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e19-l03-q1",
+        "e19-l03-q2",
+        "e19-l03-q4",
+        "e19-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e19-l04",
+      "unitId": "e19",
+      "order": 3,
+      "title": "Autorización de actividades mineras y DIA",
+      "minutes": 4,
+      "cards": [
+        "**L'aprofitament dels recursos minerals requereix autorització administrativa**\n\nL'aprofitament dels recursos minerals requereix **autorització administrativa** de l'autoritat minera. A Catalunya és el **Departament d'Empresa i Treball**. Les activitats extractives se sotmeten a **avaluació ambiental ordinària** (Llei 20/2009 i Llei 21/2013, annex I grup 2).\nEl procediment inclou la presentació d'un **estudi d'impacte ambiental (EIA)** i acaba amb la **declaració d'impacte ambiental (DIA)**, acordada per la **ponència ambiental** (Departament d'Acció Climàtica, Alimentació i Agenda Rural), que s'incorpora a l'**autorització substantiva**.\nEl promotor pot sol·licitar el **document d'abast** de l'estudi d'impacte ambiental; l'òrgan ambiental consulta les administracions afectades i, en un termini de **3 mesos**, emet el document que defineix el contingut mínim de l'EIA."
+      ],
+      "keyPoints": [
+        "L'autoritat minera a Catalunya és el Departament d'Empresa i Treball.",
+        "Les activitats extractives se sotmeten a avaluació ambiental ordinària (Llei 20/2009 i 21/2013).",
+        "La DIA l'acorda la ponència ambiental (Departament d'Acció Climàtica) i s'incorpora a l'autorització substantiva.",
+        "El document d'abast el té la ponència ambiental en 3 mesos."
+      ],
+      "examTraps": [
+        "No confondre autoritat minera (Empresa i Treball) amb òrgan ambiental (Acció Climàtica).",
+        "Les extraccions d'àrids al DPH no es regeixen per la Llei de mines."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e19-c007",
+          "heading": "19.6. Autorització de les activitats mineres"
+        },
+        {
+          "chunkId": "e19-c008",
+          "heading": "19.6. Autorització de les activitats mineres"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e19-l04-q1",
+        "e19-l04-q2",
+        "e19-l04-q4",
+        "e19-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e19-l05",
+      "unitId": "e19",
+      "order": 4,
+      "title": "Extracción de áridos en las lleras fluviales",
+      "minutes": 4,
+      "cards": [
+        "**La Llei d'aigües estableix dos àmbits de**\n\nLa Llei d'aigües estableix dos àmbits de protecció de les lleres: la **zona de policia** (100 m d'amplada horitzontal des de la llera) i la **zona de domini públic hidràulic (DPH)** (la llera del riu).\nEn **zona de policia** cal, a més de l'**autorització minera** (Empresa i Treball), una **autorització de l'autoritat hidràulica** competent (ACA a conques internes, CHE a la conca de l'Ebre). El control continua sent de la inspecció minera i ambiental.\nEn el **DPH** l'extracció d'àrids es regula per la legislació d'aigües i **queda exclosa de la Llei de mines**: autoritza l'**autoritat hidràulica** (ACA o CHE). Cal **fiança o aval** (excepte extraccions < **500 m³**); les que exploten més de **20.000 m³** se sotmeten a avaluació ambiental ordinària."
+      ],
+      "keyPoints": [
+        "Zona de policia d'aigües: 100 m horitzontals des de la llera.",
+        "En zona de policia cal autorització minera + autorització de l'autoritat hidràulica (ACA/CHE).",
+        "En DPH (llera) l'extracció d'àrids queda exclosa de la Llei de mines; autoritza l'autoritat hidràulica.",
+        "Cal fiança o aval (excepte extraccions <500 m³); >20.000 m³ sotmeses a AIA ordinària."
+      ],
+      "examTraps": [
+        "No confondre zona de policia (100 m) amb DPH (llera del riu).",
+        "En DPH l'autoritat minera no té competència; autoritza l'ACA o la CHE."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e19-c009",
+          "heading": "19.7. Extracció d’àrids a les lleres fluvials"
+        },
+        {
+          "chunkId": "e19-c010",
+          "heading": "19.7.2. Activitats extractives en el domini públic hidràulic"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e19-l05-q1",
+        "e19-l05-q2",
+        "e19-l05-q4",
+        "e19-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e19-l06",
+      "unitId": "e19",
+      "order": 5,
+      "title": "Programa de restauración, garantía y fianza",
+      "minutes": 4,
+      "cards": [
+        "**La Llei 12/1981 estableix que les sol·licituds**\n\nLa **Llei 12/1981** estableix que les sol·licituds d'aprofitament, permisos i concessions que comportin activitats extractives han d'incloure un **programa de restauració** dins el projecte d'explotació. Aquest forma part de la documentació de la sol·licitud.\nEl programa de restauració inclou: anàlisi de l'indret i entorn, descripció de l'activitat, estudi d'efectes sobre el paisatge, mesures preventives i de restauració, estudi econòmic i programa d'execució, més el pla de gestió de residus miners.\nEl **període de garantia** (per valorar l'eficàcia de la restauració) és d'entre **3 i 5 anys**. La **fiança** es constitueix abans de començar i es retorna en acabar el termini de garantia. Un cop acceptada la restauració, es pot sol·licitar la devolució del **75%** de determinats conceptes."
+      ],
+      "keyPoints": [
+        "El programa de restauració (Llei 12/1981) forma part del projecte d'explotació.",
+        "Inclou estudi de l'indret, descripció de l'activitat, mesures i estudi econòmic.",
+        "Període de garantia entre 3 i 5 anys; la fiança es retorna en acabar.",
+        "Es pot sol·licitar la devolució del 75% de la fiança un cop acceptada la restauració."
+      ],
+      "examTraps": [
+        "No confondre el termini de garantia (3–5 anys) amb altres terminis.",
+        "La fiança es constitueix abans de començar l'explotació."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e19-c011",
+          "heading": "19.8. Programa de restauració"
+        },
+        {
+          "chunkId": "e19-c012",
+          "heading": "El programa de restauració ha d’incloure:"
+        },
+        {
+          "chunkId": "e19-c015",
+          "heading": "19.13. Període de garantia"
+        },
+        {
+          "chunkId": "e19-c016",
+          "heading": "19.13. Període de garantia"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e19-l06-q1",
+        "e19-l06-q2",
+        "e19-l06-q4",
+        "e19-l06-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e19-l07",
+      "unitId": "e19",
+      "order": 6,
+      "title": "Infracciones y sanciones",
+      "minutes": 4,
+      "cards": [
+        "**L'article 10 de la Llei 12/1981 tipifica**\n\nL'**article 10 de la Llei 12/1981** tipifica les infraccions. Són **molt greus**: cometre **tres infraccions greus** en 3 anys amb resolució ferma, o cometre una infracció greu que **afecti un espai protegit**.\nSón **greus**, entre d'altres: realitzar activitats extractives **sense programa de restauració aprovat** o incomplint-lo, **sense dipositar la fiança**, executar treballs fora de l'àrea autoritzada **amb modificació del relleu**, o incomplir les condicions de la DIA.\nÉs **lleu** executar treballs fora de l'àrea autoritzada **sense modificació del relleu original** (abassegaments, aparcaments, plantes mòbils...). Les multes són de fins a **1.000.000 €** (molt greus), **300.000 €** (greus) i **30.000 €** (lleus)."
+      ],
+      "keyPoints": [
+        "Infraccions molt greus: 3 greus en 3 anys, o una greu que afecti un espai protegit.",
+        "Infraccions greus: activitat sense programa de restauració aprovat o sense fiança.",
+        "Infraccions lleus: treballs fora d'àrea autoritzada sense modificació del relleu.",
+        "Multes: molt greus fins a 1.000.000 €; greus fins a 300.000 €; lleus fins a 30.000 €."
+      ],
+      "examTraps": [
+        "No confondre greu (amb modificació del relleu) amb lleu (sense modificació del relleu).",
+        "Les multes són 1.000.000 / 300.000 / 30.000 €."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e19-c017",
+          "heading": "19.15. Infraccions i sancions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e19-l07-q1",
+        "e19-l07-q2",
+        "e19-l07-q4",
+        "e19-l07-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e19-l01-q1",
+      "lessonId": "e19-l01",
+      "stem": "Qui és el propietari dels jaciments minerals?",
+      "options": [
+        "A) La Generalitat, com a domini públic",
+        "B) El propietari del terreny",
+        "C) L'Estat",
+        "D) Qui els explota"
+      ],
+      "correct": 0,
+      "explanation": "Tots els jaciments minerals i recursos geològics són béns de domini públic, independentment de la propietat dels terrenys.",
+      "sourceChunkId": "e19-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l01-q2",
+      "lessonId": "e19-l01",
+      "stem": "Quina competència té l'Estat (art. 149.25 CE)?",
+      "options": [
+        "A) Les bases del règim miner i energètic",
+        "B) La regulació i control de les mines a Catalunya",
+        "C) Res",
+        "D) La restauració"
+      ],
+      "correct": 0,
+      "explanation": "L'article 149.25 CE atribueix a l'Estat la competència exclusiva sobre les bases del règim miner i energètic.",
+      "sourceChunkId": "e19-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l01-q4",
+      "lessonId": "e19-l01",
+      "stem": "Quina és la llei estatal bàsica de mines?",
+      "options": [
+        "A) La Llei 22/1973",
+        "B) La Llei 39/2015",
+        "C) La Llei 20/2009",
+        "D) La Llei 12/1981"
+      ],
+      "correct": 0,
+      "explanation": "La Llei estatal 22/1973, de 21 de juliol, de mines, estableix el marc legislatiu bàsic, amb el RD 2857/1978 com a reglament.",
+      "sourceChunkId": "e19-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l01-q3",
+      "lessonId": "e19-l01",
+      "stem": "Què garanteix la fiança de restauració?",
+      "options": [
+        "A) Que es duguin a terme les mesures de protecció i restauració",
+        "B) El pagament de taxes",
+        "C) Res",
+        "D) La DIA"
+      ],
+      "correct": 0,
+      "explanation": "Abans d'iniciar l'activitat, la persona titular diposita una fiança que garanteix les mesures de protecció i els treballs de restauració del programa aprovat.",
+      "sourceChunkId": "e19-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l02-q1",
+      "lessonId": "e19-l02",
+      "stem": "Què queda fora de la Llei de mines?",
+      "options": [
+        "A) L'extracció ocasional del propietari per ús exclusiu sense tècnica minera",
+        "B) Totes les mines",
+        "C) Les pedreres",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "L'extracció ocasional i de poca importància que fa el propietari per al seu ús exclusiu, sense aplicar tècnica minera, queda fora de l'àmbit de la Llei de mines.",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l02-q2",
+      "lessonId": "e19-l02",
+      "stem": "Què es regula per normativa pròpia (fora de mines)?",
+      "options": [
+        "A) Hidrocarburs i minerals radioactius",
+        "B) Les àrids",
+        "C) Les calcàries",
+        "D) El guix"
+      ],
+      "correct": 0,
+      "explanation": "La investigació i aprofitament d'hidrocarburs líquids i gasosos i de minerals radioactius es regulen per les seves pròpies normatives.",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l02-q4",
+      "lessonId": "e19-l02",
+      "stem": "Quan es considera que cal tècnica minera?",
+      "options": [
+        "A) Tasques subterrànies, explosius, talls >3 m o maquinària",
+        "B) Només a cel obert",
+        "C) Mai",
+        "D) Només amb aigua"
+      ],
+      "correct": 0,
+      "explanation": "Es considera necessària tècnica minera, entre d'altres, en tasques subterrànies, treballs amb explosius, talls de més de 3 metres i treballs amb maquinària.",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l02-q3",
+      "lessonId": "e19-l02",
+      "stem": "Què inclou l'àmbit de la Llei de mines?",
+      "options": [
+        "A) Exploració, investigació, aprofitament i benefici",
+        "B) Només l'extracció",
+        "C) Només la restauració",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Afecta totes les activitats d'exploració, investigació, aprofitament i benefici dels jaciments minerals i altres recursos geològics.",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l03-q1",
+      "lessonId": "e19-l03",
+      "stem": "En quines seccions es classifiquen els recursos?",
+      "options": [
+        "A) A), B), C) i D)",
+        "B) Només A i B",
+        "C) Greus i lleus",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Tots els jaciments minerals i altres recursos geològics es classifiquen en quatre seccions anomenades A), B), C) i D).",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l03-q2",
+      "lessonId": "e19-l03",
+      "stem": "Què caracteritza les activitats veïnes?",
+      "options": [
+        "A) Límits a menys de 500 m sense contacte",
+        "B) Límits en contacte",
+        "C) Límits a més de 1 km",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Són activitats veïnes aquelles en què els límits d'explotació estan situats a menys de 500 m, però sense arribar a haver-hi contacte.",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l03-q4",
+      "lessonId": "e19-l03",
+      "stem": "Què és la restauració?",
+      "options": [
+        "A) Recrear les condicions d'un sistema natural alterat per l'activitat humana",
+        "B) Estabilitzar sense referència prèvia",
+        "C) Un permís",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La restauració és el conjunt d'operacions destinades a crear de nou les condicions que presentava un sistema natural alterat per l'activitat humana.",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l03-q3",
+      "lessonId": "e19-l03",
+      "stem": "Què és una activitat extractiva?",
+      "options": [
+        "A) Operacions per obtenir recursos del subsol",
+        "B) Una activitat comercial",
+        "C) Un permís d'armes",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "És el conjunt d'operacions que tenen com a finalitat l'obtenció dels recursos naturals del subsol (metalls, hidrocarburs, àrids, roques ornamentals, guix...).",
+      "sourceChunkId": "e19-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l04-q1",
+      "lessonId": "e19-l04",
+      "stem": "Qui és l'autoritat minera a Catalunya?",
+      "options": [
+        "A) El Departament d'Empresa i Treball",
+        "B) El Departament d'Acció Climàtica",
+        "C) L'Ajuntament",
+        "D) L'Estat"
+      ],
+      "correct": 0,
+      "explanation": "L'autoritat minera competent per expedir l'autorització és el departament competent en matèria de mines (Departament d'Empresa i Treball).",
+      "sourceChunkId": "e19-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l04-q2",
+      "lessonId": "e19-l04",
+      "stem": "Qui acorda la declaració d'impacte ambiental (DIA)?",
+      "options": [
+        "A) La ponència ambiental (Departament d'Acció Climàtica)",
+        "B) El Departament d'Empresa i Treball",
+        "C) L'Ajuntament",
+        "D) El jutge"
+      ],
+      "correct": 0,
+      "explanation": "La DIA és acordada per la ponència ambiental del Departament d'Acció Climàtica, Alimentació i Agenda Rural i s'incorpora a l'autorització substantiva.",
+      "sourceChunkId": "e19-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l04-q4",
+      "lessonId": "e19-l04",
+      "stem": "En quin termini s'emet el document d'abast?",
+      "options": [
+        "A) 3 mesos",
+        "B) 6 mesos",
+        "C) 1 any",
+        "D) 15 dies"
+      ],
+      "correct": 0,
+      "explanation": "En un termini de 3 mesos la ponència ambiental emet el document d'abast de l'estudi d'impacte ambiental.",
+      "sourceChunkId": "e19-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l04-q3",
+      "lessonId": "e19-l04",
+      "stem": "Què se sotmet a avaluació ambiental ordinària?",
+      "options": [
+        "A) Les activitats extractives",
+        "B) Res",
+        "C) Només les oficines",
+        "D) Només el comerç"
+      ],
+      "correct": 0,
+      "explanation": "Tant la Llei 20/2009 com la Llei 21/2013 sotmeten les activitats mineres i extractives a avaluació ambiental ordinària.",
+      "sourceChunkId": "e19-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l05-q1",
+      "lessonId": "e19-l05",
+      "stem": "Quina és l'amplada de la zona de policia d'aigües?",
+      "options": [
+        "A) 100 metres",
+        "B) 5 metres",
+        "C) 500 metres",
+        "D) 25 metres"
+      ],
+      "correct": 0,
+      "explanation": "La zona de policia d'aigües és de 100 metres d'amplada mesurats horitzontalment a partir de la llera del riu.",
+      "sourceChunkId": "e19-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l05-q2",
+      "lessonId": "e19-l05",
+      "stem": "Qui autoritza l'extracció d'àrids al DPH?",
+      "options": [
+        "A) L'autoritat hidràulica (ACA o CHE)",
+        "B) El Departament d'Empresa i Treball",
+        "C) L'Ajuntament",
+        "D) El jutge"
+      ],
+      "correct": 0,
+      "explanation": "En el DPH l'extracció queda exclosa de la Llei de mines i l'autoritat substantiva és l'autoritat hidràulica (ACA a conques internes, CHE a l'Ebre).",
+      "sourceChunkId": "e19-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l05-q4",
+      "lessonId": "e19-l05",
+      "stem": "Quan cal fiança en extracció al DPH?",
+      "options": [
+        "A) Sempre, excepte extraccions inferiors a 500 m³",
+        "B) Mai",
+        "C) Només >20.000 m³",
+        "D) Només <500 m³"
+      ],
+      "correct": 0,
+      "explanation": "Els titulars han de constituir fiança o aval per respondre dels possibles danys al DPH, excepte en extraccions inferiors a 500 m³.",
+      "sourceChunkId": "e19-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l05-q3",
+      "lessonId": "e19-l05",
+      "stem": "Què cal en zona de policia, a més de l'autorització minera?",
+      "options": [
+        "A) Autorització de l'autoritat hidràulica",
+        "B) Res",
+        "C) Un permís d'armes",
+        "D) Una llicència de caça"
+      ],
+      "correct": 0,
+      "explanation": "A més de l'autorització minera, cal una autorització de l'autoritat hidràulica competent (ACA o CHE).",
+      "sourceChunkId": "e19-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l06-q1",
+      "lessonId": "e19-l06",
+      "stem": "Quina llei estableix el programa de restauració?",
+      "options": [
+        "A) La Llei 12/1981",
+        "B) La Llei 39/2015",
+        "C) La Llei 22/1973",
+        "D) La Llei 20/2009"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 12/1981, de 24 de desembre, estableix normes addicionals de protecció dels espais d'interès natural afectats per activitats extractives i l'obligació del programa de restauració.",
+      "sourceChunkId": "e19-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l06-q2",
+      "lessonId": "e19-l06",
+      "stem": "Quin és el termini del període de garantia?",
+      "options": [
+        "A) Entre 3 i 5 anys",
+        "B) 1 any",
+        "C) 10 anys",
+        "D) 6 mesos"
+      ],
+      "correct": 0,
+      "explanation": "El període de garantia, segons la localització i els criteris tècnics, pot ser entre 3 i 5 anys.",
+      "sourceChunkId": "e19-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l06-q4",
+      "lessonId": "e19-l06",
+      "stem": "Quan es constitueix la fiança?",
+      "options": [
+        "A) Abans de començar l'explotació",
+        "B) Al final",
+        "C) Mai",
+        "D) Després de restaurar"
+      ],
+      "correct": 0,
+      "explanation": "Per garantir les mesures de protecció i restauració, la persona titular ha de constituir la fiança abans de començar l'explotació.",
+      "sourceChunkId": "e19-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l06-q3",
+      "lessonId": "e19-l06",
+      "stem": "Quin percentatge de la fiança es pot sol·licitar un cop acceptada la restauració?",
+      "options": [
+        "A) El 75%",
+        "B) El 25%",
+        "C) El 50%",
+        "D) El 100%"
+      ],
+      "correct": 0,
+      "explanation": "Un cop efectuada l'acceptació de les obres de restauració, es pot sol·licitar la devolució del 75% de determinats conceptes de la fiança.",
+      "sourceChunkId": "e19-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l07-q1",
+      "lessonId": "e19-l07",
+      "stem": "Quina és una infracció molt greu?",
+      "options": [
+        "A) Tres infraccions greus en 3 anys o una greu que afecti un espai protegit",
+        "B) Treballs sense modificació del relleu",
+        "C) Arribar tard",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Són molt greus la comissió de tres infraccions greus en un període de tres anys amb resolució ferma, o una infracció greu quan afecta un espai protegit.",
+      "sourceChunkId": "e19-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l07-q2",
+      "lessonId": "e19-l07",
+      "stem": "Quina és una infracció greu?",
+      "options": [
+        "A) Activitats sense programa de restauració aprovat o sense fiança",
+        "B) Treballs sense modificació del relleu",
+        "C) Cap",
+        "D) Arribar tard"
+      ],
+      "correct": 0,
+      "explanation": "És greu realitzar activitats extractives sense tenir aprovat el programa de restauració o sense haver dipositat la fiança inicial o les revisions anuals.",
+      "sourceChunkId": "e19-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l07-q4",
+      "lessonId": "e19-l07",
+      "stem": "Quina és la multa màxima per infraccions molt greus?",
+      "options": [
+        "A) 1.000.000 €",
+        "B) 300.000 €",
+        "C) 30.000 €",
+        "D) 3.000 €"
+      ],
+      "correct": 0,
+      "explanation": "Les molt greus se sancionen amb multa de fins a 1.000.000 €; les greus, fins a 300.000 €; i les lleus, fins a 30.000 €.",
+      "sourceChunkId": "e19-c017",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e19-l07-q3",
+      "lessonId": "e19-l07",
+      "stem": "Quina és una infracció lleu?",
+      "options": [
+        "A) Treballs fora de l'àrea autoritzada sense modificació del relleu",
+        "B) Activitats sense fiança",
+        "C) Incomplir la DIA",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "És lleu l'execució de treballs o actuacions fora de l'àrea autoritzada sense modificació del relleu original (abassegaments, aparcaments, plantes mòbils...).",
+      "sourceChunkId": "e19-c017",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
