@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'content_repository.dart';
 import 'leitner.dart';
 import 'models.dart';
+import 'path_model.dart';
 import 'progress.dart';
 import 'progress_policy.dart';
 
@@ -31,12 +32,36 @@ class AppState extends ChangeNotifier {
 
   List<Unit> get units => repo.units;
 
+  /// El camí complet (illes + nodes + classe actual), calculat a partir del
+  /// progrés. És la font única d'estat per a la pantalla del camí.
+  PathModel get path => buildPathModel(units, progress, resumable: hasResumable);
+
+  /// Lliçó que s'acaba de desbloquejar i que la pantalla del camí ha d'il·luminar
+  /// en tornar (animació de desbloqueig). Es consumeix una sola vegada.
+  String? pendingUnlockLessonId;
+
+  /// Retorna i esborra la lliçó pendent d'il·luminar.
+  String? consumePendingUnlock() {
+    final id = pendingUnlockLessonId;
+    pendingUnlockLessonId = null;
+    return id;
+  }
+
+  /// Id de la lliçó següent dins del mateix tema (o null si és l'última).
+  String? _nextLessonId(String lessonId) {
+    for (final u in units) {
+      final idx = u.lessons.indexWhere((l) => l.id == lessonId);
+      if (idx >= 0 && idx + 1 < u.lessons.length) return u.lessons[idx + 1].id;
+    }
+    return null;
+  }
+
   LessonProgress lp(String lessonId) => progress.lesson(lessonId);
   bool lessonPassed(String lessonId) => lp(lessonId).passed;
   int stars(String lessonId) => lp(lessonId).stars;
 
   bool lessonUnlocked(Unit u, int index) {
-    final prev = u.lessons.take(index).map((l) => progress.lessons[l.id]?.passed ?? false).toList();
+    final prev = u.lessons.take(index).map((l) => progress.lessons[l.id]?.finished ?? false).toList();
     return isLessonUnlocked(index, prev);
   }
 
@@ -138,6 +163,12 @@ class AppState extends ChangeNotifier {
     }
     _touchStreak();
     progress.xp += correct * 10 + stars * 5;
+    // En acabar el test (s'hagi superat o no), la lliçó següent queda
+    // desbloquejada: la marca perquè el camí l'il·lumini en tornar.
+    final nextId = _nextLessonId(lesson.id);
+    if (nextId != null && !(progress.lessons[nextId]?.finished ?? false)) {
+      pendingUnlockLessonId = nextId;
+    }
     notifyListeners();
     await _persist();
     return QuizOutcome(stars: stars, passed: isPassed(correct, total), correct: correct, total: total);

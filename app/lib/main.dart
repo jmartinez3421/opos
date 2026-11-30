@@ -5,6 +5,10 @@ import 'core/content_repository.dart';
 import 'core/progress.dart';
 import 'features/path/path_screen.dart';
 
+/// Observador de rutes perquè el camí pugui reaccionar quan s'hi torna (animar
+/// el desbloqueig i desplaçar fins a la classe actual).
+final RouteObserver<ModalRoute<void>> routeObserver = RouteObserver<ModalRoute<void>>();
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final store = await ProgressStore.open();
@@ -33,6 +37,7 @@ class OposApp extends StatelessWidget {
       builder: (context, _) => MaterialApp(
         title: 'Opos · Agent Rural',
         debugShowCheckedModeBanner: false,
+        navigatorObservers: [routeObserver],
         themeMode: _themeMode(appState.progress.themeMode),
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.green, brightness: Brightness.light),
@@ -42,7 +47,7 @@ class OposApp extends StatelessWidget {
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.green, brightness: Brightness.dark),
           useMaterial3: true,
         ),
-        home: PathScreen(appState: appState),
+        home: PathScreen(appState: appState, routeObserver: routeObserver),
       ),
     );
   }

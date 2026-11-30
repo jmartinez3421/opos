@@ -4,7 +4,7 @@
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const int progressSchemaVersion = 1;
+const int progressSchemaVersion = 2;
 
 class LessonProgress {
   int bestCorrect;
@@ -22,6 +22,10 @@ class LessonProgress {
   });
 
   bool get passed => bestTotal > 0 && bestCorrect / bestTotal >= 0.8;
+
+  /// Una lliçó està "acabada" quan l'usuari va arribar al final del test, encara
+  /// que no l'hagi superat (bestTotal > 0). És el que desbloqueja la següent.
+  bool get finished => bestTotal > 0;
 
   factory LessonProgress.fromJson(Map<String, dynamic> j) => LessonProgress(
         bestCorrect: j['bestCorrect'] as int? ?? 0,
@@ -213,7 +217,11 @@ class ProgressStore {
     final raw = _prefs.getString(_key);
     if (raw == null || raw.isEmpty) return Progress();
     try {
-      return Progress.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+      final p = Progress.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+      // Migració: si el progrés ve d'una versió antiga del esquema (o és
+      // inconsistent), es comença de zero en comptes de deixar tot bloquejat.
+      if (p.schemaVersion != progressSchemaVersion) return Progress();
+      return p;
     } catch (_) {
       return Progress(); // dades corruptes: es comença de zero
     }
