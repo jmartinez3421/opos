@@ -1,0 +1,677 @@
+{
+  "unit": {
+    "id": "e11",
+    "block": "especific",
+    "title": "Normativa, concepte i definicions",
+    "officialTopics": [],
+    "lessonIds": [
+      "e11-l01",
+      "e11-l02",
+      "e11-l03",
+      "e11-l04",
+      "e11-l05",
+      "e11-l06"
+    ],
+    "reviewQuestionIds": [
+      "e11-l01-q1",
+      "e11-l02-q1",
+      "e11-l03-q1",
+      "e11-l04-q1",
+      "e11-l05-q1",
+      "e11-l06-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e11-l01",
+      "unitId": "e11",
+      "order": 0,
+      "title": "Normativa, concepte i definicions",
+      "minutes": 4,
+      "cards": [
+        "**La legislació bàsica estatal és la Llei**\n\nLa **legislació bàsica estatal** és la **Llei estatal 43/2003, de 21 de novembre, de forests**. A Catalunya, la **Llei 6/1988, de 30 de març, forestal** és la norma autonòmica. La competència de la Generalitat és **compartida** (art. 116 EAC).\n**Forestal:** tot allò relatiu a les forests. **Espècie forestal:** l'arbòria, arbustiva, de bardissa o herbàcia que no és exclusiva del conreu agrícola. **Repoblació forestal:** establiment d'espècies per sembra o plantació (aforestació si era agrícola, reforestació si ja va ser forestal).\n**Gestió forestal sostenible:** l'organització, administració i ús de les forests de forma i intensitat que en mantinguin la biodiversitat, productivitat, vitalitat i capacitat de regeneració, sense danyar altres ecosistemes. **Aprofitaments forestals:** fusta, llenya, suro, resina, pastures, caça, fruits, fongs, productes apícoles, etc."
+      ],
+      "keyPoints": [
+        "La legislació bàsica estatal és la Llei 43/2003 de forests; a Catalunya, la Llei 6/1988.",
+        "La competència de la Generalitat és compartida (art. 116 EAC).",
+        "Forestal: tot allò relatiu a les forests; espècie forestal: arbòria, arbustiva o herbàcia no exclusiva del conreu.",
+        "Gestió forestal sostenible: ús que manté biodiversitat, productivitat i capacitat de regeneració."
+      ],
+      "examTraps": [
+        "No confondre la Llei estatal 43/2003 (bases) amb la Llei 6/1988 (Catalunya).",
+        "Aforestació (terreny agrícola) ≠ reforestació (terreny que ja va ser forestal)."
+      ],
+      "coversTopics": [
+        0,
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e11-c001",
+          "heading": "11.1. Protecció i gestió de les forests: normativa i regulació d’aplicació a Catalunya"
+        },
+        {
+          "chunkId": "e11-c002",
+          "heading": "11.1.4. Definicions de la Llei estatal 43/2003, de 21 de novembre, de forests"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e11-l01-q1",
+        "e11-l01-q2",
+        "e11-l01-q4",
+        "e11-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e11-l02",
+      "unitId": "e11",
+      "order": 1,
+      "title": "Instruments d'ordenació i Centre de la Propietat Forestal",
+      "minutes": 4,
+      "cards": [
+        "**La planificació es duu a terme mitjançant**\n\nLa planificació es duu a terme mitjançant els **instruments d'ordenació forestal (IOF)**: **Projecte d'ordenació forestal (POF)** per a finques públiques ≥ **250 ha**, **Pla tècnic de gestió i millora forestals (PTGMF)** per a finques > **25 ha** i **Pla simple de gestió forestal (PSGF)** per a finques ≤ **25 ha**.\nEl **Centre de la Propietat Forestal (CPF)** és una entitat de dret públic que fomenta la **gestió forestal sostenible** en els terrenys de titularitat privada, de forma coordinada amb la pública. Tramita i aprova els IOF que afecten exclusivament terrenys privats.",
+        "**L'inici de les actuacions incloses en els**\n\nL'**inici de les actuacions** incloses en els IOF aprovats no necessita autorització prèvia, però cal **comunicació prèvia** (10 dies d'antelació; vigència d'un any). L'accés públic a les forests es regula, i es pot limitar en zones d'alt risc d'incendi."
+      ],
+      "keyPoints": [
+        "Els instruments d'ordenació forestal (IOF) planifiquen la gestió de les finques.",
+        "POF per a finques públiques ≥250 ha; PTGMF per a finques >25 ha; PSGF per a ≤25 ha.",
+        "El Centre de la Propietat Forestal (CPF) fomenta la gestió privada.",
+        "L'inici d'actuacions dels IOF no necessita autorització prèvia, però sí comunicació (10 dies)."
+      ],
+      "examTraps": [
+        "No confondre els llindars: POF ≥250 ha, PTGMF >25 ha, PSGF ≤25 ha.",
+        "La comunicació prèvia té vigència d'un any."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e11-c007",
+          "heading": "11.1.14. Accés públic a les forests"
+        },
+        {
+          "chunkId": "e11-c009",
+          "heading": "11.1.16. Centre de la Propietat Forestal"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e11-l02-q1",
+        "e11-l02-q2",
+        "e11-l02-q4",
+        "e11-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e11-l03",
+      "unitId": "e11",
+      "order": 2,
+      "title": "Canvi d'ús, terrenys incendiats i vies pecuàries",
+      "minutes": 4,
+      "cards": [
+        "**La unitat mínima forestal (UMF) és de**\n\nLa **unitat mínima forestal (UMF)** és de **25 ha** per a totes les comarques catalanes. Les parcel·les forestals inferiors a la UMF són **indivisibles** (excepte per causa no imputable al propietari).\nEl **canvi d'ús forestal** és excepcional i requereix l'informe favorable de l'òrgan forestal competent. Als **terrenys incendiats** es prohibeix el canvi d'ús durant **30 anys** i tota activitat incompatible amb la regeneració de la coberta vegetal.\nLes **vies pecuàries** són béns de domini públic (inalienables, imprescriptibles i inembargables): **canyades** (≤75 m), **carrerades** (≤37,5 m) i **viaranys** (≤20 m)."
+      ],
+      "keyPoints": [
+        "La unitat mínima forestal (UMF) és de 25 ha a totes les comarques.",
+        "El canvi d'ús forestal és excepcional i requereix informe favorable.",
+        "Als terrenys incendiats es prohibeix el canvi d'ús durant 30 anys.",
+        "Les vies pecuàries són béns de domini públic (canyades ≤75 m, carrerades ≤37,5 m, viaranys ≤20 m)."
+      ],
+      "examTraps": [
+        "No confondre la UMF (25 ha) amb altres superfícies.",
+        "El canvi d'ús als incendiats es prohibeix 30 anys (no 10)."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e11-c004",
+          "heading": "11.1.5. Dret d’adquisició preferent. Tempteig i retracte"
+        },
+        {
+          "chunkId": "e11-c006",
+          "heading": "11.1.11. Manteniment i restauració del caràcter forestal dels terrenys incendiats"
+        },
+        {
+          "chunkId": "e11-c010",
+          "heading": "11.1.17. Camins ramaders"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e11-l03-q1",
+        "e11-l03-q2",
+        "e11-l03-q4",
+        "e11-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e11-l04",
+      "unitId": "e11",
+      "order": 3,
+      "title": "Classificació de les forests",
+      "minutes": 4,
+      "cards": [
+        "**Són forests de domini públic (demanials): les**\n\nSón **forests de domini públic** (demanials): les incloses al **Catàleg de forests d'utilitat pública**, les **comunals** (mentre l'aprofitament correspongui al comú dels veïns) i les afectades a un ús o servei públic. Són **inalienables, imprescriptibles i inembargables**.\nSón **forests patrimonials** les de propietat pública que no són demanials. La usucapió només es dona mitjançant possessió en concepte de propietari, pública, pacífica i no interrompuda durant **30 anys**.\nLes **forests protectores** poden ser de titularitat privada que compleixin les condicions de les catalogades d'utilitat pública; s'inscriuen al **Catàleg de forests protectores de Catalunya**. La gestió correspon als propietaris, amb possibles compensacions econòmiques."
+      ],
+      "keyPoints": [
+        "Forests de domini públic: catalogades d'utilitat pública, comunals i afectades a ús públic.",
+        "Són inalienables, imprescriptibles i inembargables.",
+        "Forests patrimonials: propietat pública no demanial; usucapió a 30 anys.",
+        "Forests protectores: titularitat privada amb funcions de protecció, inscrites al Catàleg."
+      ],
+      "examTraps": [
+        "No confondre forests de domini públic (demanials) amb patrimonials (no demanials).",
+        "Les catalogades d'utilitat pública són de domini públic."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e11-c018",
+          "heading": "11.3.2. Forests de domini públic"
+        },
+        {
+          "chunkId": "e11-c019",
+          "heading": "Aquesta classificació dels terrenys forestals pretén:"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e11-l04-q1",
+        "e11-l04-q2",
+        "e11-l04-q4",
+        "e11-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e11-l05",
+      "unitId": "e11",
+      "order": 4,
+      "title": "Infraccions en matèria forestal",
+      "minutes": 4,
+      "cards": [
+        "**Són infraccions, entre d'altres: el canvi d'ús**\n\nSón infraccions, entre d'altres: el **canvi d'ús forestal** o activitats contra l'ús forestal sense autorització, la **tala, crema o arrencada** no autoritzada, l'ús de foc en condicions no permeses i l'**abocament de residus** en terrenys forestals.\nLes infraccions es classifiquen en **lleus, greus i molt greus**, segons el dany causat i el cost de reposició (per exemple, molt greus si el cost ≥ 1.000.000 € o el termini de reparació > 10 anys). La **prescripció** és de **5 anys** (molt greus), **3 anys** (greus) i **1 any** (lleus).\nLes **sancions** són multes de 100 a 1.000 € (lleus), de 1.001 a 100.000 € (greus) i de 100.001 a 1.000.000 € (molt greus). Si la infracció és constitutiva de delicte, l'Administració ho comunica al jutge i se suspèn el procediment."
+      ],
+      "keyPoints": [
+        "Infraccions: canvi d'ús sense autorització, tala/crema no autoritzada, ús de foc, abocament de residus.",
+        "Es classifiquen en lleus, greus i molt greus (segons el dany i el cost de reposició).",
+        "Prescripció: 5 anys (molt greus), 3 anys (greus), 1 any (lleus).",
+        "Sancions: multes de 100 a 1.000 (lleus), 1.001-100.000 (greus), 100.001-1.000.000 (molt greus)."
+      ],
+      "examTraps": [
+        "No confondre els terminis de prescripció (5/3/1 anys) amb els de caça.",
+        "La sanció penal exclou l'administrativa si hi ha identitat de subjecte, fet i fonament."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e11-c011",
+          "heading": "11.1.18. Normativa de referència"
+        },
+        {
+          "chunkId": "e11-c014",
+          "heading": "11.2.1.3. Prescripció de les infraccions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e11-l05-q1",
+        "e11-l05-q2",
+        "e11-l05-q4",
+        "e11-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e11-l06",
+      "unitId": "e11",
+      "order": 5,
+      "title": "Aprofitaments forestals",
+      "minutes": 5,
+      "cards": [
+        "**Els aprofitaments es fan segons els principis**\n\nEls aprofitaments es fan segons els principis de **persistència, conservació i millora** de les masses. El **titular de la forest** és el propietari dels recursos produïts (incloent-hi els fruits espontanis). Poden ser objecte d'aprofitament fustes, llenyes, escorces, pastures, fruits, resines, bolets (tòfones), productes apícoles, etc.\nLes **tallades arreu** requereixen autorització o **comunicació prèvia** (per exemple, espècies de creixement ràpid, tallades previstes en IOF, o ≤ 2 ha segons tractaments silvícoles). La **lleva del suro i pelagrí** es fa de l'**1 de juny al 30 de setembre** (ampliable del 15 de maig al 30 d'octubre).",
+        "**La recol·lecció de pinyes es fa amb**\n\nLa **recol·lecció de pinyes** es fa amb mitjans manuals o mecànics, deixant un mínim de **cinc pinyes** a l'arbre. La **tòfona** i els **productes apícoles** també són aprofitaments forestals, amb la seva pròpia regulació."
+      ],
+      "keyPoints": [
+        "Els aprofitaments es fan segons persistència, conservació i millora; el titular és el propietari.",
+        "Les tallades arreu requereixen autorització o comunicació prèvia.",
+        "La lleva del suro i pelagrí: de l'1 de juny al 30 de setembre (ampliable 15 maig-30 octubre).",
+        "La recol·lecció de pinyes deixa mínim 5 pinyes a l'arbre; la tòfona i els productes apícoles també són aprofitaments."
+      ],
+      "examTraps": [
+        "No confondre tallades sotmeses a comunicació prèvia (creixement ràpid, <2 ha) amb les que requereixen autorització (>2 ha).",
+        "El període del suro és 1 juny-30 setembre (ampliable)."
+      ],
+      "coversTopics": [
+        3,
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "e11-c020",
+          "heading": "11.4.1. Introducció"
+        },
+        {
+          "chunkId": "e11-c023",
+          "heading": "11.4.8.3. Període hàbil"
+        },
+        {
+          "chunkId": "e11-c024",
+          "heading": "11.4.9.3. Recol·lecció de pinyes"
+        }
+      ],
+      "normFlags": [
+        {
+          "norm": "Ordre ARP/122/2017 (instruments d'ordenació forestal) i normativa d'aprofitaments",
+          "issue": "anual",
+          "note": "Els períodes i condicions d'aprofitament (suro, pinyes, tòfona) es fixen anualment; cal contrastar la vigència.",
+          "verified": false
+        }
+      ],
+      "questionIds": [
+        "e11-l06-q1",
+        "e11-l06-q2",
+        "e11-l06-q4",
+        "e11-l06-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e11-l01-q1",
+      "lessonId": "e11-l01",
+      "stem": "Quina és la llei bàsica estatal de forests?",
+      "options": [
+        "A) La Llei 43/2003, de 21 de novembre",
+        "B) La Llei 6/1988",
+        "C) La Llei 39/2015",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "La Llei estatal 43/2003, de 21 de novembre, de forests és la norma bàsica estatal.",
+      "sourceChunkId": "e11-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l01-q2",
+      "lessonId": "e11-l01",
+      "stem": "Què és l'aforestació?",
+      "options": [
+        "A) Repoblació d'un terreny que era agrícola",
+        "B) Repoblació d'un terreny que ja va ser forestal",
+        "C) La tala d'arbres",
+        "D) El canvi d'ús"
+      ],
+      "correct": 0,
+      "explanation": "L'aforestació és la repoblació, per sembra o plantació, d'un terreny que era agrícola o dedicat a altres usos no forestals; la reforestació és la d'un terreny que ja va ser forestal.",
+      "sourceChunkId": "e11-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l01-q4",
+      "lessonId": "e11-l01",
+      "stem": "Què és la gestió forestal sostenible?",
+      "options": [
+        "A) L'ús que manté la biodiversitat i la capacitat de regeneració",
+        "B) La tala intensiva",
+        "C) L'abandonament",
+        "D) El canvi d'ús"
+      ],
+      "correct": 0,
+      "explanation": "És l'organització, administració i ús de les forests que en mantenen la biodiversitat, productivitat, vitalitat i capacitat de regeneració, sense danyar altres ecosistemes.",
+      "sourceChunkId": "e11-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l01-q3",
+      "lessonId": "e11-l01",
+      "stem": "Quina competència té la Generalitat en matèria de forests?",
+      "options": [
+        "A) Compartida (art. 116 EAC)",
+        "B) Exclusiva de l'Estat",
+        "C) Local",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "L'Estatut (art. 116) estableix que correspon a la Generalitat la competència compartida sobre la regulació i el règim d'intervenció i usos de la forest.",
+      "sourceChunkId": "e11-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l02-q1",
+      "lessonId": "e11-l02",
+      "stem": "Quin IOF s'aplica a finques públiques ≥250 ha?",
+      "options": [
+        "A) El Projecte d'ordenació forestal (POF)",
+        "B) El PSGF",
+        "C) El PTGMF",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "El Projecte d'ordenació forestal (POF) s'aplica a les finques forestals de titularitat pública superiors o iguals a 250 hectàrees.",
+      "sourceChunkId": "e11-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l02-q2",
+      "lessonId": "e11-l02",
+      "stem": "Què és el Centre de la Propietat Forestal?",
+      "options": [
+        "A) Una entitat que fomenta la gestió privada",
+        "B) Un jutjat",
+        "C) Una ADF",
+        "D) Un registre civil"
+      ],
+      "correct": 0,
+      "explanation": "El CPF és una entitat de dret públic que fomenta la gestió forestal sostenible en terrenys privats, coordinada amb la pública.",
+      "sourceChunkId": "e11-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l02-q4",
+      "lessonId": "e11-l02",
+      "stem": "Què cal per iniciar actuacions d'un IOF aprovat?",
+      "options": [
+        "A) Comunicació prèvia (10 dies), sense autorització",
+        "B) Autorització sempre",
+        "C) Res",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "L'inici no necessita autorització prèvia, però cal comunicació prèvia amb 10 dies d'antelació, amb vigència d'un any.",
+      "sourceChunkId": "e11-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l02-q3",
+      "lessonId": "e11-l02",
+      "stem": "Quin IOF s'aplica a finques ≤25 ha?",
+      "options": [
+        "A) El Pla simple de gestió forestal (PSGF)",
+        "B) El POF",
+        "C) El PTGMF",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "El Pla simple de gestió forestal (PSGF) s'aplica a finques públiques o privades iguals o inferiors a 25 hectàrees.",
+      "sourceChunkId": "e11-c007",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l03-q1",
+      "lessonId": "e11-l03",
+      "stem": "Quina és la unitat mínima forestal?",
+      "options": [
+        "A) 25 ha",
+        "B) 250 ha",
+        "C) 10 ha",
+        "D) 100 ha"
+      ],
+      "correct": 0,
+      "explanation": "La unitat mínima forestal (UMF) és de 25 ha per a totes les comarques catalanes.",
+      "sourceChunkId": "e11-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l03-q2",
+      "lessonId": "e11-l03",
+      "stem": "Durant quant de temps es prohibeix el canvi d'ús als terrenys incendiats?",
+      "options": [
+        "A) 30 anys",
+        "B) 10 anys",
+        "C) 5 anys",
+        "D) 1 any"
+      ],
+      "correct": 0,
+      "explanation": "Als terrenys forestals incendiats es prohibeix el canvi d'ús forestal almenys durant 30 anys.",
+      "sourceChunkId": "e11-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l03-q4",
+      "lessonId": "e11-l03",
+      "stem": "Quina amplada té una canyada?",
+      "options": [
+        "A) Fins a 75 metres",
+        "B) Fins a 37,5 metres",
+        "C) Fins a 20 metres",
+        "D) Fins a 100 metres"
+      ],
+      "correct": 0,
+      "explanation": "Les canyades són les vies pecuàries l'amplada de les quals no excedeix els 75 metres (carrerades ≤37,5 m; viaranys ≤20 m).",
+      "sourceChunkId": "e11-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l03-q3",
+      "lessonId": "e11-l03",
+      "stem": "Què són les vies pecuàries?",
+      "options": [
+        "A) Béns de domini públic inalienables, imprescriptibles i inembargables",
+        "B) Béns privatius",
+        "C) Vies urbanes",
+        "D) Carreteres estatals"
+      ],
+      "correct": 0,
+      "explanation": "Les vies pecuàries són béns de domini públic de les comunitats autònomes, inalienables, imprescriptibles i inembargables.",
+      "sourceChunkId": "e11-c004",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l04-q1",
+      "lessonId": "e11-l04",
+      "stem": "Quina d'aquestes és una forest de domini públic?",
+      "options": [
+        "A) La catalogada d'utilitat pública",
+        "B) Una forest patrimonial",
+        "C) Una forest privada",
+        "D) Una forest protectora privada"
+      ],
+      "correct": 0,
+      "explanation": "Són de domini públic les forests incloses al Catàleg de forests d'utilitat pública, les comunals i les afectades a ús públic.",
+      "sourceChunkId": "e11-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l04-q2",
+      "lessonId": "e11-l04",
+      "stem": "Quant de temps cal per a la usucapió de forests patrimonials?",
+      "options": [
+        "A) 30 anys",
+        "B) 10 anys",
+        "C) 5 anys",
+        "D) 1 any"
+      ],
+      "correct": 0,
+      "explanation": "La usucapió de forests patrimonials es dona mitjançant possessió en concepte de propietari, pública, pacífica i no interrompuda durant 30 anys.",
+      "sourceChunkId": "e11-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l04-q4",
+      "lessonId": "e11-l04",
+      "stem": "Què caracteritza les forests de domini públic?",
+      "options": [
+        "A) Són inalienables, imprescriptibles i inembargables",
+        "B) Es poden vendre",
+        "C) Són privades",
+        "D) Es prescriuen"
+      ],
+      "correct": 0,
+      "explanation": "Les forests del domini públic forestal són inalienables, imprescriptibles i inembargables i no estan subjectes a tribut.",
+      "sourceChunkId": "e11-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l04-q3",
+      "lessonId": "e11-l04",
+      "stem": "Qui gestiona les forests protectores?",
+      "options": [
+        "A) Els propietaris",
+        "B) L'Estat",
+        "C) El jutge",
+        "D) La Unió Europea"
+      ],
+      "correct": 0,
+      "explanation": "La gestió de les forests protectores correspon als seus propietaris, sense perjudici de la legislació específica.",
+      "sourceChunkId": "e11-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l05-q1",
+      "lessonId": "e11-l05",
+      "stem": "Quina és una infracció forestal?",
+      "options": [
+        "A) El canvi d'ús sense autorització",
+        "B) Protegir la forest",
+        "C) La gestió sostenible",
+        "D) La reforestació autoritzada"
+      ],
+      "correct": 0,
+      "explanation": "El canvi d'ús forestal o la realització d'activitats contra l'ús forestal sense autorització és una infracció (Llei 43/2003).",
+      "sourceChunkId": "e11-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l05-q2",
+      "lessonId": "e11-l05",
+      "stem": "Quin és el termini de prescripció de les infraccions molt greus?",
+      "options": [
+        "A) 5 anys",
+        "B) 3 anys",
+        "C) 1 any",
+        "D) 10 anys"
+      ],
+      "correct": 0,
+      "explanation": "El termini de prescripció és de 5 anys per a les molt greus, 3 anys per a les greus i 1 any per a les lleus.",
+      "sourceChunkId": "e11-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l05-q4",
+      "lessonId": "e11-l05",
+      "stem": "Què passa si la infracció és constitutiva de delicte?",
+      "options": [
+        "A) L'Administració ho comunica al jutge i se suspèn el procediment",
+        "B) Se sanciona igualment",
+        "C) S'arxiva",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Quan la infracció pugui ser constitutiva de delicte, l'Administració instructora ho posa en coneixement del òrgan judicial i se suspèn la tramitació del procediment sancionador.",
+      "sourceChunkId": "e11-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l05-q3",
+      "lessonId": "e11-l05",
+      "stem": "Quina és la multa per a les infraccions lleus?",
+      "options": [
+        "A) De 100 a 1.000 euros",
+        "B) De 1.001 a 100.000 euros",
+        "C) De 100.001 a 1.000.000 euros",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Les infraccions lleus es sancionen amb multes de 100 a 1.000 euros; les greus, de 1.001 a 100.000; i les molt greus, de 100.001 a 1.000.000.",
+      "sourceChunkId": "e11-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l06-q1",
+      "lessonId": "e11-l06",
+      "stem": "Qui és el propietari dels recursos forestals?",
+      "options": [
+        "A) El titular de la forest",
+        "B) L'Administració",
+        "C) El primer que els cull",
+        "D) Ningú"
+      ],
+      "correct": 0,
+      "explanation": "El titular de la forest és en tots els casos el propietari dels recursos forestals produïts a la seva forest, incloent-hi els fruits espontanis.",
+      "sourceChunkId": "e11-c020",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l06-q2",
+      "lessonId": "e11-l06",
+      "stem": "Quin és el període de lleva del suro?",
+      "options": [
+        "A) De l'1 de juny al 30 de setembre",
+        "B) De l'1 de gener al 31 de desembre",
+        "C) Només el juliol",
+        "D) Del 15 de març al 15 d'octubre"
+      ],
+      "correct": 0,
+      "explanation": "El període de la lleva del pelagrí i del suro és comprès entre l'1 de juny i el 30 de setembre (ampliable del 15 de maig al 30 d'octubre).",
+      "sourceChunkId": "e11-c020",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l06-q4",
+      "lessonId": "e11-l06",
+      "stem": "Quantes pinyes s'han de deixar a l'arbre en la recol·lecció?",
+      "options": [
+        "A) Com a mínim cinc",
+        "B) Cap",
+        "C) Dues",
+        "D) Totes"
+      ],
+      "correct": 0,
+      "explanation": "Els recol·lectors han de deixar a l'arbre un mínim de cinc pinyes, per garantir-ne la reproducció.",
+      "sourceChunkId": "e11-c020",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e11-l06-q3",
+      "lessonId": "e11-l06",
+      "stem": "Què és un aprofitament forestal?",
+      "options": [
+        "A) Fusta, llenya, suro, pinyes, tòfona, productes apícoles, etc.",
+        "B) Només la fusta",
+        "C) Només la caça",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Són aprofitaments forestals les fustes, llenyes, escorces, pastures, fruits, resines, plantes aromàtiques i medicinals, bolets (tòfones), productes apícoles i altres productes propis dels terrenys forestals.",
+      "sourceChunkId": "e11-c020",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
