@@ -3,6 +3,8 @@
 
 import 'package:flutter/foundation.dart';
 import 'content_repository.dart';
+import 'exam_models.dart';
+import 'exam_repository.dart';
 import 'leitner.dart';
 import 'models.dart';
 import 'path_model.dart';
@@ -10,8 +12,10 @@ import 'progress.dart';
 import 'progress_policy.dart';
 
 class AppState extends ChangeNotifier {
-  AppState({required this.repo, required this.progress, this.store});
+  AppState({required this.repo, required this.progress, this.store, ExamRepository? examRepo})
+      : examRepo = examRepo ?? ExamRepository();
   final ContentRepository repo;
+  final ExamRepository examRepo;
   Progress progress;
   final ProgressStore? store;
 
@@ -25,12 +29,14 @@ class AppState extends ChangeNotifier {
     loading = true;
     notifyListeners();
     await repo.loadAll();
+    await examRepo.loadAll();
     loaded = true;
     loading = false;
     notifyListeners();
   }
 
   List<Unit> get units => repo.units;
+  List<Exam> get exams => examRepo.exams;
 
   /// El camí complet (illes + nodes + classe actual), calculat a partir del
   /// progrés. És la font única d'estat per a la pantalla del camí.

@@ -14,6 +14,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/app_state.dart';
 import '../../core/path_model.dart';
 import '../../core/sfx.dart';
+import '../exam/exam_list_screen.dart';
 import '../review/repaso_screen.dart';
 import '../review/review_screen.dart';
 import '../settings/settings_screen.dart';
@@ -257,6 +258,13 @@ class _PathScreenState extends State<PathScreen> with RouteAware, TickerProvider
                 label: Text('${appState.progress.xp} XP'),
                 visualDensity: VisualDensity.compact,
               ),
+            ),
+          ),
+          IconButton(
+            tooltip: 'Simulacres',
+            icon: const Icon(Icons.fact_check),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => ExamListScreen(appState: appState)),
             ),
           ),
           IconButton(

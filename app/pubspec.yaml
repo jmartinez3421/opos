@@ -70,6 +70,7 @@ flutter:
   # Contingut validat del pipeline (P9). Es carrega per tema a runtime.
   assets:
     - assets/content/
+    - assets/content/exams/
     - assets/sfx/
 
   # An image asset can refer to one or more resolution-specific "variants", see

@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-11-30T12:20:25.609Z",
+  "exams": [
+    {
+      "id": "01-20-pi",
+      "convocatoria": "01-20",
+      "model": "A",
+      "torn": "Torn de promoció interna",
+      "questions": 50,
+      "reserve": 5
+    },
+    {
+      "id": "01-20-tla",
+      "convocatoria": "01-20",
+      "model": "A",
+      "torn": "Torn de lliure accés",
+      "questions": 80,
+      "reserve": 8
+    }
+  ]
+}

@@ -16,6 +16,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const PIPELINE = resolve(__dirname, '..');
 const ROOT = resolve(PIPELINE, '..');
 const UNITS = resolve(ROOT, 'content/units');
+const EXAMS = resolve(ROOT, 'content/exams');
 const APP_ASSETS = resolve(ROOT, 'app/assets/content');
 
 const unitFileSchema = z.object({
@@ -80,6 +81,43 @@ const manifest = {
 };
 writeFileSync(resolve(ROOT, 'content/manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
 writeFileSync(resolve(APP_ASSETS, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+
+// --- Exàmens oficials (simulacres) ---
+const examFiles = readdirSync(EXAMS).filter((f) => f.endsWith('.json')).sort();
+const examManifest: {
+  id: string;
+  convocatoria: string;
+  model: string;
+  torn: string;
+  questions: number;
+  reserve: number;
+}[] = [];
+mkdirSync(resolve(APP_ASSETS, 'exams'), { recursive: true });
+for (const file of examFiles) {
+  const raw = readFileSync(resolve(EXAMS, file), 'utf8');
+  const e = JSON.parse(raw);
+  const totals = e.totals ?? {
+    questions: (e.questions ?? []).filter((q: any) => !q.reserve).length,
+    reserve: (e.questions ?? []).filter((q: any) => q.reserve).length,
+  };
+  examManifest.push({
+    id: e.id,
+    convocatoria: e.convocatoria ?? '',
+    model: e.model ?? 'A',
+    torn: e.torn ?? '',
+    questions: totals.questions,
+    reserve: totals.reserve,
+  });
+  copyFileSync(resolve(EXAMS, file), resolve(APP_ASSETS, 'exams', file));
+}
+writeFileSync(
+  resolve(ROOT, 'content/exams/manifest.json'),
+  JSON.stringify({ generatedAt: new Date().toISOString(), exams: examManifest }, null, 2) + '\n',
+);
+writeFileSync(
+  resolve(APP_ASSETS, 'exams/manifest.json'),
+  JSON.stringify({ generatedAt: new Date().toISOString(), exams: examManifest }, null, 2) + '\n',
+);
 
 console.log('Empaquetat OK:');
 console.log(JSON.stringify(manifest.totals));

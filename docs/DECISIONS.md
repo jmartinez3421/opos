@@ -196,3 +196,24 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   Govern/temporada.
 - **Informe**: `pipeline/reports/07-verification.md` (secció del bloc específic).
 - Contingut regenerat i validat (0 errors). Cap dada legal inventada; tot surt de la guia.
+
+## Fase 6 · Simulacres (mòdul d'examen) (30/11/2026)
+
+- **Format de dades d'examen** propi a `content/exams/<id>.json` (id, convocatòria,
+  model, torn, `questions[]` amb `n`, `reserve`, `text`, `options{a..d}`, `correcta`).
+- **Parser** `pipeline/06-exam/parse-exam.mjs` (markdown → JSON): extreu preguntes i
+  opcions del qüestionari i la lletra correcta de la plantilla (fer zip de blocs de
+  números i lletres; separa reserva). La font de veritat és el PDF original.
+- **Exàmens empaquetats**: 01/20 TLA (80 preguntes + 8 reserva) i 01/20 promoció
+  interna (50 + 5, amb la q18 reconstruïda del markdown). El 04/22 queda pendent
+  (conversió molt corrupta; cal re-extraure del PDF).
+- **Build**: `content:build` còpia `content/exams/` a `app/assets/content/exams/` i
+  genera `exams/manifest.json`. `pubspec.yaml` inclou `assets/content/exams/`.
+- **App**: `ExamRepository` + models (`exam_models.dart`), `ExamListScreen` (accés des
+  de la AppBar del camí) i `ExamRunnerScreen` (temporitzador, full de respostes,
+  navegació, resultat amb repàs de fallades). Puntuació **PROVISIONAL** i configurable
+  (`ExamConfig`: penalització/error, llindar, duració) fins a les bases 01/26.
+- **Tests**: `exam_scoring_test.dart` (compte encerts/errors/blancs, penalització,
+  llindar). Total 51 tests. `flutter analyze` net; APK debug a l'emulador sense errors.
+- **Pendents**: bases 01/26 (regles exactes), examen 01/24, 04/22 (re-extracció PDF),
+  i substituir preguntes anul·lades per les de reserva.

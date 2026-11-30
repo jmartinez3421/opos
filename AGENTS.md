@@ -20,6 +20,9 @@ antes de actuar y síguelo por fases (la tabla de fases y entregables está en �
 - Tarjetas: se dividen **por sentido** (no por longitud) con
   `pipeline/01-split/resegment.mjs`; cada tarjeta lleva un título corto.
 - Hay `README.md`, linter (`flutter_lints`) y tests (`flutter test`). No hay CI.
+- **Simulacres (fase 6)**: módulo de examen con exámenes oficiales reales (01/20 TLA
+  80q y promoció interna 50q) en `content/exams/`; acceso desde la AppBar del camino.
+  Reglas de puntuación **provisionales y configurables** hasta tener las bases 01/26.
 - Rama `master`, sin remoto. El historial se escribe en español.
 
 ## Reglas del proyecto
