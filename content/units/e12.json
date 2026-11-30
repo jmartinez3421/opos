@@ -1,0 +1,551 @@
+{
+  "unit": {
+    "id": "e12",
+    "block": "especific",
+    "title": "Normativa bàsica de la flora protegida",
+    "officialTopics": [],
+    "lessonIds": [
+      "e12-l01",
+      "e12-l02",
+      "e12-l03",
+      "e12-l04",
+      "e12-l05"
+    ],
+    "reviewQuestionIds": [
+      "e12-l01-q1",
+      "e12-l02-q1",
+      "e12-l03-q1",
+      "e12-l04-q1",
+      "e12-l05-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e12-l01",
+      "unitId": "e12",
+      "order": 0,
+      "title": "Normativa bàsica de la flora protegida",
+      "minutes": 4,
+      "cards": [
+        "**La flora protegida es regula en quatre**\n\nLa flora protegida es regula en **quatre marcs**: **internacional** (CITES, Berna), **europeu** (Reglament 338/97, Directiva d'hàbitats 92/43/CEE), **estatal** (Llei 42/2007 del patrimoni natural i de la biodiversitat) i **autonòmic** (Decret 172/2008).\nLa **Llista d'espècies silvestres en règim de protecció especial** (Reial decret 139/2011) prohibeix **recollir, tallar, mutilar, arrencar o destruir** intencionadament les espècies a la natura, i també posseir, transportar, vendre, importar o exportar exemplars o restes, llevat de casos controlats beneficiosos per a la conservació.\nEl **Codi penal (art. 332)** tipifica com a delicte qui, contravenint les lleis, tali, arrenqui, recol·lecti, adquireixi, posseeixi o destrueixi espècies protegides de flora silvestre (o en trafiqui), fins i tot per imprudència greu."
+      ],
+      "keyPoints": [
+        "La flora protegida es regula en quatre marcs: internacional, europeu, estatal i autonòmic.",
+        "Marc estatal: Llei 42/2007 del patrimoni natural i de la biodiversitat.",
+        "La Llista d'espècies silvestres en règim de protecció especial (RD 139/2011) prohibeix recollir, tallar o destruir.",
+        "El Codi penal (art. 332) tipifica com a delicte les conductes contra flora protegida."
+      ],
+      "examTraps": [
+        "No confondre la Llista (protecció especial) amb el Catàleg d'espècies amenaçades.",
+        "Les prohibicions s'apliquen a totes les fases del cicle biològic."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e12-c001",
+          "heading": "12.1. Normativa bàsica de la flora protegida"
+        },
+        {
+          "chunkId": "e12-c002",
+          "heading": "12.1.2. Llista d’espècies silvestres en règim de protecció especial"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e12-l01-q1",
+        "e12-l01-q2",
+        "e12-l01-q4",
+        "e12-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e12-l02",
+      "unitId": "e12",
+      "order": 1,
+      "title": "Catàleg de flora amenaçada de Catalunya",
+      "minutes": 4,
+      "cards": [
+        "**El Decret 172/2008, de 26 d'agost, crea**\n\nEl **Decret 172/2008, de 26 d'agost**, crea el **Catàleg de flora amenaçada de Catalunya** i cataloga les espècies i subespècies amenaçades en les categories **\"en perill d'extinció\"** i **\"vulnerables\"**, segons el seu estat de conservació i grau d'amenaça.\nEl Catàleg estableix les **mesures de conservació**: **plans de recuperació** per a les espècies en perill d'extinció i **plans de conservació** per a les vulnerables, amb procediments *in situ* i *ex situ*.\nLes infraccions es sancionen segons la **Llei 42/2007**, sense perjudici de la reparació del dany. Les noves espècies catalogades a l'Estat passen al Catàleg amb categoria equivalent."
+      ],
+      "keyPoints": [
+        "El Decret 172/2008 crea el Catàleg de flora amenaçada de Catalunya.",
+        "Categories: en perill d'extinció i vulnerable.",
+        "Cal plans de recuperació (en perill) i plans de conservació (vulnerables).",
+        "Les infraccions es sancionen segons la Llei 42/2007."
+      ],
+      "examTraps": [
+        "No confondre el Catàleg de Catalunya (Decret 172/2008) amb el Catàleg espanyol (RD 139/2011).",
+        "Plans de recuperació (en perill) ≠ plans de conservació (vulnerables)."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e12-c006",
+          "heading": "12.2.1. Introducció"
+        },
+        {
+          "chunkId": "e12-c007",
+          "heading": "12.2.5. Mesures de conservació d’espècies catalogades"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e12-l02-q1",
+        "e12-l02-q2",
+        "e12-l02-q4",
+        "e12-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e12-l03",
+      "unitId": "e12",
+      "order": 2,
+      "title": "Prohibicions i autoritzacions",
+      "minutes": 4,
+      "cards": [
+        "**La catalogació com a espècie amenaçada comporta**\n\nLa catalogació com a espècie amenaçada comporta la **prohibició** de tallar, arrencar, recollir, destruir i comercialitzar els exemplars i les seves llavors o restes.\nAquestes prohibicions poden restar sense efecte mitjançant **resolució motivada** del director general competent, per a actuacions de **conservació, recuperació, reproducció, reintroducció, educació ambiental o recerca**, incloent l'intercanvi de material genètic entre institucions científiques.\nAmb autorització prèvia, si no hi ha altra solució satisfactòria i sense perjudicar el manteniment en estat de conservació favorable, es poden autoritzar actuacions. L'autorització ha de ser **pública i motivada** i especificar l'objectiu, les espècies, els mitjans i les mesures de control."
+      ],
+      "keyPoints": [
+        "La catalogació prohibeix tallar, arrencar, recol·lecció i comerç d'espècies amenaçades.",
+        "Les prohibicions poden restar sense efecte per resolució motivada (conservació, recerca, educació).",
+        "Cal autorització prèvia si no hi ha altra solució i no es perjudica la conservació.",
+        "Les autoritzacions han de ser públiques i motivades."
+      ],
+      "examTraps": [
+        "No confondre les prohibicions generals amb les excepcions autoritzades per a la conservació.",
+        "Les autoritzacions han d'especificar objectiu, espècies, mitjans i mesures de control."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e12-c008",
+          "heading": "12.3.2. Autoritzacions"
+        },
+        {
+          "chunkId": "e12-c009",
+          "heading": "12.3.2. Autoritzacions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e12-l03-q1",
+        "e12-l03-q2",
+        "e12-l03-q4",
+        "e12-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e12-l04",
+      "unitId": "e12",
+      "order": 3,
+      "title": "Arbres monumentals i arbredes",
+      "minutes": 4,
+      "cards": [
+        "**Són arbres monumentals els exemplars que, per**\n\nSón **arbres monumentals** els exemplars que, per mides excepcionals, edat, història o particularitat científica, mereixen protecció. Es declaren per **ordre del departament competent** en matèria d'espais naturals, d'ofici o a petició dels propietaris.\nEls arbres declarats monumentals són **protegits**: es prohibeix **tallar-los i arrencar-los** totalment o parcial, i **danyar-los per qualsevol mitjà**. Els tractaments silvícoles o fitosanitaris requereixen autorització prèvia.\nTambé es poden declarar **arbres d'interès comarcal** (acord del consell comarcal) o **d'interès local** (acord de l'ajuntament), amb la mateixa protecció. Les **arbredes** monumentals, d'interès comarcal o local també es poden declarar i protegir."
+      ],
+      "keyPoints": [
+        "Els arbres monumentals es declaren per ordre del departament competent.",
+        "Són protegits: es prohibeix tallar-los, arrencar-los o danyar-los.",
+        "També es poden declarar arbres d'interès comarcal (consell comarcal) o local (ajuntament).",
+        "Les arbredes monumentals també es poden declarar i protegir."
+      ],
+      "examTraps": [
+        "No confondre arbre monumental (departament) amb interès comarcal (consell) o local (ajuntament).",
+        "La protecció prohibeix tallar, arrencar o danyar per qualsevol mitjà."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e12-c010",
+          "heading": "12.4.1. Arbres monumentals"
+        },
+        {
+          "chunkId": "e12-c012",
+          "heading": "12.4.3. Arbredes monumentals, d’interès local o comarcal"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e12-l04-q1",
+        "e12-l04-q2",
+        "e12-l04-q4",
+        "e12-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e12-l05",
+      "unitId": "e12",
+      "order": 4,
+      "title": "Oliveres monumentals i verd nadalenc",
+      "minutes": 4,
+      "cards": [
+        "**La Llei 6/2020, del 18 de juny**\n\nLa **Llei 6/2020, del 18 de juny**, protegeix les **oliveres i oliverars monumentals**. És **olivera monumental** la que té un perímetre de tronc igual o superior a **350 cm** a 130 cm del sòl, o una edat igual o superior a **350 anys**. Es prohibeix arrencar-les, trasplantar-les i comercialitzar-les.\nEl **verd nadalenc** (arbres de Nadal) es comercialitza tallat, a arrel nua, amb pa de terra reduït o amb pa de terra. Es classifiquen en **categoria 1a** (conicitat 50-60%) i **categoria 2a** (conicitat 30-50%). El **teix** i el **boix grèvol** no es poden comercialitzar com a arbre de Nadal."
+      ],
+      "keyPoints": [
+        "Les oliveres monumentals es protegeixen per la Llei 6/2020.",
+        "Olivera monumental: perímetre de tronc ≥350 cm a 130 cm del sòl o edat ≥350 anys.",
+        "Es prohibeix arrencar-les, trasplantar-les i comercialitzar-les.",
+        "Els arbres de Nadal es comercialitzen tallats, a arrel nua o amb pa de terra (categories 1a i 2a)."
+      ],
+      "examTraps": [
+        "No confondre l'olivera monumental (≥350 cm) amb altres arbres monumentals.",
+        "El teix i el boix grèvol no es poden comercialitzar com a arbre de Nadal."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e12-c013",
+          "heading": "12.4.4. Oliveres i oliverars monumentals"
+        },
+        {
+          "chunkId": "e12-c016",
+          "heading": "12.4.5. Verd nadalenc"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e12-l05-q1",
+        "e12-l05-q2",
+        "e12-l05-q4",
+        "e12-l05-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e12-l01-q1",
+      "lessonId": "e12-l01",
+      "stem": "Quin és el marc estatal de protecció de la flora?",
+      "options": [
+        "A) La Llei 42/2007 del patrimoni natural i de la biodiversitat",
+        "B) La Llei 39/2015",
+        "C) El Reglament d'armes",
+        "D) La Llei 6/1988"
+      ],
+      "correct": 0,
+      "explanation": "La Llei estatal 42/2007, de 13 de desembre, del patrimoni natural i de la biodiversitat és el marc jurídic bàsic estatal.",
+      "sourceChunkId": "e12-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l01-q2",
+      "lessonId": "e12-l01",
+      "stem": "Què prohibeix la Llista d'espècies en règim de protecció especial?",
+      "options": [
+        "A) Recollir, tallar o destruir les espècies",
+        "B) Protegir-les",
+        "C) Reintroduir-les",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La inclusió a la Llista prohibeix recollir, tallar, mutilar, arrencar o destruir les espècies, i posseir, transportar, vendre o comerciar amb exemplars o restes.",
+      "sourceChunkId": "e12-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l01-q4",
+      "lessonId": "e12-l01",
+      "stem": "Quin article del Codi penal tipifica els delictes contra la flora protegida?",
+      "options": [
+        "A) L'article 332",
+        "B) L'article 319",
+        "C) L'article 326",
+        "D) L'article 351"
+      ],
+      "correct": 0,
+      "explanation": "L'article 332 del Codi penal tipifica com a delicte les conductes contra espècies protegides de flora silvestre.",
+      "sourceChunkId": "e12-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l01-q3",
+      "lessonId": "e12-l01",
+      "stem": "Quants marcs normatius regulen la flora protegida?",
+      "options": [
+        "A) Quatre (internacional, europeu, estatal i autonòmic)",
+        "B) Dos",
+        "C) Un",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Hi ha quatre marcs: internacional, europeu, estatal i autonòmic.",
+      "sourceChunkId": "e12-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l02-q1",
+      "lessonId": "e12-l02",
+      "stem": "Quina norma crea el Catàleg de flora amenaçada de Catalunya?",
+      "options": [
+        "A) El Decret 172/2008",
+        "B) La Llei 39/2015",
+        "C) El RD 137/1993",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 172/2008, de 26 d'agost, crea el Catàleg de flora amenaçada de Catalunya.",
+      "sourceChunkId": "e12-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l02-q2",
+      "lessonId": "e12-l02",
+      "stem": "Quines categories té el Catàleg?",
+      "options": [
+        "A) En perill d'extinció i vulnerable",
+        "B) Greu i lleu",
+        "C) Protegida i lliure",
+        "D) Autòctona i introduïda"
+      ],
+      "correct": 0,
+      "explanation": "Les espècies es classifiquen en \"en perill d'extinció\" i \"vulnerables\".",
+      "sourceChunkId": "e12-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l02-q4",
+      "lessonId": "e12-l02",
+      "stem": "Quin pla correspon a una espècie vulnerable?",
+      "options": [
+        "A) Pla de conservació",
+        "B) Pla de recuperació",
+        "C) Cap",
+        "D) Pla de caça"
+      ],
+      "correct": 0,
+      "explanation": "Per a les espècies vulnerables s'han d'aprovar plans de conservació; per a les en perill d'extinció, plans de recuperació.",
+      "sourceChunkId": "e12-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l02-q3",
+      "lessonId": "e12-l02",
+      "stem": "Com es sancionen les infraccions del Decret 172/2008?",
+      "options": [
+        "A) Segons la Llei 42/2007",
+        "B) Segons el Codi civil",
+        "C) No es sancionen",
+        "D) Segons el Reglament d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Les infraccions es sancionen d'acord amb la Llei estatal 42/2007, sense perjudici de la reparació del dany.",
+      "sourceChunkId": "e12-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l03-q1",
+      "lessonId": "e12-l03",
+      "stem": "Què comporta catalogar una espècie com a amenaçada?",
+      "options": [
+        "A) La prohibició de tallar, arrencar i comercialitzar",
+        "B) Res",
+        "C) La protecció permesa",
+        "D) La venda lliure"
+      ],
+      "correct": 0,
+      "explanation": "La catalogació comporta la prohibició de tallar, arrencar, recollir, destruir i comercialitzar els exemplars i les seves restes.",
+      "sourceChunkId": "e12-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l03-q2",
+      "lessonId": "e12-l03",
+      "stem": "Com poden restar sense efecte les prohibicions?",
+      "options": [
+        "A) Per resolució motivada (conservació, recerca, educació)",
+        "B) Mai",
+        "C) Per acord verbal",
+        "D) Per decisió del jutge"
+      ],
+      "correct": 0,
+      "explanation": "Les prohibicions poden restar sense efecte mitjançant resolució motivada del director general competent, per a actuacions de conservació, recuperació, recerca o educació.",
+      "sourceChunkId": "e12-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l03-q4",
+      "lessonId": "e12-l03",
+      "stem": "Com ha de ser l'autorització?",
+      "options": [
+        "A) Pública i motivada",
+        "B) Verbal",
+        "C) Secretа",
+        "D) Sense requisits"
+      ],
+      "correct": 0,
+      "explanation": "L'autorització ha de ser pública, motivada i especificar l'objectiu, les espècies, els mitjans i les mesures de control.",
+      "sourceChunkId": "e12-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l03-q3",
+      "lessonId": "e12-l03",
+      "stem": "Què cal per autoritzar una actuació excepcional?",
+      "options": [
+        "A) Que no hi hagi altra solució i no es perjudiqui la conservació",
+        "B) Res",
+        "C) Només el permís d'armes",
+        "D) Una declaració verbal"
+      ],
+      "correct": 0,
+      "explanation": "Cal autorització prèvia si no hi ha cap altra solució satisfactòria i sense perjudicar el manteniment en estat de conservació favorable de les poblacions.",
+      "sourceChunkId": "e12-c008",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l04-q1",
+      "lessonId": "e12-l04",
+      "stem": "Qui declara un arbre monumental?",
+      "options": [
+        "A) El departament competent en espais naturals",
+        "B) L'Ajuntament",
+        "C) El jutge",
+        "D) La Generalitat"
+      ],
+      "correct": 0,
+      "explanation": "La declaració d'arbres monumentals es fa per una ordre del departament competent en matèria d'espais naturals.",
+      "sourceChunkId": "e12-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l04-q2",
+      "lessonId": "e12-l04",
+      "stem": "Què implica la protecció d'un arbre monumental?",
+      "options": [
+        "A) Prohibició de tallar-lo, arrencar-lo o danyar-lo",
+        "B) Res",
+        "C) La venda permesa",
+        "D) La tala controlada"
+      ],
+      "correct": 0,
+      "explanation": "La protecció implica la prohibició de tallar-los i arrencar-los totalment o parcial, i de danyar-los per qualsevol mitjà.",
+      "sourceChunkId": "e12-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l04-q4",
+      "lessonId": "e12-l04",
+      "stem": "Qui declara un arbre d'interès local?",
+      "options": [
+        "A) L'ajuntament",
+        "B) El consell comarcal",
+        "C) El departament",
+        "D) El jutge"
+      ],
+      "correct": 0,
+      "explanation": "La declaració d'arbres d'interès local es fa per un acord de l'ajuntament; la d'interès comarcal, pel consell comarcal.",
+      "sourceChunkId": "e12-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l04-q3",
+      "lessonId": "e12-l04",
+      "stem": "Què són les arbredes monumentals?",
+      "options": [
+        "A) Conjunts d'arbres protegits per mides, edat o particularitat",
+        "B) Un tipus de forest catalogada",
+        "C) Un verd nadalenc",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Les arbredes monumentals són conjunts o bosquets que, per particularitat científica, història, mides o edat, mereixen mesures de protecció.",
+      "sourceChunkId": "e12-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l05-q1",
+      "lessonId": "e12-l05",
+      "stem": "Quina llei protegeix les oliveres monumentals?",
+      "options": [
+        "A) La Llei 6/2020",
+        "B) La Llei 39/2015",
+        "C) El Decret 172/2008",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 6/2020, del 18 de juny, de protecció, conservació i posada en valor de les oliveres i els oliverars monumentals.",
+      "sourceChunkId": "e12-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l05-q2",
+      "lessonId": "e12-l05",
+      "stem": "Quan és una olivera monumental?",
+      "options": [
+        "A) Perímetre ≥350 cm a 130 cm del sòl o edat ≥350 anys",
+        "B) Perímetre ≥100 cm",
+        "C) Edat ≥50 anys",
+        "D) Qualsevol olivera"
+      ],
+      "correct": 0,
+      "explanation": "És olivera monumental la que té un perímetre de tronc igual o superior a 350 centímetres a 130 cm del sòl, o una edat igual o superior a 350 anys.",
+      "sourceChunkId": "e12-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l05-q4",
+      "lessonId": "e12-l05",
+      "stem": "Quin d'aquests no es pot comercialitzar com a arbre de Nadal?",
+      "options": [
+        "A) El teix",
+        "B) L'avet",
+        "C) El pi",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "El teix (Taxus baccata) i el boix grèvol no es poden comercialitzar com a arbre de Nadal.",
+      "sourceChunkId": "e12-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e12-l05-q3",
+      "lessonId": "e12-l05",
+      "stem": "Què es prohibeix amb les oliveres monumentals?",
+      "options": [
+        "A) Arrencar-les, trasplantar-les i comercialitzar-les",
+        "B) Protegir-les",
+        "C) Catalogar-les",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "S'ha de prohibir explícitament l'extracció i la comercialització de les oliveres monumentals, i no es poden moure del lloc on han arrelat.",
+      "sourceChunkId": "e12-c013",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
