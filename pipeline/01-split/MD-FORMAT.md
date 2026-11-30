@@ -58,5 +58,7 @@ Explicació: Per què B és correcta i per què falla el distractor més temptad
 - `## Preguntes` introdueix el bloc de preguntes.
 - `### <qid>` = una pregunta: línia d'enunciat, 4 opcions `- X) ...`, `Correcta: <ltra>`
   i `Explicació: ...`.
-- Les targetes es divideixen en frases curtes; una idea per targeta.
+- Les targetes es divideixen **per sentit** (no per longitud): una idea completa
+  per targeta, llistes senceres amb la frase que les introdueix, sense tallar a
+  mitja frase/parèntesi/decimal. Vegeu `pipeline/prompts/P4-lessons.md`.
 - Tot en **català**. Fidelitat estricta a la guia; cites d'origen obligatòries.

@@ -7,6 +7,9 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
+// Algoritme de divisió per SENTIT (compartit amb el re-segmentador).
+// @ts-ignore -- mòdul .mjs sense tipus
+import { toBlocks, groupCards, makeTitle } from './resegment.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const PIPELINE = resolve(__dirname, '..');
@@ -14,20 +17,10 @@ const ROOT = resolve(PIPELINE, '..');
 const UNITS = resolve(ROOT, 'content/units');
 const OUT = resolve(ROOT, 'source/clases');
 
+/** Divideix el summaryMd en targetes per sentit (no per longitud). */
 function splitCards(md: string): string[] {
-  const paras = md.split(/\n\s*\n/).map((s) => s.trim()).filter(Boolean);
-  const cards: string[] = [];
-  for (const p of paras) {
-    if (p.length <= 600) { cards.push(p); continue; }
-    const sents = p.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [p];
-    let buf = '';
-    for (const s of sents) {
-      if ((buf + ' ' + s).length > 500 && buf) { cards.push(buf.trim()); buf = s.trim(); }
-      else buf += (buf ? ' ' : '') + s.trim();
-    }
-    if (buf.trim()) cards.push(buf.trim());
-  }
-  return cards;
+  const blocks = toBlocks(md);
+  return groupCards(blocks).map((b) => `**${makeTitle(b)}**\n\n${b}`);
 }
 
 mkdirSync(OUT, { recursive: true });

@@ -227,6 +227,31 @@ class _ClassScreenState extends State<ClassScreen> {
     );
   }
 
+  /// Renderitza una targeta: si comença amb un títol en negreta (`**Títol**` i
+  /// línia en blanc), el mostra com a capçalera; si no, el text sencer.
+  Widget _cardContent(BuildContext context, String card) {
+    final base = Theme.of(context).textTheme.titleMedium?.copyWith(height: 1.5) ??
+        const TextStyle(fontSize: 18);
+    final m = RegExp(r'^\*\*([^*]+)\*\*\s*\n+(.*)$', dotAll: true).firstMatch(card);
+    if (m != null) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            m.group(1)!,
+            style: Theme.of(context)
+                .textTheme
+                .titleLarge
+                ?.copyWith(fontWeight: FontWeight.w800, height: 1.25),
+          ),
+          const SizedBox(height: 12),
+          mdText(m.group(2)!.trim(), base),
+        ],
+      );
+    }
+    return mdText(card, base);
+  }
+
   Widget _buildReading(BuildContext context) {
     final total = widget.lesson.cards.length;
     return Column(
@@ -261,8 +286,7 @@ class _ClassScreenState extends State<ClassScreen> {
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
                 child: Padding(
                   padding: const EdgeInsets.all(24),
-                  child: mdText(widget.lesson.cards[i],
-                      Theme.of(context).textTheme.titleMedium?.copyWith(height: 1.5) ?? const TextStyle(fontSize: 18)),
+                  child: _cardContent(context, widget.lesson.cards[i]),
                 ),
               ),
             ),
