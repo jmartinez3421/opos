@@ -1,0 +1,654 @@
+{
+  "unit": {
+    "id": "e18",
+    "block": "especific",
+    "title": "Residus: competències i definicions",
+    "officialTopics": [],
+    "lessonIds": [
+      "e18-l01",
+      "e18-l02",
+      "e18-l03",
+      "e18-l04",
+      "e18-l05",
+      "e18-l06"
+    ],
+    "reviewQuestionIds": [
+      "e18-l01-q1",
+      "e18-l02-q1",
+      "e18-l03-q1",
+      "e18-l04-q1",
+      "e18-l05-q1",
+      "e18-l06-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e18-l01",
+      "unitId": "e18",
+      "order": 0,
+      "title": "Residus: competències i definicions",
+      "minutes": 4,
+      "cards": [
+        "**Residu: qualsevol substància o objecte de què**\n\n**Residu:** qualsevol substància o objecte de què el seu posseïdor es desprèn o té la intenció o l'obligació de desprendre-se'n (Decret legislatiu 1/2009). La classificació i la codificació es fan segons la Llista europea de residus (codis LER).\nL'**article 149 CE** atribueix a l'Estat la legislació bàsica de protecció del medi ambient; l'**article 144 EAC** atribueix a la Generalitat la competència compartida i les normes addicionals. Les competències de la Generalitat en residus corresponen a l'**Agència de Residus de Catalunya (ARC)**.\n**Residus municipals:** els generats en domicilis, comerços, oficines i serveis, i els assimilables (neteja de vies, animals domèstics morts, mobles abandonats, enderrocs d'obres menors). **Residus industrials:** els resultants d'un procés de fabricació, transformació, consum o neteja que no són municipals."
+      ],
+      "keyPoints": [
+        "Residu: substància o objecte de què el posseïdor es desprèn o té intenció/obligació de desprendre-se'n.",
+        "Competència: Estat (legislació bàsica medi ambient) i Generalitat (normes addicionals, art. 144 EAC).",
+        "L'Agència de Residus de Catalunya (ARC) exerceix les competències de la Generalitat.",
+        "La Llei catalana de residus és el Decret legislatiu 1/2009."
+      ],
+      "examTraps": [
+        "No confondre residu municipal (domicilis/comerços) amb industrial (procés de fabricació).",
+        "Les competències de residus a Catalunya corresponen a l'ARC."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e18-c001",
+          "heading": "18.1. Residus: residus municipals i residus industrials"
+        },
+        {
+          "chunkId": "e18-c002",
+          "heading": "18.1.2. Definicions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e18-l01-q1",
+        "e18-l01-q2",
+        "e18-l01-q4",
+        "e18-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e18-l02",
+      "unitId": "e18",
+      "order": 1,
+      "title": "Obligacions, classificació i gestió municipal",
+      "minutes": 4,
+      "cards": [
+        "**Les persones productores i posseïdores poden gestionar**\n\nLes persones productores i posseïdores poden **gestionar directament** els residus o **lliurar-los a una persona gestora autoritzada**. Han de garantir-ne la gestió conforme a la normativa i **fer-se càrrec dels costos**.\nLes productores han d'aplicar **tecnologies** que permetin reduir la producció de residus i aprofitar els materials. La **classificació** (perillosos P / no perillosos NP) i la codificació (LER) són responsabilitat de la persona productora o posseïdora.\nLa **gestió dels residus municipals** és competència pròpia del **municipi** (recollida selectiva, transport, valorització i disposició). Els municipis de **més de 5.000 habitants** han d'establir el servei de **deixalleria**."
+      ],
+      "keyPoints": [
+        "Les productores poden gestionar els residus o lliurar-los a un gestor autoritzat.",
+        "Han de fer-se càrrec dels costos i aplicar tecnologies de reducció.",
+        "La gestió municipal és competència del municipi (recollida, transport, valorització).",
+        "Els municipis >5.000 hab. han d'establir deixalleria."
+      ],
+      "examTraps": [
+        "No confondre productor (inicial) amb posseïdor (qui els té sense ser gestor).",
+        "La gestió dels residus municipals és competència pròpia del municipi."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e18-c003",
+          "heading": "18.1.3. Obligacions de les persones productores o posseïdores de residus"
+        },
+        {
+          "chunkId": "e18-c010",
+          "heading": "18.1.16. Gestió dels residus municipals"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e18-l02-q1",
+        "e18-l02-q2",
+        "e18-l02-q4",
+        "e18-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e18-l03",
+      "unitId": "e18",
+      "order": 2,
+      "title": "Vehicles fora d'ús",
+      "minutes": 3,
+      "cards": [
+        "**Vehicle fora d'ús: vehicle de motor que**\n\n**Vehicle fora d'ús:** vehicle de motor que esdevé **residu** perquè és abandonat o perquè el posseïdor se'n desprèn o té intenció/obligació de desprendre-se'n. Es **presumeix abandonat** quan transcorrin més de 2 mesos des que es diposita després de la retirada, o quan romangui estacionat més d'un mes amb desperfectes que impedeixin el desplaçament.\nEls **gestors de vehicles fora d'ús** han de complir condicions tècniques: tanca perimetral opaca, xarxes d'aigües residuals, zones pavimentades i zones de descontaminació sota cobert amb dipòsits estancs.\nLa **descontaminació** és el tractament obligatori previ a l'emmagatzematge o reciclatge, consistent en la separació i retirada dels components i líquids contaminants."
+      ],
+      "keyPoints": [
+        "Vehicle fora d'ús: vehicle de motor que esdevé residu (abandonat o després del posseïdor).",
+        "Es presumeix abandonat després de 2 mesos dipositat o 1 mes estacionat amb desperfectes.",
+        "Els gestors han de complir condicions tècniques (tanca, aigües, zones pavimentades).",
+        "La descontaminació és obligatòria abans del reciclatge."
+      ],
+      "examTraps": [
+        "No confondre vehicle abandonat (presumpció) amb vehicle fora d'ús (residu).",
+        "La descontaminació és un tractament obligatori previ."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e18-c011",
+          "heading": "18.2.2. Definicions"
+        },
+        {
+          "chunkId": "e18-c012",
+          "heading": "18.2.4. Instal·lacions de gestió dels vehicles fora d’ús"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e18-l03-q1",
+        "e18-l03-q2",
+        "e18-l03-q4",
+        "e18-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e18-l04",
+      "unitId": "e18",
+      "order": 4,
+      "title": "Pneumàtics fora d'ús",
+      "minutes": 3,
+      "cards": [
+        "**Un pneumàtic fora d'ús és el pneumàtic**\n\nUn **pneumàtic fora d'ús** és el pneumàtic convertit en residu. Té dos orígens: el que es genera en el **desballestament** d'un vehicle fora d'ús i el **pneumàtic de reposició** (el posat al mercat per reemplaçar els usats).\nEl **Reial decret 1619/2005** atribueix la responsabilitat de la gestió correcta als **responsables de la posada al mercat** (fabricants, importadors o adquirents a la UE). Prohibeix l'eliminació de pneumàtics trossejats en dipòsits controlats des de juliol de 2006.\nQueden exclosos del RD 1619/2005 els **pneumàtics de bicicleta** i els procedents de la descontaminació de vehicles al final de la seva vida útil (regulats pel RD 265/2021)."
+      ],
+      "keyPoints": [
+        "Pneumàtic fora d'ús: pneumàtic convertit en residu.",
+        "Dos orígens: desballestament de vehicle i pneumàtic de reposició.",
+        "El RD 1619/2005 atribueix la responsabilitat als posadors al mercat (fabricants, importadors).",
+        "Es prohibeix eliminar pneumàtics trossejats en dipòsits controlats des de 2006."
+      ],
+      "examTraps": [
+        "No confondre pneumàtic de reposició (posat al mercat) amb pneumàtic de desballestament.",
+        "Els pneumàtics de bicicleta queden exclosos del RD 1619/2005."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e18-c013",
+          "heading": "18.3.1. Regulació"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e18-l04-q1",
+        "e18-l04-q2",
+        "e18-l04-q4",
+        "e18-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e18-l05",
+      "unitId": "e18",
+      "order": 5,
+      "title": "Residus de construcció i demolició",
+      "minutes": 4,
+      "cards": [
+        "**La producció i gestió dels residus de**\n\nLa producció i gestió dels residus de **construcció i demolició** es fa d'acord amb el **Decret 89/2010, de 29 de juny (PROGROC)**, que regula la producció i gestió i el cànon sobre la deposició controlada.\nLa persona productora ha d'incloure un **estudi de gestió** al projecte i dipositar **11 €/tona** (mínim 150 €) per garantir la gestió. Ha de separar els residus per tipus i lliurar-los a un gestor autoritzat.\nQueden excloses les **terres i pedres no contaminades** reutilitzades a la mateixa obra (si es preveu a l'estudi de gestió). Les **obres menors** de reparació domiciliària es regeixen per les ordenances municipals."
+      ],
+      "keyPoints": [
+        "Els residus de construcció i demolició es regeixen pel Decret 89/2010 (PROGROC).",
+        "La productora ha d'incloure un estudi de gestió i dipositar 11 €/tona (mín. 150 €).",
+        "Cal separar els residus per tipus i lliurar-los a un gestor autoritzat.",
+        "Les obres menors es regeixen per les ordenances municipals."
+      ],
+      "examTraps": [
+        "No confondre el dipòsit (11 €/tona, mín. 150 €) amb altres taxes.",
+        "Les terres i pedres no contaminades reutilitzades a la mateixa obra queden excloses."
+      ],
+      "coversTopics": [
+        3
+      ],
+      "sources": [
+        {
+          "chunkId": "e18-c014",
+          "heading": "18.4.1. Introducció"
+        },
+        {
+          "chunkId": "e18-c016",
+          "heading": "18.4.3. Obligacions de la persona productora"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e18-l05-q1",
+        "e18-l05-q2",
+        "e18-l05-q4",
+        "e18-l05-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e18-l06",
+      "unitId": "e18",
+      "order": 6,
+      "title": "Dejeccions ramaderes",
+      "minutes": 4,
+      "cards": [
+        "**A Catalunya, les dejeccions ramaderes es regulen**\n\nA Catalunya, les **dejeccions ramaderes** es regulen pel **Decret 153/2019, de 3 de juliol**, de gestió de la fertilització del sòl i de les dejeccions ramaderes i d'aprovació del programa d'actuació a les zones vulnerables per nitrats d'origen agrari.\nLes explotacions i centres han de disposar d'un **pla de gestió de dejeccions** que reculli la destinació i la capacitat per fer una gestió correcta. Els **centres de gestió** han de tenir una **base agrícola suficient** i el pla aprovat.\nEl Decret té per objecte reduir i prevenir la **contaminació per nitrats** d'origen agrari i regular la fertilització. Queden excloses les explotacions apícoles i helicícoles i les instal·lacions d'educació/investigació (amb exempció)."
+      ],
+      "keyPoints": [
+        "Les dejeccions ramaderes es regulen pel Decret 153/2019 (fertilització i zones vulnerables).",
+        "Cal un pla de gestió de dejeccions per a cada explotació o centre.",
+        "Els centres de gestió han de tenir base agrícola suficient i pla de gestió.",
+        "Es limita la contaminació per nitrats d'origen agrari."
+      ],
+      "examTraps": [
+        "No confondre dejeccions ramaderes (excrements del bestiar) amb residus municipals.",
+        "El Decret 153/2019 regula la fertilització i les zones vulnerables."
+      ],
+      "coversTopics": [
+        4
+      ],
+      "sources": [
+        {
+          "chunkId": "e18-c018",
+          "heading": "18.5.2. Àmbit d’aplicació de la regulació"
+        },
+        {
+          "chunkId": "e18-c023",
+          "heading": "18.5.8. Centres de gestió de dejeccions ramaderes"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e18-l06-q1",
+        "e18-l06-q2",
+        "e18-l06-q4",
+        "e18-l06-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e18-l01-q1",
+      "lessonId": "e18-l01",
+      "stem": "Què és un residu?",
+      "options": [
+        "A) Substància o objecte de què el posseïdor es desprèn o té intenció/obligació de desprendre-se'n",
+        "B) Només les escombraries",
+        "C) Només els industrials",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El Decret legislatiu 1/2009 defineix residu com qualsevol substància o objecte de què el posseïdor es desprèn o té la intenció o l'obligació de desprendre-se'n.",
+      "sourceChunkId": "e18-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l01-q2",
+      "lessonId": "e18-l01",
+      "stem": "Qui exerceix les competències de residus de la Generalitat?",
+      "options": [
+        "A) L'Agència de Residus de Catalunya (ARC)",
+        "B) L'Ajuntament",
+        "C) El Ministeri",
+        "D) La Diputació"
+      ],
+      "correct": 0,
+      "explanation": "Les competències de la Generalitat en matèria de residus corresponen a l'Agència de Residus de Catalunya (ARC).",
+      "sourceChunkId": "e18-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l01-q4",
+      "lessonId": "e18-l01",
+      "stem": "Quina és la llei catalana de residus?",
+      "options": [
+        "A) El Decret legislatiu 1/2009",
+        "B) La Llei 39/2015",
+        "C) El Decret 184/2022",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "El Decret legislatiu 1/2009, de 21 de juliol, aprova el text refós de la Llei reguladora dels residus.",
+      "sourceChunkId": "e18-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l01-q3",
+      "lessonId": "e18-l01",
+      "stem": "Què són residus municipals?",
+      "options": [
+        "A) Els generats en domicilis, comerços, oficines i serveis",
+        "B) Només els industrials",
+        "C) Només els de construcció",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Són residus municipals els generats en domicilis, comerços, oficines i serveis, i els assimilables (neteja de vies, animals morts, enderrocs d'obres menors).",
+      "sourceChunkId": "e18-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l02-q1",
+      "lessonId": "e18-l02",
+      "stem": "Què poden fer les productores amb els residus?",
+      "options": [
+        "A) Gestionar-los o lliurar-los a un gestor autoritzat",
+        "B) Abandonar-los",
+        "C) Res",
+        "D) Cremar-los sempre"
+      ],
+      "correct": 0,
+      "explanation": "Poden gestionar directament els residus o lliurar-los a una persona gestora autoritzada per a la valorització o disposició.",
+      "sourceChunkId": "e18-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l02-q2",
+      "lessonId": "e18-l02",
+      "stem": "Qui és responsable de la classificació del residu?",
+      "options": [
+        "A) La persona productora o posseïdora",
+        "B) L'ARC",
+        "C) L'Ajuntament",
+        "D) El gestor"
+      ],
+      "correct": 0,
+      "explanation": "La classificació del residu és responsabilitat de la persona productora o posseïdora.",
+      "sourceChunkId": "e18-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l02-q4",
+      "lessonId": "e18-l02",
+      "stem": "Qui té la competència de gestió dels residus municipals?",
+      "options": [
+        "A) El municipi",
+        "B) L'Estat",
+        "C) La Generalitat",
+        "D) La comarca"
+      ],
+      "correct": 0,
+      "explanation": "La gestió dels residus municipals és una competència pròpia del municipi.",
+      "sourceChunkId": "e18-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l02-q3",
+      "lessonId": "e18-l02",
+      "stem": "Quin servei han d'establir els municipis >5.000 hab.?",
+      "options": [
+        "A) Deixalleria",
+        "B) Un jutjat",
+        "C) Una comissaria",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Els municipis de més de cinc mil habitants han d'establir el servei de deixalleria per a la recollida de residus especials i no especials.",
+      "sourceChunkId": "e18-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l03-q1",
+      "lessonId": "e18-l03",
+      "stem": "Què és un vehicle fora d'ús?",
+      "options": [
+        "A) Un vehicle de motor que esdevé residu",
+        "B) Un vehicle nou",
+        "C) Un vehicle en ús",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "És un vehicle de motor que esdevé residu perquè és abandonat o perquè el posseïdor se'n desprèn.",
+      "sourceChunkId": "e18-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l03-q2",
+      "lessonId": "e18-l03",
+      "stem": "Què és la descontaminació?",
+      "options": [
+        "A) El tractament obligatori previ a l'emmagatzematge o reciclatge",
+        "B) Una sanció",
+        "C) Un permís",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "La descontaminació és el tractament obligatori previ a l'emmagatzematge o reciclatge, consistent en separar i retirar els components i líquids contaminants.",
+      "sourceChunkId": "e18-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l03-q4",
+      "lessonId": "e18-l03",
+      "stem": "Quan es presumeix abandonat un vehicle?",
+      "options": [
+        "A) Transcorreguts 2 mesos des que es diposita o 1 mes estacionat amb desperfectes",
+        "B) Mai",
+        "C) Al cap d'un any",
+        "D) Al cap de 10 dies"
+      ],
+      "correct": 0,
+      "explanation": "Es presumeix l'abandonament quan transcorrin més de 2 mesos des que el vehicle es diposita després de la retirada, o quan romangui estacionat més d'un mes amb desperfectes.",
+      "sourceChunkId": "e18-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l03-q3",
+      "lessonId": "e18-l03",
+      "stem": "Què han de complir els gestors de vehicles fora d'ús?",
+      "options": [
+        "A) Condicions tècniques (tanca, aigües, zones pavimentades)",
+        "B) Res",
+        "C) Només el DNI",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Les instal·lacions han de complir condicions tècniques: tanca opaca, xarxes d'aigües, zones pavimentades i descontaminació sota cobert.",
+      "sourceChunkId": "e18-c011",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l04-q1",
+      "lessonId": "e18-l04",
+      "stem": "Què és un pneumàtic fora d'ús?",
+      "options": [
+        "A) Un pneumàtic convertit en residu",
+        "B) Un pneumàtic nou",
+        "C) Un pneumàtic en ús",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "És el pneumàtic que s'ha convertit en residu, per desballestament o per reposició.",
+      "sourceChunkId": "e18-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l04-q2",
+      "lessonId": "e18-l04",
+      "stem": "Qui és responsable de la gestió dels pneumàtics (RD 1619/2005)?",
+      "options": [
+        "A) Els posadors al mercat (fabricants, importadors)",
+        "B) El taller",
+        "C) El caçador",
+        "D) L'Ajuntament"
+      ],
+      "correct": 0,
+      "explanation": "El RD 1619/2005 atribueix la responsabilitat als responsables de la posada al mercat nacional dels pneumàtics.",
+      "sourceChunkId": "e18-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l04-q4",
+      "lessonId": "e18-l04",
+      "stem": "Què queda exclòs del RD 1619/2005?",
+      "options": [
+        "A) Els pneumàtics de bicicleta",
+        "B) Els de cotxe",
+        "C) Tots",
+        "D) Els de moto"
+      ],
+      "correct": 0,
+      "explanation": "No entren dins l'àmbit del RD 1619/2005 els pneumàtics de bicicleta.",
+      "sourceChunkId": "e18-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l04-q3",
+      "lessonId": "e18-l04",
+      "stem": "Què es prohibeix des de 2006?",
+      "options": [
+        "A) Eliminar pneumàtics trossejats en dipòsits controlats",
+        "B) Reciclar pneumàtics",
+        "C) Vendre pneumàtics",
+        "D) Importar pneumàtics"
+      ],
+      "correct": 0,
+      "explanation": "El RD 1619/2005 prohibeix l'eliminació dels pneumàtics trossejats en dipòsits controlats a partir del juliol del 2006.",
+      "sourceChunkId": "e18-c013",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l05-q1",
+      "lessonId": "e18-l05",
+      "stem": "Quina norma regula els residus de construcció?",
+      "options": [
+        "A) El Decret 89/2010 (PROGROC)",
+        "B) La Llei 39/2015",
+        "C) El RD 137/1993",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 89/2010, de 29 de juny, aprova el Programa de gestió de residus de la construcció de Catalunya (PROGROC).",
+      "sourceChunkId": "e18-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l05-q2",
+      "lessonId": "e18-l05",
+      "stem": "Quin dipòsit ha de fer la productora?",
+      "options": [
+        "A) 11 €/tona (mínim 150 €)",
+        "B) 100 €/tona",
+        "C) 1.000 €",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "El dipòsit es fixa en 11 €/tona de residus previstos, amb un mínim de 150 euros.",
+      "sourceChunkId": "e18-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l05-q4",
+      "lessonId": "e18-l05",
+      "stem": "Què queda exclòs del PROGROC?",
+      "options": [
+        "A) Les terres i pedres no contaminades reutilitzades a la mateixa obra",
+        "B) Els residus perillosos",
+        "C) Tots els residus",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Queden excloses les terres i pedres no contaminades reutilitzades a la mateixa obra o en una activitat de restauració, si es preveu a l'estudi de gestió.",
+      "sourceChunkId": "e18-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l05-q3",
+      "lessonId": "e18-l05",
+      "stem": "Qui estableix els requisits de les obres menors?",
+      "options": [
+        "A) Les ordenances municipals",
+        "B) L'Estat",
+        "C) La Unió Europea",
+        "D) El jutge"
+      ],
+      "correct": 0,
+      "explanation": "Les obligacions per a obres menors de construcció o reparació domiciliària queden subjectes als requisits que estableixin les entitats locals en les ordenances municipals.",
+      "sourceChunkId": "e18-c014",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l06-q1",
+      "lessonId": "e18-l06",
+      "stem": "Quina norma regula les dejeccions ramaderes a Catalunya?",
+      "options": [
+        "A) El Decret 153/2019",
+        "B) La Llei 39/2015",
+        "C) El Decret 89/2010",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 153/2019, de 3 de juliol, regula la gestió de la fertilització i de les dejeccions ramaderes i les zones vulnerables.",
+      "sourceChunkId": "e18-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l06-q2",
+      "lessonId": "e18-l06",
+      "stem": "Què han de tenir les explotacions i centres?",
+      "options": [
+        "A) Un pla de gestió de dejeccions",
+        "B) Res",
+        "C) Un permís d'armes",
+        "D) Una llicència de caça"
+      ],
+      "correct": 0,
+      "explanation": "Han de disposar d'un pla de gestió de dejeccions ramaderes que garanteixi la capacitat per fer una gestió correcta.",
+      "sourceChunkId": "e18-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l06-q4",
+      "lessonId": "e18-l06",
+      "stem": "Què queda exclòs del Decret 153/2019?",
+      "options": [
+        "A) Les explotacions apícoles i helicícoles",
+        "B) Les ramaderes",
+        "C) Les agrícoles",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "Només en queden exceptuades les explotacions apícoles i helicícoles i les instal·lacions d'educació/investigació amb exempció.",
+      "sourceChunkId": "e18-c018",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e18-l06-q3",
+      "lessonId": "e18-l06",
+      "stem": "Quin és l'objectiu del Decret 153/2019?",
+      "options": [
+        "A) Reduir la contaminació per nitrats d'origen agrari",
+        "B) Regular la caça",
+        "C) Cobrar taxes",
+        "D) Res"
+      ],
+      "correct": 0,
+      "explanation": "El Decret té per objecte regular la fertilització i reduir i prevenir la contaminació causada pels nitrats d'origen agrari.",
+      "sourceChunkId": "e18-c018",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
