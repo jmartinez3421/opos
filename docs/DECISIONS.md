@@ -147,3 +147,21 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   diverses classes. `source/clases/` és carpeta nova (els originals de `source/` no es toquen).
 - **Verificació**: APK debug instal·lat i arrencat a l'emulador; contingut i so empaquetats.
   `flutter analyze` net; `flutter test` 28/28.
+
+## Millora de navegació i comoditat (30/11/2026)
+
+- **Sessió persistet** (`ClassSession` al `Progress`): desa targeta actual, respostes,
+  pregunta i fase. Permet sortir i **retomar on ho vas deixar** (ofereix «Continuar» /
+  «Començar de nou» a l'entrada).
+- **Sortir d'una classe**: botó **X** a lectura i test + **back del sistema** (PopScope)
+  amb diàleg «Vols sortir de la classe? El progrés es guardarà» [Continuar]/[Sortir].
+- **Moure's entre targetes**: botó «Enrere» (desactivat a la 1a), lliscar en ambdós
+  sentits, **barra de progrés tappable** i **punts** per saltar a una targeta.
+- **Test**: «Pregunta X de Y» sempre visible, **«Tornar a la teoria»** sense perdre
+  respostes, **saltar** pregunta i tornar-hi al final, un cop respesa no es canvia però
+  es pot **reviscolar la explicació** (punts tappables).
+- **Pantalla final**: «Repetir errors», «Tornar a la classe», «Següent classe», «Inici».
+- **Comoditat**: àrees tàctils de 48 px (punts i botons), transicions inverses (PageView),
+  res destructiu sense confirmació, tot en català.
+- **Tests**: `class_session_test.dart` (round-trip de sessió i progrés). Total 30 tests.
+- **Nota**: cada lliçó = una classe; `source/clases/` intacte (no es canvia el format).

@@ -2,21 +2,33 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_state.dart';
 import '../../core/models.dart';
-import 'card_reader_screen.dart';
+import 'class_screen.dart';
 
-/// Pantalla d'entrada d'una classe: títol, nombre de targetes i progrés previ.
+/// Pantalla d'entrada d'una classe: títol, nombre de targetes, progrés previ i
+/// opció de continuar on es va deixar o començar de nou.
 class ClassEntryScreen extends StatelessWidget {
   const ClassEntryScreen({super.key, required this.appState, required this.unit, required this.lesson});
   final AppState appState;
   final Unit unit;
   final Lesson lesson;
 
+  void _open(BuildContext context, {bool fresh = false}) {
+    if (fresh) appState.clearSession(lesson.id);
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => ClassScreen(appState: appState, unit: unit, lesson: lesson),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final lp = appState.lp(lesson.id);
     final progress = lp.bestTotal > 0 ? lp.bestCorrect / lp.bestTotal : 0.0;
+    final resumable = appState.hasResumable(lesson.id);
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
+      appBar: AppBar(title: const Text('Classe')),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(24),
@@ -28,10 +40,7 @@ class ClassEntryScreen extends StatelessWidget {
                 child: Container(
                   width: 84,
                   height: 84,
-                  decoration: BoxDecoration(
-                    color: scheme.primaryContainer,
-                    shape: BoxShape.circle,
-                  ),
+                  decoration: BoxDecoration(color: scheme.primaryContainer, shape: BoxShape.circle),
                   child: Icon(Icons.menu_book, size: 40, color: scheme.onPrimaryContainer),
                 ),
               ),
@@ -60,14 +69,21 @@ class ClassEntryScreen extends StatelessWidget {
                 Text('${(progress * 100).round()}%'),
               ]),
               const Spacer(),
-              FilledButton(
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => CardReaderScreen(appState: appState, unit: unit, lesson: lesson),
-                  ),
+              if (resumable) ...[
+                FilledButton(
+                  onPressed: () => _open(context),
+                  child: const Text('Continuar on ho vas deixar'),
                 ),
-                child: Text(lp.attempts > 0 ? 'Torna a la classe' : 'Comença la classe'),
-              ),
+                const SizedBox(height: 8),
+                OutlinedButton(
+                  onPressed: () => _open(context, fresh: true),
+                  child: const Text('Començar de nou'),
+                ),
+              ] else
+                FilledButton(
+                  onPressed: () => _open(context, fresh: true),
+                  child: Text(lp.attempts > 0 ? 'Torna a la classe' : 'Comença la classe'),
+                ),
             ],
           ),
         ),

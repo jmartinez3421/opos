@@ -52,6 +52,40 @@ class AppState extends ChangeNotifier {
     return null;
   }
 
+  // ---- Sessió de classe (per sortir i retomar) ----
+
+  ClassSession? session(String lessonId) => progress.sessions[lessonId];
+
+  bool hasResumable(String lessonId) {
+    final s = progress.sessions[lessonId];
+    if (s == null || s.finished) return false;
+    if (s.phase != 'reading' && s.phase != 'test') return false;
+    return s.cardIndex > 0 || s.answeredCount > 0 || s.qIndex > 0;
+  }
+
+  /// Obté la sessió existent (si és vàlida) o en crea una de nova.
+  ClassSession startOrResume(Lesson lesson, int nQuestions) {
+    final existing = progress.sessions[lesson.id];
+    if (existing != null && !existing.finished && existing.answers.length == nQuestions) {
+      return existing;
+    }
+    final s = ClassSession(lessonId: lesson.id, answers: List<int?>.filled(nQuestions, null));
+    progress.sessions[lesson.id] = s;
+    return s;
+  }
+
+  Future<void> saveSession(ClassSession s) async {
+    progress.sessions[s.lessonId] = s;
+    notifyListeners();
+    await _persist();
+  }
+
+  Future<void> clearSession(String lessonId) async {
+    progress.sessions.remove(lessonId);
+    notifyListeners();
+    await _persist();
+  }
+
   // ---- Gamificació ----
 
   void _applyLeitner(String questionId, bool ok) {
@@ -125,6 +159,20 @@ class AppState extends ChangeNotifier {
     notifyListeners();
     await _persist();
     return QuizOutcome(stars: 0, passed: passed, correct: correct, total: total);
+  }
+
+  /// Reintenta només les preguntes fallades: actualitza caixes, racha i XP.
+  Future<QuizOutcome> completeRetry(List<Question> questions, List<bool> results) async {
+    final correct = _count(results);
+    final total = results.length;
+    for (var i = 0; i < questions.length && i < results.length; i++) {
+      _applyLeitner(questions[i].id, results[i]);
+    }
+    _touchStreak();
+    progress.xp += correct * 10;
+    notifyListeners();
+    await _persist();
+    return QuizOutcome(stars: 0, passed: isPassed(correct, total), correct: correct, total: total);
   }
 
   /// Completa una sessió de repàs espaciat (actualitza caixes, racha i XP).

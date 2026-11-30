@@ -71,11 +71,56 @@ class QuestionProgress {
   Map<String, dynamic> toJson() => {'box': box, 'due': due, 'seen': seen, 'wrong': wrong};
 }
 
+/// Estat d'una classe en curs (per poder sortir i retomar on es va deixar).
+class ClassSession {
+  String lessonId;
+  int cardIndex;
+  List<int?> answers; // índex de l'opció escollida per pregunta (null = sense respondre)
+  int qIndex;
+  String phase; // 'reading' | 'test' | 'result'
+  bool finished;
+  List<String>? retryQuestionIds; // si es defineix, el test usa només aquestes preguntes
+
+  ClassSession({
+    required this.lessonId,
+    this.cardIndex = 0,
+    List<int?>? answers,
+    this.qIndex = 0,
+    this.phase = 'reading',
+    this.finished = false,
+    this.retryQuestionIds,
+  }) : answers = answers ?? [];
+
+  int get totalQuestions => answers.length;
+  int get answeredCount => answers.where((a) => a != null).length;
+
+  factory ClassSession.fromJson(Map<String, dynamic> j) => ClassSession(
+        lessonId: j['lessonId'] as String,
+        cardIndex: j['cardIndex'] as int? ?? 0,
+        answers: ((j['answers'] ?? []) as List).map((e) => (e as num?)?.toInt()).toList(),
+        qIndex: j['qIndex'] as int? ?? 0,
+        phase: j['phase'] as String? ?? 'reading',
+        finished: j['finished'] as bool? ?? false,
+        retryQuestionIds: (j['retryQuestionIds'] as List?)?.cast<String>(),
+      );
+
+  Map<String, dynamic> toJson() => {
+        'lessonId': lessonId,
+        'cardIndex': cardIndex,
+        'answers': answers,
+        'qIndex': qIndex,
+        'phase': phase,
+        'finished': finished,
+        'retryQuestionIds': retryQuestionIds,
+      };
+}
+
 class Progress {
   int schemaVersion;
   Map<String, LessonProgress> lessons;
   Map<String, UnitProgress> units;
   Map<String, QuestionProgress> questions;
+  Map<String, ClassSession> sessions;
   int xp;
   int streakCurrent;
   int streakBest;
@@ -90,6 +135,7 @@ class Progress {
     Map<String, LessonProgress>? lessons,
     Map<String, UnitProgress>? units,
     Map<String, QuestionProgress>? questions,
+    Map<String, ClassSession>? sessions,
     this.xp = 0,
     this.streakCurrent = 0,
     this.streakBest = 0,
@@ -100,17 +146,20 @@ class Progress {
     this.reminderTime,
   })  : lessons = lessons ?? {},
         units = units ?? {},
-        questions = questions ?? {};
+        questions = questions ?? {},
+        sessions = sessions ?? {};
 
   factory Progress.fromJson(Map<String, dynamic> j) {
     final lessons = (j['lessons'] as Map?) ?? {};
     final units = (j['units'] as Map?) ?? {};
     final questions = (j['questions'] as Map?) ?? {};
+    final sessions = (j['sessions'] as Map?) ?? {};
     return Progress(
       schemaVersion: j['schemaVersion'] as int? ?? progressSchemaVersion,
       lessons: lessons.map((k, v) => MapEntry(k as String, LessonProgress.fromJson(v as Map<String, dynamic>))),
       units: units.map((k, v) => MapEntry(k as String, UnitProgress.fromJson(v as Map<String, dynamic>))),
       questions: questions.map((k, v) => MapEntry(k as String, QuestionProgress.fromJson(v as Map<String, dynamic>))),
+      sessions: sessions.map((k, v) => MapEntry(k as String, ClassSession.fromJson(v as Map<String, dynamic>))),
       xp: j['xp'] as int? ?? 0,
       streakCurrent: j['streakCurrent'] as int? ?? 0,
       streakBest: j['streakBest'] as int? ?? 0,
@@ -127,6 +176,7 @@ class Progress {
         'lessons': lessons.map((k, v) => MapEntry(k, v.toJson())),
         'units': units.map((k, v) => MapEntry(k, v.toJson())),
         'questions': questions.map((k, v) => MapEntry(k, v.toJson())),
+        'sessions': sessions.map((k, v) => MapEntry(k, v.toJson())),
         'xp': xp,
         'streakCurrent': streakCurrent,
         'streakBest': streakBest,
@@ -140,6 +190,7 @@ class Progress {
   LessonProgress lesson(String id) => lessons.putIfAbsent(id, () => LessonProgress());
   UnitProgress unit(String id) => units.putIfAbsent(id, () => UnitProgress());
   QuestionProgress question(String id) => questions.putIfAbsent(id, () => QuestionProgress());
+  ClassSession? session(String id) => sessions[id];
 }
 
 /// Càrrega i desament del progrés amb shared_preferences.
