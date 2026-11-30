@@ -1,0 +1,1070 @@
+{
+  "id": "01-24-a",
+  "convocatoria": "01-24",
+  "model": "A",
+  "torn": "Torn de lliure accés",
+  "source": "../../../../private/var/folders/15/_40cx95x0jv7mhqrtkzv8scm0000gn/T/opencode/Model_A.txt",
+  "answerSource": "../../../../private/var/folders/15/_40cx95x0jv7mhqrtkzv8scm0000gn/T/opencode/Plantilla-correccio-coneixements.txt",
+  "totals": {
+    "questions": 80,
+    "reserve": 8
+  },
+  "questions": [
+    {
+      "n": 1,
+      "reserve": false,
+      "options": {
+        "a": "Competència exclusiva per declarar-los i gestionar-los.",
+        "b": "Competència compartida amb l'Administració local en legislació bàsica.",
+        "c": "Competència executiva sota supervisió estatal.",
+        "d": "Competència delegada per la UE."
+      },
+      "text": "Quina competència té la Generalitat de Catalunya sobre els espais naturals protegits segons l'article 144 de l'Estatut d'autonomia de Catalunya?",
+      "correct": "a"
+    },
+    {
+      "n": 2,
+      "reserve": false,
+      "options": {
+        "a": "A partir del mateix dia de la notificació.",
+        "b": "A partir de l'endemà d'aquell en què tingui lloc la notificació o la publicació de l'acte de què es tracti.",
+        "c": "Per dies naturals, no incloent festius.",
+        "d": "Si el mes de venciment no hi ha un dia equivalent a aquell en què comença el còmput, s'entén que el termini expira el primer dia del mes següent."
+      },
+      "text": "Com es computen els terminis expressats en mesos segons l'article 30 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques?",
+      "correct": "b"
+    },
+    {
+      "n": 3,
+      "reserve": false,
+      "options": {
+        "a": "Només s'aplica en espais marins.",
+        "b": "Té caràcter vinculant per a altres plans territorials.",
+        "c": "És un instrument de gestió voluntària per als municipis.",
+        "d": "Exclou automàticament els espais de la Xarxa Natura 2000."
+      },
+      "text": "Quina característica defineix el Pla d'espais d'interès natural (PEIN)?",
+      "correct": "b"
+    },
+    {
+      "n": 4,
+      "reserve": false,
+      "options": {
+        "a": "El conseller o consellera del departament competent en matèria de medi ambient, a proposta del president del Consell d'Administració.",
+        "b": "El president del Consell d'Administració, a proposta de la sessió plenària dels òrgans de govern, gestió i assessorament i participació.",
+        "c": "El president del Parlament, a proposta del Govern de la Generalitat.",
+        "d": "El Govern de la Generalitat, a proposta del president del Consell d'Administració."
+      },
+      "text": "Qui nomena el director o la directora de l'Agència Catalana de l'Aigua (ACA)?",
+      "correct": "d"
+    },
+    {
+      "n": 5,
+      "reserve": false,
+      "options": {
+        "a": "La serra de Rodes.",
+        "b": "Les illes Medes.",
+        "c": "El delta del Llobregat.",
+        "d": "L'estany de Sant Maurici."
+      },
+      "text": "Quin d'aquests quatre indrets de Catalunya és un paratge natural d'interès nacional?",
+      "correct": "a"
+    },
+    {
+      "n": 6,
+      "reserve": false,
+      "options": {
+        "a": "Servei actiu.",
+        "b": "Serveis especials.",
+        "c": "Excedència forçosa.",
+        "d": "Excedència voluntària per incompatibilitats."
+      },
+      "text": "Quina situació administrativa s'aplica a un funcionari que presta serveis en una organització internacional amb autorització de la Generalitat, segons l'article 88 del Decret Legislatiu 1/1997, pel qual s'aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública?",
+      "correct": "b"
+    },
+    {
+      "n": 7,
+      "reserve": false,
+      "options": {
+        "a": "Fer donació d'un animal com a premi o recompensa.",
+        "b": "Organitzar baralles de gossos.",
+        "c": "Mantenir animals sense alimentació durant més de 3 dies.",
+        "d": "No evitar la fugida d'animals d'espècies de fauna salvatge no autòctona."
+      },
+      "text": "Segons el Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals, és una infracció lleu:",
+      "correct": "a"
+    },
+    {
+      "n": 8,
+      "reserve": false,
+      "options": {
+        "a": "Arma que recarrega automàticament després de cada tret però només permet un tret per acció del disparador.",
+        "b": "Arma que recarrega automàticament i permet trets successius mentre es manté pressionat el disparador.",
+        "c": "Arma que requereix accionar manualment el mecanisme després de cada tret.",
+        "d": "Arma que utilitza un sistema de repetició manual amb dipòsit de municions."
+      },
+      "text": "Quina és la definició d'una arma semiautomàtica segons el Reglament d'armes?",
+      "correct": "a"
+    },
+    {
+      "n": 9,
+      "reserve": false,
+      "options": {
+        "a": "Falta lleu.",
+        "b": "Falta greu.",
+        "c": "Falta molt greu.",
+        "d": "Falta disciplinària menor."
+      },
+      "text": "Segons l'article 115 del Decret Legislatiu 1/1997, pel qual s'aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública, quin tipus de falta representa l'abandonament del servei?",
+      "correct": "c"
+    },
+    {
+      "n": 10,
+      "reserve": false,
+      "options": {
+        "a": "La tala d'arbres sense desaparició de l'espai boscós.",
+        "b": "La divisió o la segregació de terrenys.",
+        "c": "La rehabilitació d'una casa rural sense un informe tècnic.",
+        "d": "La construcció d'elements auxiliars sense llicència."
+      },
+      "text": "D'acord amb el Decret legislatiu 1/2010, pel qual s'aprova el text refós de la Llei d'urbanisme, quin tipus d'infracció urbanística es considera molt greu en el sòl no urbanitzable de protecció especial?",
+      "correct": "b"
+    },
+    {
+      "n": 11,
+      "reserve": false,
+      "options": {
+        "a": "El trasllat d'animals, de qualsevol raça, sense morrió.",
+        "b": "L'exhibició de manera ambulant d'animals com a reclam.",
+        "c": "L'exhibició d'animals domèstics en esdeveniments esportius.",
+        "d": "La utilització d'animals salvatges en correbous."
+      },
+      "text": "Quina de les prohibicions següents està recollida a l'article 5 del Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals?",
+      "correct": "b"
+    },
+    {
+      "n": 12,
+      "reserve": false,
+      "options": {
+        "a": "No poden ordenar mesures de restauració fins que no hi hagi sentència ferma del Tribunal Superior de Justícia de Catalunya.",
+        "b": "Només poden ordenar mesures de restauració si l'autor del fet ha actuat amb dol i no per imprudència.",
+        "c": "Poden ordenar mesures de restauració únicament quan els fets hagin afectat un espai natural protegit.",
+        "d": "Han d'ordenar, a càrrec de l'autor del fet, l'adopció de mesures necessàries per restaurar l'equilibri ecològic pertorbat."
+      },
+      "text": "D'acord amb l'article 339 de la Llei orgànica 10/1995, del Codi penal, els jutges o tribunals, en relació amb els delictes contra el medi ambient:",
+      "correct": "d"
+    },
+    {
+      "n": 13,
+      "reserve": false,
+      "options": {
+        "a": "100 hectàrees.",
+        "b": "25 hectàrees.",
+        "c": "50 hectàrees.",
+        "d": "10 hectàrees."
+      },
+      "text": "Quina és la unitat mínima forestal (UMF) a Catalunya?",
+      "correct": "b"
+    },
+    {
+      "n": 14,
+      "reserve": false,
+      "options": {
+        "a": "S'han de deixar dins d'una franja de 10 metres d'amplada a banda i banda dels camins.",
+        "b": "S'hauran de retirar obligatòriament.",
+        "c": "S'hauran de retirar i les que no siguin retirades, s'hauran de trossejar o triturar i ser esteses a ran del sòl.",
+        "d": "Durant el període d'alt risc d'incendi s'han d'eliminar completament de la franja de 50 metres d'amplada a banda i banda dels camins."
+      },
+      "text": "Segons el Decret 64/1995, pel qual s'estableixen mesures de prevenció d'incendis forestals, les capçades dels aprofitaments forestals:",
+      "correct": "c"
+    },
+    {
+      "n": 15,
+      "reserve": false,
+      "options": {
+        "a": "30 anys.",
+        "b": "15 anys.",
+        "c": "35 anys.",
+        "d": "20 anys."
+      },
+      "text": "Quin és el període màxim excepcional de vigència d'un instrument d'ordenació forestal (IOF)?",
+      "correct": "a"
+    },
+    {
+      "n": 16,
+      "reserve": false,
+      "options": {
+        "a": "Un mínim del 10% i un màxim del 40%.",
+        "b": "Un mínim del 25% i un màxim del 40%.",
+        "c": "Un mínim del 15% i un màxim del 40%.",
+        "d": "Un mínim del 20 i un màxim del 40%."
+      },
+      "text": "Segons la disposició addicional 1a, de la Llei 17/2003, del Cos d'Agents Rurals, quin és el percentatge mínim i màxim de places que es poden reservar per a dones en les convocatòries d'accés al Cos d'Agents Rurals?",
+      "correct": "b"
+    },
+    {
+      "n": 17,
+      "reserve": false,
+      "options": {
+        "a": "Notificar-ho als clubs de pesca locals.",
+        "b": "Prohibir les activitats ludicorecreatives.",
+        "c": "Presentar un pla de salvament de les espècies autòctones afectades.",
+        "d": "Limitar la pesca recreativa durant un any."
+      },
+      "text": "En cas de reducció del cabal d'un curs d'aigua per obres hidràuliques, quina acció ha de fer obligatòriament el sol·licitant de l'autorització dels treballs?",
+      "correct": "c"
+    },
+    {
+      "n": 18,
+      "reserve": false,
+      "options": {
+        "a": "No poden ser tornats al medi natural, excepte en supòsits de recerca, salut o seguretat de les persones, amb autorització prèvia.",
+        "b": "No poden ser tornats al medi natural en cap cas.",
+        "c": "Poden ser tornats al medi natural si es compta amb autorització de l'ajuntament corresponent.",
+        "d": "Poden ser tornats al medi natural si es tracta d'espècies vegetals no reproductores."
+      },
+      "text": "Segons el Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, quina de les afirmacions següents és CORRECTA respecte als exemplars de les espècies animals i vegetals incloses en el Catàleg que siguin extrets de la natura?",
+      "correct": "a"
+    },
+    {
+      "n": 19,
+      "reserve": false,
+      "options": {
+        "a": "A l'annex 1.",
+        "b": "A l'annex 2.",
+        "c": "A l'annex 3 i també els mamífers no inclosos en els annexos 1 i 2.",
+        "d": "A l'annex 3."
+      },
+      "text": "En quin annex del Decret 148/1992, pel qual es regules les activitats fotogràfiques, científiques i esportives, es descriuen les espècies sensibles?",
+      "correct": "a"
+    },
+    {
+      "n": 20,
+      "reserve": false,
+      "options": {
+        "a": "A no presentar documents originals llevat que, de manera excepcional, la normativa reguladora aplicable estableixi el contrari.",
+        "b": "A no presentar dades i documents exigits per les normes aplicables al procediment de què es tracti.",
+        "c": "A iniciar procediments sancionadors.",
+        "d": "A evitar tota notificació electrònica."
+      },
+      "text": "Quin dret tenen els interessats segons l’article 53 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques?",
+      "correct": "a"
+    },
+    {
+      "n": 21,
+      "reserve": false,
+      "options": {
+        "a": "3 metres.",
+        "b": "2 metres.",
+        "c": "1 metre.",
+        "d": "5 metres."
+      },
+      "text": "Segons el Decret 130/1998, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres, quina amplada mínima té la zona de protecció en autovies?",
+      "correct": "a"
+    },
+    {
+      "n": 22,
+      "reserve": false,
+      "options": {
+        "a": "La llicència F.",
+        "b": "La llicència C.",
+        "c": "La llicència D.",
+        "d": "La llicència E."
+      },
+      "text": "Quina llicència documenta les armes de concurs de tir esportiu per a afiliats de federacions esportives?",
+      "correct": "a"
+    },
+    {
+      "n": 23,
+      "reserve": false,
+      "options": {
+        "a": "Les pistoles automàtiques.",
+        "b": "Les armes accionades per aire amb energia superior a 24,2 joules.",
+        "c": "Les armes de foc llargues ratllades per a la caça major.",
+        "d": "Les armes blanques de fulla curta."
+      },
+      "text": "Quin tipus d'arma està classificada a la 3a categoria segons el seu ús i característiques?",
+      "correct": "b"
+    },
+    {
+      "n": 24,
+      "reserve": false,
+      "options": {
+        "a": "Els jutges i tribunals li han d'imposar la pena inferior en grau a les previstes respectivament.",
+        "b": "Els jutges i tribunals poden decidir no imposar cap pena.",
+        "c": "Els jutges i tribunals li han d'imposar la pena superior en grau a les previstes respectivament.",
+        "d": "Els jutges i tribunals li han d'imposar la mateixa pena prevista, però amb una multa menor."
+      },
+      "text": "Segons l'article 340 del Codi penal, si el culpable de qualsevol dels fets tipificats en el títol relatiu als delictes contra els recursos naturals i el medi ambient ha reparat voluntàriament el dany causat:",
+      "correct": "a"
+    },
+    {
+      "n": 25,
+      "reserve": false,
+      "options": {
+        "a": "1 mes.",
+        "b": "3 mesos.",
+        "c": "6 mesos.",
+        "d": "1 any."
+      },
+      "text": "Segons l'article 21 de la Llei 39/2015, del procediment administratiu comú de les administracions públiques, quin és el termini màxim per resoldre un procediment administratiu quan la seva normativa reguladora no ho especifiqui?",
+      "correct": "b"
+    },
+    {
+      "n": 26,
+      "reserve": false,
+      "options": {
+        "a": "2 anys des de la inclusió de l'espècie en el Catàleg.",
+        "b": "3 anys des de la inclusió de l'espècie en el Catàleg.",
+        "c": "7 anys des de la inclusió de l'espècie en el Catàleg.",
+        "d": "5 anys des de la inclusió de l'espècie en el Catàleg."
+      },
+      "text": "Segons el Decret 172/2022, del Catàleg de fauna salvatge autòctona amenaçada, quin és el termini màxim per aprovar un pla de conservació per a les espècies catalogades com a vulnerables?",
+      "correct": "d"
+    },
+    {
+      "n": 27,
+      "reserve": false,
+      "options": {
+        "a": "El teix (Taxus baccata) amb pa de terra amb possibilitat de viure.",
+        "b": "El pi roig (Pinus sylvestris) d'arrel nua.",
+        "c": "La pícea (Picea abies) tallada.",
+        "d": "La pícea oriental (Picea orientalis) amb pa de terra reduït."
+      },
+      "text": "Durant una inspecció a una fira de Nadal una unitat d'agents rurals identifica les espècies següents, quina pot ser comercialitzada com a arbre de Nadal?:",
+      "correct": "c"
+    },
+    {
+      "n": 28,
+      "reserve": false,
+      "options": {
+        "a": "El Comitè Científic i Tècnic per a la Protecció i Drets dels Animals.",
+        "b": "El Comitè Europeu de Protecció Animal.",
+        "c": "L'Observatori de la Biodiversitat i el Benestar Animal.",
+        "d": "L'Institut Nacional de Protecció Animal."
+      },
+      "text": "Segons l’article 6 de la Llei 7/2023, de protecció dels drets i el benestar dels animals, quin és l'òrgan col·legiat consultiu i d'assessorament dependent del Consell Estatal de Protecció Animal?",
+      "correct": "a"
+    },
+    {
+      "n": 29,
+      "reserve": false,
+      "options": {
+        "a": "Caçar de nit amb armes de foc auxiliant-se amb els focus d'un vehicle de motor.",
+        "b": "Impedir a l'autoritat o als agents de la mateixa l'accés a terrenys rurals tancats.",
+        "c": "Utilitzar explosius amb fins de caça, quan formin part de municions no autoritzades.",
+        "d": "Caçar sense llicència."
+      },
+      "text": "Segons l'article 48 del Decret 506/1971, pel qual s'aprova el Reglament per a l'execució de la Llei 1/1970, de caça, quina de les accions següents constitueix una infracció administrativa menys greu?",
+      "correct": "d"
+    },
+    {
+      "n": 30,
+      "reserve": false,
+      "options": {
+        "a": "El director general.",
+        "b": "El secretari general.",
+        "c": "El vicepresident del Govern.",
+        "d": "El director de serveis."
+      },
+      "text": "Segons la Llei 13/1989, d'organització, procediment i règim jurídic de l'Administració de la Generalitat de Catalunya, quina és la segona autoritat d'un departament després del conseller?",
+      "correct": "b"
+    },
+    {
+      "n": 31,
+      "reserve": false,
+      "options": {
+        "a": "1.000 euros.",
+        "b": "3.000 euros.",
+        "c": "6.000 euros.",
+        "d": "2.000 euros."
+      },
+      "text": "D'acord amb el Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals, de protecció dels animals, quin és el valor econòmic assignat a les espècies de fauna protegida de la categoria B als efectes de valoració econòmica per danys?",
+      "correct": "d"
+    },
+    {
+      "n": 32,
+      "reserve": false,
+      "options": {
+        "a": "1.000 hectàrees.",
+        "b": "500 hectàrees.",
+        "c": "750 hectàrees.",
+        "d": "250 hectàrees."
+      },
+      "text": "D'acord amb l'article 16 de la Llei 1/1970, de caça, quina és la superfície mínima per constituir una àrea privada de caça quan pertany a diversos titulars associats i l'objecte principal de l'aprofitament cinegètic és la caça menor?",
+      "correct": "b"
+    },
+    {
+      "n": 33,
+      "reserve": false,
+      "options": {
+        "a": "El Grup d'Ordre, el Grup d'Atenció i Logístic, el Grup d'Avaluació dels Incendis Forestals i dels Riscos Associats, el Grup Sanitari i el Grup d'Intervenció.",
+        "b": "El Grup d'Extinció, el Grup de Prevenció dels Incendis Forestals, el Grup de Protecció Civil i el Grup de Seguretat i Ordre.",
+        "c": "El Grup d'Intervenció, el Grup d'Ordre, el Grup d'Avaluació i el Grup de Prevenció dels Incendis Forestals.",
+        "d": "El Grup de Bombers, el Grup de Mossos, el Grup d'Agents Rurals, el Grup d'Agrupacions de Defensa Forestal i el Grup d'Emergències Mediques."
+      },
+      "text": "El Pla especial d'emergències per incendis forestals de Catalunya (INFOCAT) s'estructura en els grups d'actuació següents:",
+      "correct": "a"
+    },
+    {
+      "n": 34,
+      "reserve": false,
+      "options": {
+        "a": "La carpa (Cyprinus carpio).",
+        "b": "La madrilla (Parachondrostoma miegii).",
+        "c": "El barb de graells (Luciobarbus graellsii).",
+        "d": "La bagra (Squalius laietanus)."
+      },
+      "text": "Quina espècie ha estat declarada protegida i exclosa de la llista d'espècies pescables segons el Decret 172/2022, del Catàleg de fauna salvatge autòctona amenaçada i de mesures de protecció i de conservació de la fauna autòctona protegida?",
+      "correct": "b"
+    },
+    {
+      "n": 35,
+      "reserve": false,
+      "options": {
+        "a": "530.314 hectàrees.",
+        "b": "1.062.371 hectàrees.",
+        "c": "782.115 hectàrees.",
+        "d": "1.572.241 hectàrees."
+      },
+      "text": "Quina és la superfície total aproximada que ocupen els espais naturals protegits catalans que formen part de la Xarxa Natura 2000?",
+      "correct": "b"
+    },
+    {
+      "n": 36,
+      "reserve": false,
+      "options": {
+        "a": "15 com a màxim.",
+        "b": "7 com a màxim.",
+        "c": "4 com a màxim.",
+        "d": "No hi ha limitació en aquest espai."
+      },
+      "text": "Segons la Llei 9/1995, de regulació de l'accés motoritzat al medi natural, quantes motocicletes poden circular de manera organitzada en grup per la serra del Montsec?",
+      "correct": "a"
+    },
+    {
+      "n": 37,
+      "reserve": false,
+      "options": {
+        "a": "La reserva natural integral.",
+        "b": "La reserva natural parcial.",
+        "c": "El refugi de fauna salvatge.",
+        "d": "La zona d'especial protecció per a les aus (ZEPA)."
+      },
+      "text": "Segons la Llei 12/1985, d'espais naturals, quina de les figures de protecció següents s'ha de declarar per llei?",
+      "correct": "a"
+    },
+    {
+      "n": 38,
+      "reserve": false,
+      "options": {
+        "a": "Les comunitat de propietaris de les urbanitzacions.",
+        "b": "La Direcció General de Prevenció, Extinció d'Incendis i Salvaments.",
+        "c": "El ple municipal de l'ajuntament i l'homologa la Comissió de Protecció Civil de Catalunya.",
+        "d": "El Departament d'Agricultura, Ramaderia, Pesca i Alimentació."
+      },
+      "text": "D'acord amb la normativa de Protecció Civil de Catalunya, quin organisme aprova el Pla d'autoprotecció contra incendis forestals?",
+      "correct": "c"
+    },
+    {
+      "n": 39,
+      "reserve": false,
+      "options": {
+        "a": "5 dies abans.",
+        "b": "15 dies abans.",
+        "c": "10 dies abans.",
+        "d": "No cal comunicar-ho."
+      },
+      "text": "D’acord amb l'Ordre ARP122/2017, per la qual es regulen els instruments d'ordenació forestal, quin és el termini per comunicar l'inici d'aprofitaments de fusta inclosos en un instrument d'ordenació forestal?",
+      "correct": "c"
+    },
+    {
+      "n": 40,
+      "reserve": false,
+      "options": {
+        "a": "El Departament d'Interior i Seguretat Pública.",
+        "b": "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "c": "El Departament de Territori, Habitatge i Transició Ecològica.",
+        "d": "El Departament de d'Agricultura, Ramaderia, Pesca i Alimentació."
+      },
+      "text": "Quin departament té competències sobre les polítiques de muntanya i litoral segons el Decret 133/2024, de creació, denominació i determinació de l'àmbit de competència dels departaments en què s'organitza el Govern i l'Administració de la Generalitat de Catalunya?",
+      "correct": "c"
+    },
+    {
+      "n": 41,
+      "reserve": false,
+      "options": {
+        "a": "Les forests demanials essencials per a la protecció del sòl contra els processos d'erosió i incloses al Catàleg d'utilitat pública.",
+        "b": "Les forests privades essencials per a la protecció del sòl contra els processos d'erosió.",
+        "c": "Les forests patrimonials de la Generalitat de Catalunya.",
+        "d": "Les forests veïnals públiques."
+      },
+      "text": "Quina de les forests següents, d'acord amb la Llei 43/2003, de forests, té la consideració de forests protectores?",
+      "correct": "b"
+    },
+    {
+      "n": 42,
+      "reserve": false,
+      "options": {
+        "a": "Que pertany a una conca hidrogràfica específica de la província de Barcelona.",
+        "b": "Que es requereix un permís especial per a embarcacions.",
+        "c": "Que està situada dins d'un espai natural protegit.",
+        "d": "Que el tram és sense mort."
+      },
+      "text": "En la matrícula d'una zona de pesca controlada, què indica la lletra B després dels dígits numèrics?",
+      "correct": "d"
+    },
+    {
+      "n": 43,
+      "reserve": false,
+      "options": {
+        "a": "Realitzar la instrucció completa del procediment penal.",
+        "b": "Donar protecció als perjudicats.",
+        "c": "Consignar les proves del delicte que puguin desaparèixer.",
+        "d": "Detenir, si escau, els presumptes autors."
+      },
+      "text": "Segons l'article 13 de la Llei d'enjudiciament criminal (Reial decret de 14 de setembre de 1882), NO es consideren diligències primeres que han de dur a terme els membres de la policia judicial:",
+      "correct": "a"
+    },
+    {
+      "n": 44,
+      "reserve": false,
+      "options": {
+        "a": "No pot entrar en cap cas al terreny aliè, i perd el dret sobre la peça ferida.",
+        "b": "Necessita sempre el permís del titular de la finca, independentment d'on es trobi la peça.",
+        "c": "Pot entrar a cobrar la peça sense armes ni gossos, sense necessitat de permís, si la peça es troba en un lloc visible des del límit.",
+        "d": "Pot entrar lliurement al terreny aliè per cobrar la peça, sempre que ho faci amb l'arma descarregada."
+      },
+      "text": "Segons l'article 22 de la Llei 1/1970, de caça, quan un caçador fereix una peça de caça menor en terrenys on li és permès caçar i aquesta peça entra en un terreny obert sotmès a règim cinegètic especial, què ha de fer el caçador per poder cobrar- la?",
+      "correct": "c"
+    },
+    {
+      "n": 45,
+      "reserve": false,
+      "options": {
+        "a": "20 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 25 metres.",
+        "b": "5 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 15 metres.",
+        "c": "15 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 10 metres.",
+        "d": "10 metres a comptar des de la protecció perimetral, i a continuació una zona de protecció de 25 metres."
+      },
+      "text": "D'acord amb el Decret 64/1995, pel qual s'estableixen mesures de prevenció d'incendis forestals, tots els abocadors han de tenir una zona de seguretat de:",
+      "correct": "d"
+    },
+    {
+      "n": 46,
+      "reserve": false,
+      "options": {
+        "a": "No permetre l'accés als tècnics i el personal de l'Administració degudament acreditats, als agents mediambientals i als membres dels cossos de seguretat amb funcions de vigilància mediambiental.",
+        "b": "Trasplantar les oliveres o els oliverars protegits.",
+        "c": "Instal·lar plataformes, objectes o cartells que puguin danyar significativament les soques, branques o arrels de les oliveres i els oliverars monumentals.",
+        "d": "Modificar significativament el paisatge agrari dels oliverars monumentals o malmetre elements patrimonials relacionats amb l'activitat agrària tradicional sense l'autorització de la Comissió Tècnica per a la Protecció de les Oliveres i els Oliverars monumentals."
+      },
+      "text": "D’acord amb la Llei 6/2020, de protecció, conservació i posada en valor de les oliveres i els oliverars monumentals, quina de les infraccions administratives següents es considera molt greu?",
+      "correct": "b"
+    },
+    {
+      "n": 47,
+      "reserve": false,
+      "options": {
+        "a": "El Grup d'Intervenció.",
+        "b": "El Grup d'Ordre.",
+        "c": "El Grup Sanitari.",
+        "d": "El Grup d'Atenció i Logístic."
+      },
+      "text": "D'acord amb el PROCICAT, quin grup d'actuació s'encarrega de dirigir i organitzar, si cal, l'evacuació de la població, o qualsevol altra acció que impliqui un moviment gran de persones?",
+      "correct": "b"
+    },
+    {
+      "n": 48,
+      "reserve": false,
+      "options": {
+        "a": "50 metres.",
+        "b": "200 metres",
+        "c": "100 metres.",
+        "d": "250 metres."
+      },
+      "text": "Segons l'article 10 del Decret 506/1971, pel qual s'aprova el Reglament per a l'execució de la Llei 1/1970, de caça, quina és la distància màxima a la qual es poden col·locar els cartells indicadors contigus que senyalitzen un terreny sotmès a règim cinegètic especial, sense circumstàncies topogràfiques o orogràfiques especials?",
+      "correct": "c"
+    },
+    {
+      "n": 49,
+      "reserve": false,
+      "options": {
+        "a": "Conserva els angles entre els paral·lels i els meridians.",
+        "b": "Té una distorsió elevada en els mapes d'escales grans.",
+        "c": "Segueix una projecció cònica amb l'eix perpendicular a l'Equador.",
+        "d": "S'utilitza principalment per a la cartografia de petites àrees polars."
+      },
+      "text": "Segons la informació sobre els sistemes de projecció cartogràfica, quina característica defineix a la projecció Universal Transversa de Mercator (UTM)?",
+      "correct": "a"
+    },
+    {
+      "n": 50,
+      "reserve": false,
+      "options": {
+        "a": "El Ple del consell comarcal.",
+        "b": "El Govern de la Generalitat.",
+        "c": "El Departament de Cultura.",
+        "d": "L'ajuntament del municipi afectat."
+      },
+      "text": "Quin organisme té la competència per declarar un bé cultural d'interès local en municipis de menys de 5.000 habitants?",
+      "correct": "a"
+    },
+    {
+      "n": 51,
+      "reserve": false,
+      "options": {
+        "a": "Els residus radioactius i les aigües residuals.",
+        "b": "Els residus municipals i industrials.",
+        "c": "Els residus d'explotacions agrícoles no perillosos utilitzats fora del marc agrari.",
+        "d": "Els residus procedents de la construcció."
+      },
+      "text": "Segons el Decret legislatiu 1/2009, quins tipus de residus s'exclouen de l'aplicació de la Llei catalana de residus?",
+      "correct": "a"
+    },
+    {
+      "n": 52,
+      "reserve": false,
+      "options": {
+        "a": "El director o directora del Pla sempre que hi sigui present.",
+        "b": "El màxim responsable del Grup d'Ordre present al lloc.",
+        "c": "El representant del CECAT que coordini les comunicacions.",
+        "d": "La persona designada pel Gabinet d'Informació"
+      },
+      "text": "Qui coordina el Centre de Comandament Avançat (CCA) del PROCICAT (Pla territorial de protecció civil de Catalunya), aprovat pel Decret 161/1995, en absència del màxim responsable del Grup d'Intervenció?",
+      "correct": "b"
+    },
+    {
+      "n": 53,
+      "reserve": false,
+      "options": {
+        "a": "La conicitat del 30-50% i dues anomalies.",
+        "b": "L'alçària superior a 2 metres.",
+        "c": "La presència de líquens en <10%.",
+        "d": "La conicitat del 50-60% sense defectes."
+      },
+      "text": "Quin criteri classifica un arbre de Nadal en la 1a categoria?",
+      "correct": "d"
+    },
+    {
+      "n": 54,
+      "reserve": false,
+      "options": {
+        "a": "Entre l'1 de març i el 30 de setembre.",
+        "b": "Entre el 15 de juny i el 15 d'octubre.",
+        "c": "Entre l'1 d'octubre i el 30 d'abril.",
+        "d": "Entre el 15 de març i el 15 de setembre."
+      },
+      "text": "Segons l'Ordre MAH/120/2006, per la qual es modifica l'Ordre de 21 de juny de 1993 sobre cremes controlades en zones d'alta muntanya, quin període és habilitat per a cremes controlades de pastures a la Cerdanya?",
+      "correct": "c"
+    },
+    {
+      "n": 55,
+      "reserve": false,
+      "options": {
+        "a": "Sol·licitar una llicència amb retard.",
+        "b": "Incomplir una ordre de suspensió d'obres prèvia.",
+        "c": "Rehabilitar una construcció amb materials tradicionals.",
+        "d": "Realitzar obres en sòl urbà consolidat."
+      },
+      "text": "Segons el Decret 64/2014, pel qual s'aprova el Reglament sobre protecció de la legalitat urbanística, quina circumstància agreuja la responsabilitat en una infracció urbanística?",
+      "correct": "b"
+    },
+    {
+      "n": 56,
+      "reserve": false,
+      "options": {
+        "a": "Aclarir els arbres, per evitar la continuïtat horitzontal entre les capçades, fins arribar al 75%.",
+        "b": "Segar la vegetació herbàcia.",
+        "c": "Deixar restes vegetals superiors a 5 centímetres durant més de 3 dies.",
+        "d": "Fer estassades selectives de vegetació arbustiva."
+      },
+      "text": "D’acord amb el Decret 130/1998, pel qual s'estableixen mesures de prevenció d'incendis forestals en les àrees d'influència de carreteres, quina acció està prohibida a les zones de seguretat de carreteres durant el període d'alt risc d'incendis?",
+      "correct": "c"
+    },
+    {
+      "n": 57,
+      "reserve": false,
+      "options": {
+        "a": "El camí per al pas de vehicles que discorre des de la base d'un suport a la del seu suport immediat i el més a prop possible del traçat de la línia, que permet efectuar els recorreguts de reconeixement.",
+        "b": "La franja de 2 metres al voltant dels suports d'alta tensió.",
+        "c": "El camí per al pas de persones que discorre des de la base d'un suport a la del seu suport immediat i el més a prop possible del traçat de la línia, que permet efectuar els recorreguts de reconeixement.",
+        "d": "La zona de terreny a ambdós costats de la traça, que resulta de la projecció vertical sobre el terra dels conductors més externs de la línia en la posició de gàlib horitzontal més desfavorable."
+      },
+      "text": "Quina és la definició de corredor en línies elèctriques segons el Decret 268/1996, pel qual s'estableixen mesures de tallada periòdica i selectiva de vegetació en la zona d'influència de les línies aèries de conducció elèctrica per a la prevenció d'incendis forestals i la seguretat de les instal·lacions?",
+      "correct": "d"
+    },
+    {
+      "n": 58,
+      "reserve": false,
+      "options": {
+        "a": "La possessió de 2 exemplars o parts d'exemplars naturalitzats d'espècies protegides.",
+        "b": "La possessió com a mínim de 5 exemplars o parts d'exemplars naturalitzats d'espècies protegides.",
+        "c": "La possessió de 2 exemplars d'espècie protegida i 1 exemplar d'espècie salvatge.",
+        "d": "La possessió de més de 3 exemplars o parts d'exemplars naturalitzats d'espècies protegides."
+      },
+      "text": "Segons l'Ordre de 16 de juliol de 1990 per la qual es regulen el Registre de tallers de taxidermistes i altres qüestions relatives a la taxidèrmia, què es considera una col·lecció d'animals naturalitzats que requereix ser legalitzada pel departament competent en matèria de biodiversitat?",
+      "correct": "d"
+    },
+    {
+      "n": 59,
+      "reserve": false,
+      "options": {
+        "a": "Portar un mínim de cinc anys en llur especialitat.",
+        "b": "Superar un concurs general de mèrits i capacitats.",
+        "c": "Portar un mínim de dos anys en llur especialitat.",
+        "d": "No es permeten canvis d'especialització."
+      },
+      "text": "D'acord amb l'article 44.5 del Decret 266/2007, pel qual s'aprova el Reglament del Cos d'Agents Rurals, quin requisit és necessari per sol·licitar un canvi d'àrea d'especialització dins de la mateixa categoria del Cos d'Agents Rurals?",
+      "correct": "a"
+    },
+    {
+      "n": 60,
+      "reserve": false,
+      "options": {
+        "a": "L'Agència Catalana de l'Aigua, exclusivament.",
+        "b": "El departament competent en matèria de medi ambient.",
+        "c": "Les entitats locals amb competència en aigües.",
+        "d": "Els organismes de la conca corresponent."
+      },
+      "text": "Segons el Reglament del domini públic hidràulic (Reial decret 849/1986), quin és l'organisme responsable de la classificació dels llacs, les llacunes i els embassaments d'acord amb les seves possibilitats per a la navegació i el bany?",
+      "correct": "d"
+    },
+    {
+      "n": 61,
+      "reserve": false,
+      "options": {
+        "a": "Comercialitzar-los si es disposa d'autorització administrativa.",
+        "b": "Mantenir-los en recintes enjardinats amb límits definits, sempre que els exemplars no es propaguin fora d'aquests límits.",
+        "c": "Reproduir-los per a ús particular sense comercialització.",
+        "d": "Cedir-los a altres particulars si aquests signen una declaració responsable."
+      },
+      "text": "Segons la disposició transitòria cinquena del Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, quina de les accions següents està permesa respecte als exemplars de les espècies de plantes incloses en el Catàleg esmentat que estiguin en possessió de particulars abans de l'entrada en vigor del Reial decret 630/2013?",
+      "correct": "b"
+    },
+    {
+      "n": 62,
+      "reserve": false,
+      "options": {
+        "a": "Practicar la pesca amb soles de feltre.",
+        "b": "Pescar des d'una embarcació inflable.",
+        "c": "Utilitzar hams de plom.",
+        "d": "Emprar esquers artificials en aigües de salmònids."
+      },
+      "text": "D'acord amb l'article 17 de la Resolució ARP/259/2025, per la qual s'ordena la pesca a les aigües continentals de Catalunya durant la temporada 2025, quina de les actuacions següents està expressament prohibida per evitar la propagació d'espècies exòtiques invasores com el musclo zebrat (Dreissena polymorpha)?",
+      "correct": "a"
+    },
+    {
+      "n": 63,
+      "reserve": false,
+      "options": {
+        "a": "L'inspector en cap del Cos d'Agents Rurals.",
+        "b": "El director o directora del Cos d'Agents Rurals.",
+        "c": "El conseller o consellera del departament al qual és adscrit el Cos d'Agents Rurals.",
+        "d": "El secretari o secretària general del Departament d'Interior i Seguretat Pública."
+      },
+      "text": "Segons la Llei 17/2003, del Cos d'Agents Rurals, qui té la competència per imposar sancions per faltes molt greus dins del Cos d'Agents Rurals?",
+      "correct": "c"
+    },
+    {
+      "n": 64,
+      "reserve": false,
+      "options": {
+        "a": "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "b": "El Departament de Territori, Habitatge i Transició Ecològica.",
+        "c": "El Departament d'Interior i Seguretat Pública.",
+        "d": "El Departament d'Empresa i Treball."
+      },
+      "text": "Quin departament de la Generalitat és competent per expedir l'autorització administrativa per a l'aprofitament dels recursos minerals?",
+      "correct": "d"
+    },
+    {
+      "n": 65,
+      "reserve": false,
+      "options": {
+        "a": "Forma part de la xarxa Pirineus-Mediterrània.",
+        "b": "Pertany a la xarxa mediterrània i desemboca al delta de l'Ebre.",
+        "c": "És un dels principals afluents del Segre.",
+        "d": "És l'únic riu de Catalunya que pertany a la xarxa atlàntica."
+      },
+      "text": "D'acord amb les diferents xarxes hidrogràfiques que hi ha a Catalunya, quina de les afirmacions següents és CORRECTA sobre el riu Garona?",
+      "correct": "d"
+    },
+    {
+      "n": 66,
+      "reserve": false,
+      "options": {
+        "a": "30 m³ per hectàrea.",
+        "b": "70 m³ per hectàrea.",
+        "c": "60 m³ per hectàrea.",
+        "d": "15 tones per hectàrea."
+      },
+      "text": "D’acord amb el Decret 198/2015, de gestió agrícola dels efluents produïts en cellers i almàsseres, quina dosi màxima d'aplicació anual de les vinasses està establerta per a la gestió agrícola en els cellers?",
+      "correct": "b"
+    },
+    {
+      "n": 67,
+      "reserve": false,
+      "options": {
+        "a": "El Departament d'Empresa i Treball.",
+        "b": "El Departament d'Acció Climàtica, Alimentació i Agenda Rural.",
+        "c": "La Confederació Hidrogràfica de l'Ebre (CHE).",
+        "d": "L’Agència Catalana de l'Aigua (ACA)."
+      },
+      "text": "Segons la Llei d'aigües i el seu Reglament, quin organisme és l'autoritat hidràulica competent per autoritzar les activitats extractives a les lleres dels rius en les conques internes de Catalunya?",
+      "correct": "d"
+    },
+    {
+      "n": 68,
+      "reserve": false,
+      "options": {
+        "a": "Una infracció administrativa menys greu.",
+        "b": "Una infracció administrativa greu.",
+        "c": "Una infracció administrativa lleu.",
+        "d": "Una infracció administrativa molt greu."
+      },
+      "text": "Segons el Reial decret 849/1986, pel qual s'aprova el Reglament del domini públic hidràulic, quin tipus d'infracció constitueix l'incompliment de les condicions imposades a les concessions i autoritzacions administratives quan no donen lloc a caducitat o revocació?",
+      "correct": "c"
+    },
+    {
+      "n": 69,
+      "reserve": false,
+      "options": {
+        "a": "La direcció dominant sud-est a nord-oest (perpendicular a la costa) de la zona nord de Catalunya.",
+        "b": "La direcció dominant sud-oest a nord-est (paral·lela a la costa).",
+        "c": "La titularitat de la via (comunitat autònoma, estat o diputació).",
+        "d": "La categoria de la via (autopista, autovia o carretera convencional)."
+      },
+      "text": "Segons el Decret 261/1999, pel qual s'aprova el sistema de codificació de la xarxa de carreteres de Catalunya, què indica el primer dígit en una carretera codificada com a C-32?",
+      "correct": "b"
+    },
+    {
+      "n": 70,
+      "reserve": false,
+      "options": {
+        "a": "El residu que pot reaccionar químicament en contacte amb l'aigua.",
+        "b": "El residu amb una baixa lixiviabilitat de contaminants.",
+        "c": "El residu considerat especial per la seva perillositat, però que no necessita gestió.",
+        "d": "El residu que no experimenta transformacions físiques, químiques o biològiques significatives."
+      },
+      "text": "Què s'entén per residu inert segons el Decret legislatiu 1/2009, pel qual s'aprova el text refós de la Llei reguladora dels residus?",
+      "correct": "d"
+    },
+    {
+      "n": 71,
+      "reserve": false,
+      "options": {
+        "a": "El simulacre.",
+        "b": "L'exercici.",
+        "c": "La implantació.",
+        "d": "L'homologació."
+      },
+      "text": "Quin d'aquests conceptes es defineix com \"l'alerta programada del personal i dels mitjans adscrits al Pla en què es planteja una situació inclosa en l'àmbit d'actuació del Pla i implica la participació de tota l'estructura\" al PROCICAT (Pla territorial de protecció civil de Catalunya), aprovat pel Decret 161/1995?",
+      "correct": "a"
+    },
+    {
+      "n": 72,
+      "reserve": false,
+      "options": {
+        "a": "L'1 de gener de 2021.",
+        "b": "L'1 de gener de 2020.",
+        "c": "L'1 de gener de 2022.",
+        "d": "L'1 de gener de 2023."
+      },
+      "text": "D'acord amb la disposició final primera del Reial decret 216/2019, pel qual s'aprova la llista d'espècies exòtiques invasores preocupants per a la regió ultraperifèrica de les illes Canàries i pel qual es modifica el Reial decret 630/2013, pel qual es regula el Catàleg espanyol d'espècies exòtiques invasores, fins a quina data es podia declarar la tinença d'animals d'espècies exòtiques invasores adquirides amb anterioritat a la seva inclusió en el Catàleg esmentat?",
+      "correct": "c"
+    },
+    {
+      "n": 73,
+      "reserve": false,
+      "options": {
+        "a": "Un hàbitat que hagi estat destruït en la major part de la seva àrea de distribució natural.",
+        "b": "Una àrea de distribució molt reduïda, però constant.",
+        "c": "Un hàbitat que hagi patit un deteriorament de la seva composició, estructura i funcions ecològiques en part de la seva àrea de distribució natural.",
+        "d": "Una hàbitat que estigui en risc mitjà de transformació irreversible a curt termini en una part significativa de la seva àrea de distribució."
+      },
+      "text": "Quina dels hàbitats següents pot estar inclòs dins del catàleg espanyol d'habitats en perill de desaparició, creat per la Llei 42/2007, del patrimoni natural i de la biodiversitat?",
+      "correct": "a"
+    },
+    {
+      "n": 74,
+      "reserve": false,
+      "options": {
+        "a": "D'hams per a l'exercici de la caça.",
+        "b": "D'armes d'avantcàrrega el carregador de les quals pugui contenir més de dos cartutxos.",
+        "c": "D'armes de repetició el carregador de les quals pugui contenir més de dos cartutxos.",
+        "d": "D'hams per a l'exercici de la pesca."
+      },
+      "text": "D'acord amb la relació de procediments que fa l'annex VII de la Llei 42/2007, del patrimoni natural i de la biodiversitat, per a la captura o la mort d'animals està prohibit l'ús:",
+      "correct": "a"
+    },
+    {
+      "n": 75,
+      "reserve": false,
+      "options": {
+        "a": "Banyar-se al riu.",
+        "b": "Fer senderisme.",
+        "c": "Practicar espeleologia.",
+        "d": "Anar amb raquetes de neu."
+      },
+      "text": "Segons el Decret 148/1992, pel qual es regulen les activitats fotogràfiques, científiques i esportives que poden afectar les espècies de la fauna salvatge, dins de l'espai d'interès natural de la serra d'Ensija-els rasos de Peguera cal demanar autorització per realitzar l'activitat següent:",
+      "correct": "c"
+    },
+    {
+      "n": 76,
+      "reserve": false,
+      "options": {
+        "a": "El Parc Natural del Montgrí, les Illes Medes i el Baix Ter.",
+        "b": "Parc Natural del Cap de Creus.",
+        "c": "El Parc Natural de la Muntanya de Montserrat.",
+        "d": "Parc Natural del Delta de l'Ebre."
+      },
+      "text": "Quin dels espais naturals protegits següents engloba diversos paratges naturals d'interès nacional?",
+      "correct": "b"
+    },
+    {
+      "n": 77,
+      "reserve": false,
+      "options": {
+        "a": "100 kg N/ha.",
+        "b": "200 kg N/ha.",
+        "c": "150 kg N/ha.",
+        "d": "170 kg N/ha."
+      },
+      "text": "Segons el Decret 153/2019, quina quantitat màxima de nitrogen procedent de dejeccions ramaderes i altres fertilitzants orgànics es pot aplicar anualment en una instal·lació de producció agrària no ecològica en zones vulnerables?",
+      "correct": "d"
+    },
+    {
+      "n": 78,
+      "reserve": false,
+      "options": {
+        "a": "5 anys.",
+        "b": "10 anys.",
+        "c": "20 anys.",
+        "d": "15 anys"
+      },
+      "text": "Segons el Reglament del domini públic hidràulic (Reial decret 849/1986), per quin termini màxim s'atorguen les concessions d'extracció d'àrids amb exclusivitat en el domini públic hidràulic d'un tram de riu?",
+      "correct": "b"
+    },
+    {
+      "n": 79,
+      "reserve": false,
+      "options": {
+        "a": "Un màxim de 10 dies un cop finalitzada la competició.",
+        "b": "Un màxim de 20 dies un cop finalitzada la competició.",
+        "c": "Un màxim de 7 dies un cop finalitzada la competició.",
+        "d": "Un màxim de 15 dies un cop finalitzada la competició."
+      },
+      "text": "Una unitat dels agents rurals del Solsonès està fent una inspecció posterior a una competició de circulació motoritzada realitzada a l'espai d'interès natural de la serra del Turp i Mora Condal-Valldan. Quin termini tenen els promotors per retirar tot el material de senyalització?",
+      "correct": "c"
+    },
+    {
+      "n": 80,
+      "reserve": false,
+      "options": {
+        "a": "Cada 15 metres si el cable de terra és únic",
+        "b": "Cada 10 metres si el cable de terra és únic.",
+        "c": "Cada 5 metres si el cable de terra és únic.",
+        "d": "Cada 25 metres si el cable de terra és únic. \f        PREGUNTES DE"
+      },
+      "text": "Segons el Reial decret 1432/2008, de mesures de protecció de l'avifauna contra la col·lisió i l'electrocució en línies elèctriques d'alta tensió, a quina distància s'han de col·locar els salvaocells o senyalitzadors visuals en els cables de terra?",
+      "correct": "b"
+    },
+    {
+      "n": 81,
+      "reserve": true,
+      "options": {
+        "a": "La pena de presó de 12 a 24 mesos, a més de la pena d'inhabilitació especial de 2 a 4 anys per a l'exercici de la professió, l'ofici o el comerç que tingui relació amb els animals i per a la tinença d'animals.",
+        "b": "La pena de presó de 3 a 18 mesos o una multa de 6 a 12 mesos i amb la pena d'inhabilitació especial de 2 a 3 anys per a l'exercici de la professió, l'ofici o el comerç que tingui relació amb els animals i per a la tinença d'animals.",
+        "c": "La pena de multa d'1 a 6 mesos o de feines en benefici de la comunitat de 31 a 90 dies.",
+        "d": "La pena de presó de 6 a 18 mesos o una multa de 18 a 24 mesos, a més de la pena d'inhabilitació especial d'1 a 3 anys per a l'exercici de la professió, l'ofici o el comerç que tingui relació amb els animals i per a la tinença d'animals."
+      },
+      "text": "Segons l'article 340 bis del Codi penal, quan es causa la mort d'un animal domèstic, amansat, domesticat o que visqui temporalment o permanentment sota el control humà, s'imposa:",
+      "correct": "a"
+    },
+    {
+      "n": 82,
+      "reserve": true,
+      "options": {
+        "a": "No inferior a 3 anys ni superior a 5, a comptar des de la data de la notificació de l'acabament de les obres de restauració.",
+        "b": "El temps que determini la Comissió Nacional d'Activitats Mineres, a comptar des de la data de la notificació de l'acabament de les obres de restauració.",
+        "c": "No inferior a 3 anys ni superior a 5, a comptar des del tancament de l'explotació.",
+        "d": "El temps estrictament necessari per comprovar la restauració del medi, a comptar des de la data de la notificació de l'acabament de les obres de restauració."
+      },
+      "text": "Quina és la durada del període de garantia del programa de restauració que estableix el Decret 343/1983, sobre les normes de protecció del medi ambient d'aplicació a les activitats extractives?",
+      "correct": "a"
+    },
+    {
+      "n": 83,
+      "reserve": true,
+      "options": {
+        "a": "Un animal originari de Catalunya o de la resta de la península ibèrica o que hi hiverna o que hi és de pas.",
+        "b": "Un animal de la fauna salvatge no autòctona que de manera individual depèn dels humans i ha assumit el costum del captiveri.",
+        "c": "Un animal salvatge que comparteix territori geogràfic amb les persones al nucli urbà de les ciutats i els pobles.",
+        "d": "Un animal originari de Catalunya o de la resta de l'Estat espanyol o que hi hiverna o que hi és de pas."
+      },
+      "text": "Segons la definició de l'article 3 del Decret legislatiu 2/2008, pel qual s'aprova el text refós de la Llei de protecció dels animals, quin dels animals següents es considera \"fauna salvatge autòctona\"?",
+      "correct": "d"
+    },
+    {
+      "n": 84,
+      "reserve": true,
+      "options": {
+        "a": "El taxó autòcton desaparegut en el passat al territori estatal.",
+        "b": "El taxó autòcton desaparegut en el passat a la península Ibèrica.",
+        "c": "El taxó autòcton desaparegut en el passat a la seva àrea d'origen.",
+        "d": "El taxó autòcton desaparegut en el passat a la seva àrea de distribució natural."
+      },
+      "text": "Segons l'article 3 de la Llei 42/2007, del patrimoni natural i de la biodiversitat, què s'entén per taxó extingit?",
+      "correct": "d"
+    },
+    {
+      "n": 85,
+      "reserve": true,
+      "options": {
+        "a": "Mantenir-les en espais continguts.",
+        "b": "Transportar-les fins a instal·lacions en el context de l'erradicació.",
+        "c": "Criar-les en espais continguts.",
+        "d": "Introduir-les al mercat."
+      },
+      "text": "Segons el Reglament (UE) núm. 1143/2014 del Parlament Europeu i del Consell, sobre la prevenció i la gestió de la introducció i propagació d'espècies exòtiques invasores, quina de les accions següents es permet per a les espècies exòtiques invasores preocupants per a la Unió?",
+      "correct": "b"
+    },
+    {
+      "n": 86,
+      "reserve": true,
+      "options": {
+        "a": "Supervisar els operatius conjunts amb altres cossos de seguretat.",
+        "b": "Garantir la comunicació operativa en situacions d'emergència.",
+        "c": "Coordinar la vigilància aèria i marítima.",
+        "d": "Proposar sistemes informàtics per a una bona gestió."
+      },
+      "text": "Segons la normativa vigent, quina funció correspon a la Divisió Tècnica i de Planificació dins del Cos d'Agents Rurals?",
+      "correct": "d"
+    },
+    {
+      "n": 87,
+      "reserve": true,
+      "options": {
+        "a": "La Reserva Natural Integral del Delta de l'Ebre.",
+        "b": "La Reserva Natural Integral del Montgrí.",
+        "c": "La Reserva Natural Integral del Cap de Norfeu.",
+        "d": "La Reserva Natural Integral de la Zona Volcànica de la Garrotxa."
+      },
+      "text": "Quin dels espais naturals protegits següents és una reserva natural integral?",
+      "correct": "c"
+    },
+    {
+      "n": 88,
+      "reserve": true,
+      "options": {
+        "a": "El Conveni de París.",
+        "b": "El Conveni de Berna.",
+        "c": "La Convenció sobre el Comerç Internacional d'Espècies Amenaçades de Fauna i Flora Silvestres (CITES).",
+        "d": "El Conveni de Ramsar."
+      },
+      "text": "Quin conveni protegeix l'alga dels vidriers (Posidonia oceanica) a l'annex I?",
+      "correct": "b"
+    }
+  ]
+}

@@ -259,3 +259,18 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   Ajustos amb el nom «Opos · Agent Rural».
 - Verificat: APK amb els 5 `ic_launcher` i l'asset del logo; `flutter analyze` net;
   54 tests; app a l'emulador sense errors.
+
+## P6 · Examen 01/24 (3 models) (30/11/2026)
+
+- **PDFs afegits** a `exams/originals/`: `Model_A.pdf`, `Model_B.pdf`, `Model_C.pdf` i
+  `Plantilla-correccio-coneixements.pdf` (convocatòria 01/24, torn lliure).
+- **Parser** `pipeline/06-exam/parse-exam-0124.mjs` (3 models A/B/C; plantilla en
+  majúscules; reserva numerada 81-88). Text extret amb `pdftotext -layout`.
+- **01/24 A/B/C** (80+8 cada) amb correctes contrastades amb la plantilla (coincideixen).
+  Total simulacres: 7 (01/20 ×2, 01/24 ×3, 04/22 ×2).
+- **Nota sobre les bases 01/26**: el PDF `source/originals/2182329.pdf` és la Resolució
+  ISP/4327/2026 de **llistes provisionals** d'admesos/exclosos, NO les bases amb la
+  puntuació. Les bases reals són la Resolució ISP/3680/2026 (DOGC núm. 9774, 16.10.2026);
+  cal aquest document per fixar les regles (penalització, temps, nota). La puntuació
+  segueix **provisional** fins llavors.
+- `flutter analyze` net; 54 tests; APK amb els 7 exàmens; app a l'emulador sense errors.
