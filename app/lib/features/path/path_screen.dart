@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_state.dart';
 import '../../core/models.dart';
-import '../lesson/lesson_screen.dart';
+import '../class/class_entry_screen.dart';
 import '../review/repaso_screen.dart';
 import '../review/review_screen.dart';
 import '../settings/settings_screen.dart';
@@ -213,7 +213,7 @@ class _LessonTile extends StatelessWidget {
       onTap: unlocked
           ? () => Navigator.of(context).push(
                 MaterialPageRoute<void>(
-                  builder: (_) => LessonScreen(appState: appState, unit: unit, lesson: lesson),
+                  builder: (_) => ClassEntryScreen(appState: appState, unit: unit, lesson: lesson),
                 ),
               )
           : null,

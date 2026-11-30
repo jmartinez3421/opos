@@ -126,3 +126,24 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   `flutter analyze` net; `flutter test` 28/28 (política + Leitner).
 - **Pendents**: notificació diària (flutter_local_notifications), Drift, export/import
   (còpia de seguretat) i Riverpod/go_router.
+
+## Redisseny «estil DeepStash» (30/11/2026)
+
+- **Contingut en `.md`**: nou format `source/clases/<id>.md` (front-matter YAML +
+  `## Targeta N` + `## Preguntes` amb `### qid`, opcions `- A) ...`, `Correcta:`,
+  `Explicació:`). Format documentat a `pipeline/01-split/MD-FORMAT.md`.
+  - `content-to-md.ts` (bootstrap) converteix el JSON previ a `.md` (divideix el
+    resum en targetes).
+  - `md-to-content.ts` (parser) genera `content/units/*.json` amb `cards`.
+  - Ara el `.md` és la font de veritat; `npm run content:parse-md` + `content:build`.
+- **Model**: `Lesson.cards` (targetes curtes, 1 idea, **negreta** via `core/markdown.dart`).
+- **UI joc**: `ClassEntryScreen` (títol, nº targetes, progrés previ) → `CardReaderScreen`
+  (PageView per targetes, barra de progrés, «Següent», transicions) → `QuizScreen`
+  (feedback + animació + so) → `ResultScreen` (aciertos/fallos, XP, racha, celebració,
+  botons «Repetir errors» i «Següent classe»).
+- **So propi**: `pipeline/tools/make-sfx.mjs` sintetitza WAV (correct/wrong/unlock/complete)
+  a `app/assets/sfx/`; es reprodueixen amb `audioplayers`.
+- **Nota**: cada **lliçó** es tracta com una «classe» (sesió 3–5 min); un tema agrupa
+  diverses classes. `source/clases/` és carpeta nova (els originals de `source/` no es toquen).
+- **Verificació**: APK debug instal·lat i arrencat a l'emulador; contingut i so empaquetats.
+  `flutter analyze` net; `flutter test` 28/28.

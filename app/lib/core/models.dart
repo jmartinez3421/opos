@@ -64,7 +64,7 @@ class Lesson {
     required this.order,
     required this.title,
     required this.minutes,
-    required this.summaryMd,
+    required this.cards,
     required this.keyPoints,
     required this.examTraps,
     required this.sources,
@@ -76,7 +76,7 @@ class Lesson {
   final int order;
   final String title;
   final int minutes;
-  final String summaryMd;
+  final List<String> cards;
   final List<String> keyPoints;
   final List<String> examTraps;
   final List<Source> sources;
@@ -89,7 +89,7 @@ class Lesson {
         order: j['order'] as int,
         title: j['title'] as String,
         minutes: j['minutes'] as int,
-        summaryMd: j['summaryMd'] as String,
+        cards: ((j['cards'] ?? []) as List).cast<String>(),
         keyPoints: (j['keyPoints'] as List).cast<String>(),
         examTraps: ((j['examTraps'] ?? []) as List).cast<String>(),
         sources: (j['sources'] as List).map((e) => Source.fromJson(e as Map<String, dynamic>)).toList(),

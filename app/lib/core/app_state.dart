@@ -45,6 +45,13 @@ class AppState extends ChangeNotifier {
     return isUnitUnlocked(unitIndex, prev);
   }
 
+  /// Lliçó següent dins del mateix tema (o null si és l'última).
+  Lesson? nextLesson(Unit u, Lesson l) {
+    final idx = u.lessons.indexWhere((x) => x.id == l.id);
+    if (idx >= 0 && idx + 1 < u.lessons.length) return u.lessons[idx + 1];
+    return null;
+  }
+
   // ---- Gamificació ----
 
   void _applyLeitner(String questionId, bool ok) {

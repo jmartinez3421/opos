@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T17:15:19.656Z",
+  "generatedAt": "2026-11-30T06:41:01.522Z",
   "units": [
     {
       "id": "e4",
-      "title": "El Reglament d'armes",
+      "title": "El Reglament d'armes: marc legal i infraccions",
       "block": "especific",
       "lessons": 10,
       "questions": 40,
-      "sha256": "7d182cc52784f507"
+      "sha256": "7c86beaeeb48530e"
     },
     {
       "id": "g3",
-      "title": "El procediment administratiu",
+      "title": "El procediment administratiu: inici i fi",
       "block": "general",
       "lessons": 8,
       "questions": 37,
-      "sha256": "66d56fcba86d88fd"
+      "sha256": "c5beadf87a562438"
     }
   ],
   "totals": {

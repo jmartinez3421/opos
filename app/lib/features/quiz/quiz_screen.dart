@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/markdown.dart';
 import '../../core/models.dart';
 import '../../core/progress_policy.dart';
+import '../../core/sfx.dart';
 
 typedef FinishCallback = Future<QuizOutcome> Function(List<bool> results);
 
@@ -17,12 +18,16 @@ class QuizScreen extends StatefulWidget {
     required this.onFinish,
     this.isReview = false,
     this.resultMessage,
+    this.onRetry,
+    this.onNext,
   });
   final String title;
   final List<Question> questions;
   final FinishCallback onFinish;
   final bool isReview;
   final String? resultMessage;
+  final void Function(List<Question> failed)? onRetry;
+  final VoidCallback? onNext;
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
@@ -47,16 +52,23 @@ class _QuizScreenState extends State<QuizScreen> {
       if (ok) {
         _correct++;
         HapticFeedback.mediumImpact();
+        Sfx.instance.correct();
       } else {
         HapticFeedback.lightImpact();
+        Sfx.instance.wrong();
       }
     });
   }
 
   Future<void> _next() async {
     if (_index + 1 >= widget.questions.length) {
+      Sfx.instance.complete();
       final res = await widget.onFinish(List.unmodifiable(_results));
       if (!mounted) return;
+      final failed = <Question>[];
+      for (var i = 0; i < widget.questions.length && i < _results.length; i++) {
+        if (!_results[i]) failed.add(widget.questions[i]);
+      }
       Navigator.of(context).pushReplacement(
         MaterialPageRoute<void>(
           builder: (_) => ResultScreen(
@@ -66,6 +78,8 @@ class _QuizScreenState extends State<QuizScreen> {
             passed: res.passed,
             isReview: widget.isReview,
             message: widget.resultMessage,
+            onRetry: failed.isEmpty ? null : () => widget.onRetry?.call(failed),
+            onNext: widget.onNext,
           ),
         ),
       );
@@ -190,6 +204,8 @@ class ResultScreen extends StatelessWidget {
     required this.passed,
     required this.isReview,
     this.message,
+    this.onRetry,
+    this.onNext,
   });
   final int correct;
   final int total;
@@ -197,6 +213,8 @@ class ResultScreen extends StatelessWidget {
   final bool passed;
   final bool isReview;
   final String? message;
+  final VoidCallback? onRetry;
+  final VoidCallback? onNext;
 
   @override
   Widget build(BuildContext context) {
@@ -228,10 +246,18 @@ class ResultScreen extends StatelessWidget {
                       : (passed ? 'Minitest superat!' : 'Ara a provar-ho un altre cop')),
               style: Theme.of(context).textTheme.titleMedium,
             ),
-            const SizedBox(height: 32),
+            const SizedBox(height: 24),
+            if (onRetry != null) ...[
+              OutlinedButton.icon(
+                onPressed: onRetry,
+                icon: const Icon(Icons.refresh),
+                label: const Text('Repetir errors'),
+              ),
+              const SizedBox(height: 8),
+            ],
             FilledButton(
-              onPressed: () => Navigator.of(context).popUntil((r) => r.isFirst),
-              child: const Text('Torna al camí'),
+              onPressed: onNext ?? () => Navigator.of(context).popUntil((r) => r.isFirst),
+              child: Text(onNext != null ? 'Següent classe' : 'Torna al camí'),
             ),
           ],
         ),

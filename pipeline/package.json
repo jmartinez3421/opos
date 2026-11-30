@@ -8,10 +8,13 @@
     "audit": "tsx 01-split/audit.ts",
     "temari": "tsx 01-split/temari.ts",
     "chunk": "tsx 01-split/chunk.ts",
+    "content:to-md": "tsx 01-split/content-to-md.ts",
+    "content:parse-md": "tsx 01-split/md-to-content.ts",
     "content:validate": "tsx 04-verify/validate.ts",
     "content:build": "tsx 05-build/build.ts"
   },
   "dependencies": {
+    "yaml": "2.6.1",
     "zod": "3.24.1"
   },
   "devDependencies": {
