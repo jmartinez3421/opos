@@ -5,11 +5,20 @@ con lecciones y tests gamificados. El plan completo está en `docs/PLAN.md`: lé
 antes de actuar y síguelo por fases (la tabla de fases y entregables está en §8).
 
 ## Estado actual
-- Solo existen `docs/`, `source/` y `exams/`. `app/` (Flutter) y `pipeline/`
-  (Node/TS) todavía no existen: se crean según `docs/PLAN.md` §3 en las fases 0–1.
-  No busques `pubspec.yaml` ni `package.json` hasta entonces.
-- No hay README, CI, linter ni tests configurados. Flutter estable y Node están
-  instalados; el móvil Samsung va por USB.
+- Existe `app/` (Flutter/Dart) y `pipeline/` (Node/TS). La app compila, arranca en
+  el emulador/móvil y pasa `flutter analyze` y `flutter test`.
+- Contenido empaquetado (piloto): 2 unidades, `e4` (10 clases) y `g3` (8 clases),
+  18 clases y 77 preguntas en `content/units/` + `app/assets/content/`. El resto de
+  temas (25 en total) está pendiente de generar con el pipeline.
+- Pantalla principal: camino continuo en zigzag (estilo Duolingo, identidad propia),
+  una isla por tema, nodos 3D, línea de dos capas con relleno progresivo y repàs de fi
+  como nodo (puerta al tema siguiente).
+- Progreso: esquema v2 en `shared_preferences`; la 1ª clase siempre disponible, acabar
+  el test desbloquea la siguiente (aunque no se supere), y una clase acabada pero no
+  superada se muestra en ámbar. Botón de depuración (borrar progreso) en modo debug.
+- Tarjetas: se dividen **por sentido** (no por longitud) con
+  `pipeline/01-split/resegment.mjs`; cada tarjeta lleva un título corto.
+- Hay `README.md`, linter (`flutter_lints`) y tests (`flutter test`). No hay CI.
 - Rama `master`, sin remoto. El historial se escribe en español.
 
 ## Reglas del proyecto
@@ -28,8 +37,7 @@ antes de actuar y síguelo por fases (la tabla de fases y entregables está en �
 - Trabaja por fases y para al final de cada una esperando mi visto bueno; haz un
   commit al cerrar cada fase. Antes de cada paso largo, dime qué vas a hacer y qué
   entregable esperas.
-- Documenta los comandos de build en `README.md` (aún no existe; créalo en la fase 1)
-  y deja las decisiones en `docs/`.
+- Documenta los comandos de build en `README.md` y deja las decisiones en `docs/`.
 
 ## Trampas de las fuentes
 - Temario oficial: 25 temas = 4 generales + 21 específicos (ids `g1`–`g4`, `e1`–`e21`).
@@ -57,5 +65,8 @@ antes de actuar y síguelo por fases (la tabla de fases y entregables está en �
   --split-per-abi` (APK en `build/app/outputs/flutter-apk/`).
 - La fluidez de las animaciones se juzga solo con `flutter run --release` o en profile,
   nunca en debug.
-- Desde `pipeline/` (cuando exista): `npm run content:validate` antes de empaquetar y
+- Desde `pipeline/`: `npm run content:validate` antes de empaquetar y
   `npm run content:build` para encadenar P1–P9 de forma incremental.
+  `node 01-split/resegment.mjs` re-segmenta las tarjetas por sentido (y escribe
+  `pipeline/reports/resegment.md`); ejecuta `content:build` después para copiar a
+  `app/assets/`.
