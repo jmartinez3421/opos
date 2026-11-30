@@ -1,0 +1,549 @@
+{
+  "unit": {
+    "id": "e10",
+    "block": "especific",
+    "title": "Urbanitzacions en terrenys forestals",
+    "officialTopics": [],
+    "lessonIds": [
+      "e10-l01",
+      "e10-l02",
+      "e10-l03",
+      "e10-l04",
+      "e10-l05"
+    ],
+    "reviewQuestionIds": [
+      "e10-l01-q1",
+      "e10-l02-q1",
+      "e10-l03-q1",
+      "e10-l04-q1",
+      "e10-l05-q1"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "e10-l01",
+      "unitId": "e10",
+      "order": 0,
+      "title": "Urbanitzacions en terrenys forestals",
+      "minutes": 4,
+      "cards": [
+        "**Les mesures de prevenció a les urbanitzacions**\n\nLes mesures de prevenció a les urbanitzacions es regulen a la **Llei 5/2003, de 22 d'abril**, i al **Decret 123/2005, de 14 de juny**. Des de la modificació de 2014, la Llei afecta **tota mena d'urbanitzacions** (amb o sense continuïtat amb la trama urbana), nuclis de població, edificacions i instal·lacions en terrenys forestals o a la franja de 500 metres.\nLes urbanitzacions han de disposar d'una **franja de protecció perimetral** d'almenys **25 metres** d'amplada, lliure de vegetació seca i amb la massa arbòria aclarida. Les parcel·les interiors i zones verdes s'han de mantenir sense vegetació seca.",
+        "**Han de disposar d'una xarxa d'hidrants homologats**\n\nHan de disposar d'una **xarxa d'hidrants homologats** i els ajuntaments han d'elaborar un **Pla d'autoprotecció** aprovat pel Ple i homologat per la Comissió de Protecció Civil de Catalunya. Els vials interns i d'accés s'han de mantenir nets de vegetació seca."
+      ],
+      "keyPoints": [
+        "Les urbanitzacions es regeixen per la Llei 5/2003 i el Decret 123/2005.",
+        "Des del 2014 afecta tota mena d'urbanitzacions, nuclis, edificacions i instal·lacions en terrenys forestals.",
+        "Cal una franja de protecció perimetral de 25 metres lliure de vegetació seca.",
+        "Cal xarxa d'hidrants homologats i pla d'autoprotecció aprovat per l'Ajuntament."
+      ],
+      "examTraps": [
+        "No dir que la Llei 5/2003 només afecta urbanitzacions sense continuïtat: des del 2014 afecta totes.",
+        "El Decret 123/2005 no està adaptat a la modificació de 2014; preval la Llei."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e10-c001",
+          "heading": "10.1.Regulació d’infraestructures relacionades amb la prevenció d’incendis forestals: urbanitzacions, carreteres, línies elèctri-"
+        },
+        {
+          "chunkId": "e10-c002",
+          "heading": "10.1.1.3. Obligacions"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e10-l01-q1",
+        "e10-l01-q2",
+        "e10-l01-q4",
+        "e10-l01-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e10-l02",
+      "unitId": "e10",
+      "order": 1,
+      "title": "Carreteres i vies fèrries",
+      "minutes": 4,
+      "cards": [
+        "**Les entitats propietàries o concessionàries de carreteres**\n\nLes entitats propietàries o concessionàries de **carreteres** han de mantenir una **zona de seguretat** d'almenys **1 metre** a comptar del límit exterior de la calçada, lliure de vegetació seca. El **Decret 130/1998** regula la prevenció a la franja de **500 metres** al voltant de les carreteres, del **15 de març al 15 d'octubre**.\nEls treballs a la zona de seguretat inclouen segar la vegetació herbàcia, estassar l'arbustiva i aclarir els arbres (fins al 75% de recobriment). Les restes no poden romandre a la zona de seguretat (excepte esmicolades < 5 cm).",
+        "**Les vies fèrries no tenen normativa específica**\n\nLes **vies fèrries** no tenen normativa específica pròpia; s'aplica el **Decret 64/1995**, que obliga els titulars a mantenir una amplada mínima de **2 metres des dels rails** com a zona de seguretat. Els plans de treball tenen vigència anual, biennal o triennal."
+      ],
+      "keyPoints": [
+        "Les carreteres han de mantenir una zona de seguretat d'1 m des del límit de la calçada.",
+        "El Decret 130/1998 regula la franja de 500 m al voltant de les carreteres (15 març-15 octubre).",
+        "Les vies fèrries han de mantenir 2 metres des dels rails com a zona de seguretat.",
+        "Els plans de treball tenen vigència anual, biennal o triennal."
+      ],
+      "examTraps": [
+        "No confondre la zona de seguretat de carreteres (1 m des de la calçada) amb la de vies fèrries (2 m des dels rails).",
+        "El Decret 130/1998 aplica del 15 de març al 15 d'octubre."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e10-c003",
+          "heading": "10.1.2.1. Introducció"
+        },
+        {
+          "chunkId": "e10-c005",
+          "heading": "10.1.2.7. Plans d’execució dels treballs"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e10-l02-q1",
+        "e10-l02-q2",
+        "e10-l02-q4",
+        "e10-l02-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e10-l03",
+      "unitId": "e10",
+      "order": 2,
+      "title": "Línies elèctriques, abocadors i àrees recreatives",
+      "minutes": 4,
+      "cards": [
+        "**Les línies elèctriques es regeixen pel Decret**\n\nLes **línies elèctriques** es regeixen pel **Decret 268/1996**, que estableix la tallada periòdica i selectiva de vegetació a la zona d'influència. Els titulars han de presentar un **pla triennal** de neteja i manteniment, aprovat per la direcció general competent.\nEls **abocadors** han de tenir una **zona de seguretat de 10 metres** des de la protecció perimetral i una **zona de protecció de 25 metres**. Els situats en municipis d'alt risc han de disposar d'almenys dos hidrants (màxim 400 m entre ells).\nLes **àrees recreatives i d'acampada** han de disposar d'una **zona de protecció de 25 metres** al voltant i, en municipis de l'annex, d'una xarxa d'hidrants al perímetre (màxim 200 m entre ells) o una reserva d'aigua equivalent."
+      ],
+      "keyPoints": [
+        "Les línies elèctriques es regeixen pel Decret 268/1996 (tallada de vegetació).",
+        "Els titulars presenten un pla triennal de neteja i manteniment.",
+        "Els abocadors tenen zona de seguretat de 10 m i zona de protecció de 25 m.",
+        "Les àrees recreatives tenen zona de protecció de 25 m i hidrants cada 200 m."
+      ],
+      "examTraps": [
+        "No confondre les distàncies: abocadors (10 m seguretat + 25 m protecció) i àrees recreatives (25 m protecció).",
+        "El pla de línies elèctriques és triennal."
+      ],
+      "coversTopics": [
+        0
+      ],
+      "sources": [
+        {
+          "chunkId": "e10-c006",
+          "heading": "10.1.4.3. Definicions"
+        },
+        {
+          "chunkId": "e10-c008",
+          "heading": "10.1.6. Abocadors"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e10-l03-q1",
+        "e10-l03-q2",
+        "e10-l03-q4",
+        "e10-l03-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e10-l04",
+      "unitId": "e10",
+      "order": 3,
+      "title": "Activitats amb risc d'incendi",
+      "minutes": 4,
+      "cards": [
+        "**Del 15 de març al 15 d'octubre**\n\nDel **15 de març al 15 d'octubre** es prohibeix, als terrenys forestals i a la franja de 500 m, encendre foc per a qualsevol activitat, llençar objectes encesos, abocar escombraries, llençar coets i utilitzar bufadors en vies que travessin terrenys forestals.\nEl departament competent pot concedir **autoritzacions** per a aquestes activitats, que es comuniquen al departament d'extinció. Els **agents rurals** poden suspendre *in situ* aquestes autoritzacions i prendre mesures complementàries de seguretat.\nEn els **municipis d'alt risc** (annex del Decret 64/1995), del **15 de juny al 15 de setembre**, l'autorització l'ha d'emetre la persona titular de la direcció general competent. Les cremes de restes vegetals requereixen autorització individualitzada (Llei 7/2022)."
+      ],
+      "keyPoints": [
+        "Del 15 de març al 15 d'octubre es prohibeix encendre foc i activitats amb risc als terrenys forestals.",
+        "Es poden concedir autoritzacions, comunicades al departament d'extinció.",
+        "En zones d'alt risc (15 juny-15 setembre) l'autorització l'emet la direcció general.",
+        "Els agents poden suspendre in situ les autoritzacions."
+      ],
+      "examTraps": [
+        "No confondre el període general (15 març-15 octubre) amb el d'alt risc (15 juny-15 setembre).",
+        "Les cremes de restes vegetals requereixen autorització individualitzada (Llei 7/2022)."
+      ],
+      "coversTopics": [
+        1
+      ],
+      "sources": [
+        {
+          "chunkId": "e10-c009",
+          "heading": "10.2.3. Treballs forestals"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e10-l04-q1",
+        "e10-l04-q2",
+        "e10-l04-q4",
+        "e10-l04-q3"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e10-l05",
+      "unitId": "e10",
+      "order": 4,
+      "title": "Mesures preventives en l'activitat agrícola",
+      "minutes": 4,
+      "cards": [
+        "**Les mesures de prevenció relatives a l'activitat**\n\nLes mesures de prevenció relatives a l'**activitat agrícola** es recullen a l'**Ordre ARP/77/2020, de 8 de juny**, que deroga les ordres anteriors i estableix les mesures excepcionals des del punt de vista agrari.\nDel **1 de juny al 31 d'agost**, quan s'activi qualsevol nivell del **Pla Alfa**, per a tasques en cultius herbacis de secà amb maquinària recol·lectora, embaladora, picadora o remolc, cal disposar de **mitjans d'extinció** suficients (extintors d'escuma amb base d'aigua i motxilles extintores).\nTambé cal tenir un tractor amb grades de discos, reduir la velocitat en terrenys pedregosos, **una persona vigilant** mentre es fan les tasques i mantenir la maquinària en bones condicions de revisió i neteja."
+      ],
+      "keyPoints": [
+        "Les mesures agrícoles es recullen a l'Ordre ARP/77/2020.",
+        "Del 1 de juny al 31 d'agost, amb el Pla Alfa actiu, calen mesures en la sega de cereal.",
+        "Cal disposar de mitjans d'extinció (extintors d'escuma i motxilles).",
+        "Cal una persona vigilant i mantenir la maquinària en bon estat."
+      ],
+      "examTraps": [
+        "No confondre l'Ordre ARP/77/2020 (actual) amb les ordres anteriors derogades.",
+        "Les mesures s'apliquen del 1 de juny al 31 d'agost amb el Pla Alfa actiu."
+      ],
+      "coversTopics": [
+        2
+      ],
+      "sources": [
+        {
+          "chunkId": "e10-c010",
+          "heading": "10.3.1. Introducció"
+        },
+        {
+          "chunkId": "e10-c011",
+          "heading": "10.3.3. Altres consideracions en les tasques agrícoles en cultius herbacis de secà"
+        }
+      ],
+      "normFlags": [],
+      "questionIds": [
+        "e10-l05-q1",
+        "e10-l05-q2",
+        "e10-l05-q4",
+        "e10-l05-q3"
+      ],
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "e10-l01-q1",
+      "lessonId": "e10-l01",
+      "stem": "Quina llei regula la prevenció a les urbanitzacions?",
+      "options": [
+        "A) La Llei 5/2003 (i Decret 123/2005)",
+        "B) La Llei 43/2003",
+        "C) La Llei 6/1988",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 5/2003, de 22 d'abril, i el Decret 123/2005 regulen la prevenció d'incendis a les urbanitzacions i nuclis en terrenys forestals.",
+      "sourceChunkId": "e10-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l01-q2",
+      "lessonId": "e10-l01",
+      "stem": "Quina és l'amplada mínima de la franja de protecció perimetral?",
+      "options": [
+        "A) 25 metres",
+        "B) 10 metres",
+        "C) 50 metres",
+        "D) 5 metres"
+      ],
+      "correct": 0,
+      "explanation": "Les urbanitzacions han de disposar d'almenys 25 metres d'amplada de franja de protecció perimetral, lliure de vegetació seca.",
+      "sourceChunkId": "e10-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l01-q4",
+      "lessonId": "e10-l01",
+      "stem": "Qui homologa el Pla d'autoprotecció?",
+      "options": [
+        "A) La Comissió de Protecció Civil de Catalunya",
+        "B) L'Ajuntament sol",
+        "C) El jutge",
+        "D) La Unió Europea"
+      ],
+      "correct": 0,
+      "explanation": "Els ajuntaments han d'elaborar un Pla d'autoprotecció aprovat pel Ple i homologat per la Comissió de Protecció Civil de Catalunya.",
+      "sourceChunkId": "e10-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l01-q3",
+      "lessonId": "e10-l01",
+      "stem": "Des de quan la Llei 5/2003 afecta tota mena d'urbanitzacions?",
+      "options": [
+        "A) Des de la modificació de 2014",
+        "B) Des de 2003",
+        "C) Des de 2005",
+        "D) Mai"
+      ],
+      "correct": 0,
+      "explanation": "La Llei 5/2003 es va modificar el 2014 i va passar a afectar tota mena d'urbanitzacions, nuclis, edificacions i instal·lacions en terrenys forestals.",
+      "sourceChunkId": "e10-c001",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l02-q1",
+      "lessonId": "e10-l02",
+      "stem": "Quina és la zona de seguretat de les carreteres?",
+      "options": [
+        "A) 1 metre des del límit de la calçada",
+        "B) 2 metres des dels rails",
+        "C) 25 metres",
+        "D) 500 metres"
+      ],
+      "correct": 0,
+      "explanation": "Les carreteres han de mantenir una zona de seguretat d'1 metre a comptar del límit exterior de la calçada.",
+      "sourceChunkId": "e10-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l02-q2",
+      "lessonId": "e10-l02",
+      "stem": "Què regula el Decret 130/1998?",
+      "options": [
+        "A) La prevenció a la franja de 500 m al voltant de les carreteres",
+        "B) Les urbanitzacions",
+        "C) Les línies elèctriques",
+        "D) Els abocadors"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 130/1998 estableix mesures de prevenció a les àrees d'influència (franja de 500 m) de les carreteres, del 15 de març al 15 d'octubre.",
+      "sourceChunkId": "e10-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l02-q4",
+      "lessonId": "e10-l02",
+      "stem": "Quina és la zona de seguretat de les vies fèrries?",
+      "options": [
+        "A) 2 metres des dels rails",
+        "B) 1 metre de la calçada",
+        "C) 25 metres",
+        "D) 10 metres"
+      ],
+      "correct": 0,
+      "explanation": "Els titulars d'instal·lacions ferroviàries han de mantenir una amplada mínima de 2 metres des dels rails com a zona de seguretat (Decret 64/1995).",
+      "sourceChunkId": "e10-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l02-q3",
+      "lessonId": "e10-l02",
+      "stem": "Quina vigència poden tenir els plans de treball?",
+      "options": [
+        "A) Anual, biennal o triennal",
+        "B) Només anual",
+        "C) Permanent",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Els organismes responsables presenten plans de treball amb vigència anual, biennal o triennal per a la prevenció a les zones de seguretat.",
+      "sourceChunkId": "e10-c003",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l03-q1",
+      "lessonId": "e10-l03",
+      "stem": "Quin decret regula les línies elèctriques?",
+      "options": [
+        "A) El Decret 268/1996",
+        "B) El Decret 130/1998",
+        "C) El Decret 64/1995",
+        "D) El Decret 123/2005"
+      ],
+      "correct": 0,
+      "explanation": "El Decret 268/1996 estableix mesures de tallada periòdica i selectiva de vegetació a la zona d'influència de les línies elèctriques.",
+      "sourceChunkId": "e10-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l03-q2",
+      "lessonId": "e10-l03",
+      "stem": "Quina és la zona de seguretat dels abocadors?",
+      "options": [
+        "A) 10 metres (i 25 m de protecció)",
+        "B) 25 metres",
+        "C) 1 metre",
+        "D) 500 metres"
+      ],
+      "correct": 0,
+      "explanation": "Els abocadors han de tenir una zona de seguretat de 10 metres des de la protecció perimetral i una zona de protecció de 25 metres.",
+      "sourceChunkId": "e10-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l03-q4",
+      "lessonId": "e10-l03",
+      "stem": "Quina zona de protecció tenen les àrees recreatives?",
+      "options": [
+        "A) 25 metres",
+        "B) 10 metres",
+        "C) 1 metre",
+        "D) 50 metres"
+      ],
+      "correct": 0,
+      "explanation": "Les àrees recreatives i d'acampada disposaran d'una zona de protecció de 25 metres al seu voltant.",
+      "sourceChunkId": "e10-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l03-q3",
+      "lessonId": "e10-l03",
+      "stem": "Quina vigència té el pla de les línies elèctriques?",
+      "options": [
+        "A) Triennal",
+        "B) Anual",
+        "C) Permanent",
+        "D) Cap"
+      ],
+      "correct": 0,
+      "explanation": "Els titulars de línies elèctriques han de presentar un pla triennal, desglossat per comarca i any, d'actuacions de neteja i manteniment.",
+      "sourceChunkId": "e10-c006",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l04-q1",
+      "lessonId": "e10-l04",
+      "stem": "Quin és el període general de prohibició de foc?",
+      "options": [
+        "A) Del 15 de març al 15 d'octubre",
+        "B) Del 15 de juny al 15 de setembre",
+        "C) Tot l'any",
+        "D) Només l'agost"
+      ],
+      "correct": 0,
+      "explanation": "Del 15 de març al 15 d'octubre es prohibeix encendre foc i activitats amb risc als terrenys forestals i franja de 500 m.",
+      "sourceChunkId": "e10-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l04-q2",
+      "lessonId": "e10-l04",
+      "stem": "Qui pot concedir autoritzacions per a activitats amb risc?",
+      "options": [
+        "A) El departament competent en prevenció",
+        "B) L'Ajuntament",
+        "C) El jutge",
+        "D) La Guàrdia Civil"
+      ],
+      "correct": 0,
+      "explanation": "El departament competent en matèria de prevenció d'incendis pot concedir autoritzacions, comunicades al departament d'extinció.",
+      "sourceChunkId": "e10-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l04-q4",
+      "lessonId": "e10-l04",
+      "stem": "Què poden fer els agents rurals in situ?",
+      "options": [
+        "A) Suspendre les autoritzacions i prendre mesures de seguretat",
+        "B) Res",
+        "C) Cobrar sempre",
+        "D) Deturar"
+      ],
+      "correct": 0,
+      "explanation": "Els agents rurals i altres agents de l'autoritat poden suspendre in situ les autoritzacions i prendre mesures complementàries per millorar la seguretat.",
+      "sourceChunkId": "e10-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l04-q3",
+      "lessonId": "e10-l04",
+      "stem": "Quin és el període d'alt risc en municipis de l'annex?",
+      "options": [
+        "A) Del 15 de juny al 15 de setembre",
+        "B) Del 15 de març al 15 d'octubre",
+        "C) Tot l'any",
+        "D) El desembre"
+      ],
+      "correct": 0,
+      "explanation": "En els municipis d'alt risc (annex del Decret 64/1995), el període és del 15 de juny al 15 de setembre, amb autorització de la direcció general.",
+      "sourceChunkId": "e10-c009",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l05-q1",
+      "lessonId": "e10-l05",
+      "stem": "Quina ordre regula les mesures agrícoles?",
+      "options": [
+        "A) L'Ordre ARP/77/2020",
+        "B) La Llei 5/2003",
+        "C) El Decret 64/1995",
+        "D) La Llei 42/2007"
+      ],
+      "correct": 0,
+      "explanation": "L'Ordre ARP/77/2020, de 8 de juny, desplega les mesures preventives relatives a l'activitat agrícola i deroga les anteriors.",
+      "sourceChunkId": "e10-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l05-q2",
+      "lessonId": "e10-l05",
+      "stem": "Quin és el període amb mesures per a la sega de cereal?",
+      "options": [
+        "A) Del 1 de juny al 31 d'agost",
+        "B) Del 15 de març al 15 d'octubre",
+        "C) Tot l'any",
+        "D) El setembre"
+      ],
+      "correct": 0,
+      "explanation": "Del 1 de juny al 31 d'agost, amb el Pla Alfa actiu, s'han d'adoptar mesures en tasques agrícoles en cultius herbacis de secà.",
+      "sourceChunkId": "e10-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l05-q4",
+      "lessonId": "e10-l05",
+      "stem": "Què cal tenir durant les tasques agrícoles?",
+      "options": [
+        "A) Una persona vigilant i mitjans d'extinció",
+        "B) Res",
+        "C) Només el DNI",
+        "D) Un permís d'armes"
+      ],
+      "correct": 0,
+      "explanation": "Cal disposar de mitjans d'extinció suficients i una persona vigilant mentre es duen a terme les tasques, i mantenir la maquinària en bon estat.",
+      "sourceChunkId": "e10-c010",
+      "difficulty": 2,
+      "status": "draft"
+    },
+    {
+      "id": "e10-l05-q3",
+      "lessonId": "e10-l05",
+      "stem": "Què passa amb les ordres anteriors?",
+      "options": [
+        "A) L'Ordre ARP/77/2020 les deroga",
+        "B) Segueixen vigents",
+        "C) No s'hi refereix",
+        "D) Es deroga la nova"
+      ],
+      "correct": 0,
+      "explanation": "L'Ordre ARP/77/2020 deroga les ordres anteriors (AAM/111/2013, AAM/177/2014 i ARP/72/2016).",
+      "sourceChunkId": "e10-c010",
+      "difficulty": 2,
+      "status": "draft"
+    }
+  ]
+}
