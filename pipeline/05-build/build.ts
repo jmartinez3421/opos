@@ -83,7 +83,7 @@ writeFileSync(resolve(ROOT, 'content/manifest.json'), JSON.stringify(manifest, n
 writeFileSync(resolve(APP_ASSETS, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
 
 // --- Exàmens oficials (simulacres) ---
-const examFiles = readdirSync(EXAMS).filter((f) => f.endsWith('.json')).sort();
+const examFiles = readdirSync(EXAMS).filter((f) => f.endsWith('.json') && f !== 'manifest.json').sort();
 const examManifest: {
   id: string;
   convocatoria: string;

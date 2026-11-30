@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:20:25.608Z",
+  "generatedAt": "2026-11-30T13:03:08.583Z",
   "exams": [
     {
       "id": "01-20-pi",
@@ -13,6 +13,22 @@
       "id": "01-20-tla",
       "convocatoria": "01-20",
       "model": "A",
+      "torn": "Torn de lliure accés",
+      "questions": 80,
+      "reserve": 8
+    },
+    {
+      "id": "04-22-a",
+      "convocatoria": "04-22",
+      "model": "A",
+      "torn": "Torn de lliure accés",
+      "questions": 80,
+      "reserve": 8
+    },
+    {
+      "id": "04-22-b",
+      "convocatoria": "04-22",
+      "model": "B",
       "torn": "Torn de lliure accés",
       "questions": 80,
       "reserve": 8

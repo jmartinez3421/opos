@@ -217,3 +217,15 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   llindar). Total 51 tests. `flutter analyze` net; APK debug a l'emulador sense errors.
 - **Pendents**: bases 01/26 (regles exactes), examen 01/24, 04/22 (re-extracció PDF),
   i substituir preguntes anul·lades per les de reserva.
+
+## P6 · Recuperació del 04/22 des del PDF (30/11/2026)
+
+- **Extracció amb `pdftotext -layout`** dels PDF originals (molt més nets que el
+  markdown): `Model-A.pdf`, `Model-B-.pdf` i `Respostes-test-coneixements_AB.pdf`.
+- **Parser** `pipeline/06-exam/parse-exam-pdf.mjs` (text PDF → JSON): extreu preguntes
+  i opcions del qüestionari i la lletra correcta de la plantilla (Model A o B).
+- **Exàmens 04/22** recuperats: Model A (80+8) i Model B (80+8). Correctes contrastades
+  amb la plantilla del PDF (coincideixen exactament). Total simulacres: 4 (01/20 TLA,
+  01/20 PI, 04/22 A, 04/22 B).
+- `content:build` (exclou `manifest.json`) còpia els 4 exàmens als assets. App a l'emulador
+  sense errors; `flutter analyze` net; 51 tests.
