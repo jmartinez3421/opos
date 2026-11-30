@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/markdown.dart';
 import '../../core/models.dart';
 import '../../core/progress_policy.dart';
 
@@ -174,7 +175,7 @@ class _Explanation extends StatelessWidget {
         color: Theme.of(context).colorScheme.secondaryContainer,
         borderRadius: BorderRadius.circular(12),
       ),
-      child: Text(text, style: Theme.of(context).textTheme.bodyMedium),
+      child: mdText(text, Theme.of(context).textTheme.bodyMedium!),
     ).animate().moveY(begin: 20, end: 0, duration: 300.ms).fade(duration: 300.ms);
   }
 }

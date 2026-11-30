@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_state.dart';
+import '../../core/markdown.dart';
 import '../../core/models.dart';
 import '../quiz/quiz_screen.dart';
 
@@ -20,7 +21,7 @@ class LessonScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
-          Text(lesson.summaryMd, style: Theme.of(context).textTheme.bodyLarge),
+          mdText(lesson.summaryMd, Theme.of(context).textTheme.bodyLarge!),
           const SizedBox(height: 20),
           _Section(title: 'Idees clau', children: [
             for (final p in lesson.keyPoints)
@@ -92,7 +93,7 @@ class Bullet extends StatelessWidget {
         children: [
           Icon(icon ?? Icons.check_circle, size: 18, color: Theme.of(context).colorScheme.primary),
           const SizedBox(width: 8),
-          Expanded(child: Text(text)),
+          Expanded(child: mdText(text, Theme.of(context).textTheme.bodyMedium!)),
         ],
       ),
     );
