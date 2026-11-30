@@ -7,9 +7,10 @@ antes de actuar y síguelo por fases (la tabla de fases y entregables está en �
 ## Estado actual
 - Existe `app/` (Flutter/Dart) y `pipeline/` (Node/TS). La app compila, arranca en
   el emulador/móvil y pasa `flutter analyze` y `flutter test`.
-- Contenido empaquetado (piloto): 2 unidades, `e4` (10 clases) y `g3` (8 clases),
-  18 clases y 77 preguntas en `content/units/` + `app/assets/content/`. El resto de
-  temas (25 en total) está pendiente de generar con el pipeline.
+- Contenido empaquetado: **25 unidades** (4 generales `g1`–`g4` + 21 específicas
+  `e1`–`e21`), **161 clases** y **652 preguntas** en `content/units/` +
+  `app/assets/content/`. Fase 5 completada (todos los temas generados y validados, 0
+  errores). Pendiente la revisión humana (P8) y el contraste normativo (P7) del contenido.
 - Pantalla principal: camino continuo en zigzag (estilo Duolingo, identidad propia),
   una isla por tema, nodos 3D, línea de dos capas con relleno progresivo y repàs de fi
   como nodo (puerta al tema siguiente).

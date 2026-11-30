@@ -166,7 +166,7 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
 - **Tests**: `class_session_test.dart` (round-trip de sessió i progrés). Total 30 tests.
 - **Nota**: cada lliçó = una classe; `source/clases/` intacte (no es canvia el format).
 
-## Fase 5 · Contingut complet (en curs) (30/11/2026)
+## Fase 5 · Contingut complet (completada) (30/11/2026)
 
 - **Comiat del format**: cada tema es genera com a classes `.md` a `source/clases/`
   (front-matter + `## Targeta` + `## Preguntes`), amb targetes tallades per sentit
@@ -177,5 +177,9 @@ reescriben las anteriores. El plan de referencia es `docs/PLAN.md`.
   - g3 (8 classes, 37 preguntes): procediment administratiu (pilot previ).
   - g4 (7 classes, 28 preguntes): personal, funció pública, drets/deures, situacions, mobilitat, incompatibilitats, règim disciplinari, igualtat.
 - **Pipeline**: `content:parse-md` (md→JSON) + `resegment.mjs` + `content:build` + `content:validate`.
-  Estat actual: **5 unitats, 39 classes, 164 preguntes, 0 errors**.
-- **Pendents**: bloc específic (e1–e21; e4 ja fet), revisió humana (P8) i contrast de normativa (P7) de la resta.
+- **Bloc específic completat (e1–e21)** en lots:
+  - Lote A (e1–e3), Lote B (e5–e9), Lote C (e10–e14), Lote D (e15–e21); e4 pilot previ.
+  - Cobertura de tots els epígrafs de cada tema, cites `chunkId` + apartat, IDs estables.
+- **Estat final Fase 5**: **25 unitats, 161 classes, 652 preguntes, 0 errors**.
+  `flutter analyze` net; `flutter test` 47/47; APK debug instal·lat i arrencat a l'emulador.
+- **Pendents**: revisió humana (P8) i contrast de normativa (P7) del bloc específic.
